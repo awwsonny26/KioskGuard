@@ -11,3 +11,5 @@ KioskGuard стежить за підходом до інформаційног�
 ## Демонстрація
 
 Відкрийте цей каталог у VS Code і запустіть Wokwi. Через UART 115200 8N1 надішліть `service on`, `probe`, `fault on`, `fault off`, `service off`. Для стану сховища доступні `audit status`, `audit save`, `audit retry` й `export`. Команди `TASKS`, `STACK` та `QSTAT` повертають знімки задач, резервів стеків, черг та пулів. Опис подій та правил містить [PRD](docs/PRD.md).
+
+[Звіт ЛР5, умови порівняння і виміряні обмеження](docs/lab5-report.md).
