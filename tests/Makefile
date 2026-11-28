@@ -44,3 +44,7 @@ $(BUILD)/test_lab3: $(LAB3_SOURCES) ../firmware/App/audit.h ../firmware/App/cade
 $(BUILD)/test_textfmt: test_textfmt.c ../firmware/Platform/textfmt.c ../firmware/Platform/textfmt.h
 	mkdir -p $(BUILD)
 	$(CC) $(FLAGS) test_textfmt.c ../firmware/Platform/textfmt.c -o $@
+
+.PHONY: active
+active:
+	docker run --rm -v "$(abspath ..):/workspace" -w /workspace kioskguard-build:lab2 bash tests/active/run.sh
