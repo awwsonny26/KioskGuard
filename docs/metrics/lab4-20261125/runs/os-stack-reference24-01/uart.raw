@@ -1,0 +1,4 @@
+BOOT project=KioskGuard lab=4 diag=5 tick_hz=1000
+STACK begin words=320 check=2
+STACK survived checksum=65280 free_min_words=153
+DIAG done mode=5 t=16 heap_free=2344 heap_min=2344

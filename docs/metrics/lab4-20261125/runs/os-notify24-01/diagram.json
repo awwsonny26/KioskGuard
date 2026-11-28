@@ -1,0 +1,92 @@
+{
+  "version": 1,
+  "author": "Новаківська Софія Василівна",
+  "editor": "wokwi",
+  "parts": [
+    {
+      "type": "board-st-nucleo-c031c6",
+      "id": "nucleo",
+      "top": 0,
+      "left": 0,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-logic-analyzer",
+      "id": "trace",
+      "top": 200,
+      "left": 600,
+      "attrs": {
+        "bufferSize": "5000000"
+      }
+    }
+  ],
+  "connections": [
+    [
+      "$serialMonitor:TX",
+      "nucleo:PA3",
+      "",
+      []
+    ],
+    [
+      "$serialMonitor:RX",
+      "nucleo:PA2",
+      "",
+      []
+    ],
+    [
+      "trace:GND",
+      "nucleo:GND.1",
+      "black",
+      []
+    ],
+    [
+      "trace:D0",
+      "nucleo:PA11",
+      "green",
+      []
+    ],
+    [
+      "trace:D1",
+      "nucleo:PA12",
+      "green",
+      []
+    ],
+    [
+      "trace:D2",
+      "nucleo:PA2",
+      "green",
+      []
+    ],
+    [
+      "trace:D3",
+      "nucleo:PA9",
+      "green",
+      []
+    ],
+    [
+      "trace:D4",
+      "nucleo:PB0",
+      "green",
+      []
+    ],
+    [
+      "trace:D5",
+      "nucleo:PB1",
+      "green",
+      []
+    ],
+    [
+      "trace:D6",
+      "nucleo:PB2",
+      "green",
+      []
+    ],
+    [
+      "trace:D7",
+      "nucleo:PA10",
+      "green",
+      []
+    ]
+  ],
+  "dependencies": {}
+}

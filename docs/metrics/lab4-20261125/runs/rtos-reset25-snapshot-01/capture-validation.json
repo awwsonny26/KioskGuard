@@ -1,0 +1,18 @@
+{
+  "utc": "2026-11-25T00:22:05.031652+00:00",
+  "source_stand": "rtos-P825-reset-snapshot",
+  "collector_state": "incomplete",
+  "collector_valid": false,
+  "MCUms": 15000,
+  "UART_crosscheck": {
+    "raw_lines": 71,
+    "native_decoded_lines": 70,
+    "missing_raw_lines_in_vcd": [
+      "\u0000\u0000"
+    ],
+    "missing_count": 1
+  },
+  "ELF_SHA256": "8dadadbfd5404180b5669ceb791800b136b16ed417cb67d7bd764c81d5a5d50a",
+  "VCD_SHA256": "3c4a96569117e6862c4c4f5519a15ee4a68d899a6d0d1b261e365a4f423dc6b8",
+  "ownedStop_export_verified": true
+}

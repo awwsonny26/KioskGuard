@@ -1,0 +1,62 @@
+{
+  "name": "powercut-recovery",
+  "duration_ms": 20000,
+  "actions": [
+    {
+      "at_mcu_ms": 3000,
+      "command": "audit status"
+    },
+    {
+      "at_mcu_ms": 4000,
+      "command": "health"
+    },
+    {
+      "at_mcu_ms": 5000,
+      "command": "tasks"
+    },
+    {
+      "at_mcu_ms": 6000,
+      "command": "rxdiag"
+    },
+    {
+      "at_mcu_ms": 7000,
+      "command": "audit save"
+    },
+    {
+      "at_mcu_ms": 8000,
+      "command": "audit status"
+    },
+    {
+      "at_mcu_ms": 9000,
+      "command": "audit retry"
+    },
+    {
+      "at_mcu_ms": 10000,
+      "command": "audit status"
+    },
+    {
+      "at_mcu_ms": 11000,
+      "command": "export"
+    },
+    {
+      "at_mcu_ms": 14000,
+      "command": "stats"
+    },
+    {
+      "at_mcu_ms": 15000,
+      "command": "audit status"
+    },
+    {
+      "at_mcu_ms": 16000,
+      "command": "health"
+    },
+    {
+      "at_mcu_ms": 17000,
+      "command": "rxdiag"
+    },
+    {
+      "at_mcu_ms": 18000,
+      "command": "tasks"
+    }
+  ]
+}

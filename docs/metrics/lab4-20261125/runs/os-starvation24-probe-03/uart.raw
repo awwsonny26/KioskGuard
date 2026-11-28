@@ -1,0 +1,92 @@
+BOOT project=KioskGuard lab=4 diag=4 tick_hz=1000
+STARVE_RUNTIME i=0 task=low delta_ms=0
+STARVE_RUNTIME i=0 task=IDLE delta_ms=0
+STARVE i=0 busy_ms=200 low_busy=0 low_recovery=101
+STARVE_RUNTIME i=1 task=low delta_ms=0
+STARVE_RUNTIME i=1 task=IDLE delta_ms=0
+STARVE i=1 busy_ms=200 low_busy=0 low_recovery=101
+STARVE_RUNTIME i=2 task=low delta_ms=0
+STARVE_RUNTIME i=2 task=IDLE delta_ms=0
+STARVE i=2 busy_ms=200 low_busy=0 low_recovery=101
+STARVE_RUNTIME i=3 task=low delta_ms=0
+STARVE_RUNTIME i=3 task=IDLE delta_ms=0
+STARVE i=3 busy_ms=200 low_busy=0 low_recovery=101
+STARVE_RUNTIME i=4 task=low delta_ms=0
+STARVE_RUNTIME i=4 task=IDLE delta_ms=0
+STARVE i=4 busy_ms=200 low_busy=0 low_recovery=101
+STARVE_RUNTIME i=5 task=low delta_ms=0
+STARVE_RUNTIME i=5 task=IDLE delta_ms=0
+STARVE i=5 busy_ms=200 low_busy=0 low_recovery=101
+STARVE_RUNTIME i=6 task=low delta_ms=0
+STARVE_RUNTIME i=6 task=IDLE delta_ms=0
+STARVE i=6 busy_ms=200 low_busy=0 low_recovery=101
+STARVE_RUNTIME i=7 task=low delta_ms=0
+STARVE_RUNTIME i=7 task=IDLE delta_ms=0
+STARVE i=7 busy_ms=200 low_busy=0 low_recovery=101
+STARVE_RUNTIME i=8 task=low delta_ms=0
+STARVE_RUNTIME i=8 task=IDLE delta_ms=0
+STARVE i=8 busy_ms=200 low_busy=0 low_recovery=101
+STARVE_RUNTIME i=9 task=low delta_ms=0
+STARVE_RUNTIME i=9 task=IDLE delta_ms=0
+STARVE i=9 busy_ms=200 low_busy=0 low_recovery=101
+STARVE_RUNTIME i=10 task=low delta_ms=0
+STARVE_RUNTIME i=10 task=IDLE delta_ms=0
+STARVE i=10 busy_ms=200 low_busy=0 low_recovery=101
+STARVE_RUNTIME i=11 task=low delta_ms=0
+STARVE_RUNTIME i=11 task=IDLE delta_ms=0
+STARVE i=11 busy_ms=200 low_busy=0 low_recovery=101
+STARVE_RUNTIME i=12 task=low delta_ms=0
+STARVE_RUNTIME i=12 task=IDLE delta_ms=0
+STARVE i=12 busy_ms=200 low_busy=0 low_recovery=101
+STARVE_RUNTIME i=13 task=low delta_ms=0
+STARVE_RUNTIME i=13 task=IDLE delta_ms=0
+STARVE i=13 busy_ms=200 low_busy=0 low_recovery=101
+STARVE_RUNTIME i=14 task=low delta_ms=0
+STARVE_RUNTIME i=14 task=IDLE delta_ms=0
+STARVE i=14 busy_ms=200 low_busy=0 low_recovery=101
+STARVE_RUNTIME i=15 task=low delta_ms=0
+STARVE_RUNTIME i=15 task=IDLE delta_ms=0
+STARVE i=15 busy_ms=200 low_busy=0 low_recovery=101
+STARVE_RUNTIME i=16 task=low delta_ms=0
+STARVE_RUNTIME i=16 task=IDLE delta_ms=0
+STARVE i=16 busy_ms=200 low_busy=0 low_recovery=101
+STARVE_RUNTIME i=17 task=low delta_ms=0
+STARVE_RUNTIME i=17 task=IDLE delta_ms=0
+STARVE i=17 busy_ms=200 low_busy=0 low_recovery=101
+STARVE_RUNTIME i=18 task=low delta_ms=0
+STARVE_RUNTIME i=18 task=IDLE delta_ms=0
+STARVE i=18 busy_ms=200 low_busy=0 low_recovery=101
+STARVE_RUNTIME i=19 task=low delta_ms=0
+STARVE_RUNTIME i=19 task=IDLE delta_ms=0
+STARVE i=19 busy_ms=200 low_busy=0 low_recovery=101
+STARVE_RUNTIME i=20 task=low delta_ms=0
+STARVE_RUNTIME i=20 task=IDLE delta_ms=0
+STARVE i=20 busy_ms=200 low_busy=0 low_recovery=101
+STARVE_RUNTIME i=21 task=low delta_ms=0
+STARVE_RUNTIME i=21 task=IDLE delta_ms=0
+STARVE i=21 busy_ms=200 low_busy=0 low_recovery=101
+STARVE_RUNTIME i=22 task=low delta_ms=0
+STARVE_RUNTIME i=22 task=IDLE delta_ms=0
+STARVE i=22 busy_ms=200 low_busy=0 low_recovery=101
+STARVE_RUNTIME i=23 task=low delta_ms=0
+STARVE_RUNTIME i=23 task=IDLE delta_ms=0
+STARVE i=23 busy_ms=200 low_busy=0 low_recovery=101
+STARVE_RUNTIME i=24 task=low delta_ms=0
+STARVE_RUNTIME i=24 task=IDLE delta_ms=0
+STARVE i=24 busy_ms=200 low_busy=0 low_recovery=101
+STARVE_RUNTIME i=25 task=low delta_ms=0
+STARVE_RUNTIME i=25 task=IDLE delta_ms=0
+STARVE i=25 busy_ms=200 low_busy=0 low_recovery=101
+STARVE_RUNTIME i=26 task=low delta_ms=0
+STARVE_RUNTIME i=26 task=IDLE delta_ms=0
+STARVE i=26 busy_ms=200 low_busy=0 low_recovery=101
+STARVE_RUNTIME i=27 task=low delta_ms=0
+STARVE_RUNTIME i=27 task=IDLE delta_ms=0
+STARVE i=27 busy_ms=200 low_busy=0 low_recovery=101
+STARVE_RUNTIME i=28 task=low delta_ms=0
+STARVE_RUNTIME i=28 task=IDLE delta_ms=0
+STARVE i=28 busy_ms=200 low_busy=0 low_recovery=101
+STARVE_RUNTIME i=29 task=low delta_ms=0
+STARVE_RUNTIME i=29 task=IDLE delta_ms=0
+STARVE i=29 busy_ms=200 low_busy=0 low_recovery=101
+DIAG done mode=4 t=9488 heap_free=2344 heap_min=2344

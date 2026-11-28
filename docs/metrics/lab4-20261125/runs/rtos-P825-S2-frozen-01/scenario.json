@@ -1,0 +1,423 @@
+{
+  "name": "S2",
+  "duration_ms": 3601000,
+  "absolute_mcu": false,
+  "actions": [
+    {
+      "at_mcu_ms": 1000,
+      "command": "stats"
+    },
+    {
+      "at_mcu_ms": 2000,
+      "command": "rxdiag"
+    },
+    {
+      "at_mcu_ms": 30000,
+      "command": "export"
+    },
+    {
+      "at_mcu_ms": 33000,
+      "command": "service on"
+    },
+    {
+      "at_mcu_ms": 35000,
+      "command": "service off"
+    },
+    {
+      "at_mcu_ms": 60000,
+      "command": "stats"
+    },
+    {
+      "at_mcu_ms": 61500,
+      "command": "tasks"
+    },
+    {
+      "at_mcu_ms": 63000,
+      "command": "health"
+    },
+    {
+      "at_mcu_ms": 64500,
+      "command": "audit status"
+    },
+    {
+      "at_mcu_ms": 66000,
+      "command": "rxdiag"
+    },
+    {
+      "at_mcu_ms": 330000,
+      "command": "export"
+    },
+    {
+      "at_mcu_ms": 333000,
+      "command": "service on"
+    },
+    {
+      "at_mcu_ms": 335000,
+      "command": "service off"
+    },
+    {
+      "at_mcu_ms": 360000,
+      "command": "stats"
+    },
+    {
+      "at_mcu_ms": 361500,
+      "command": "tasks"
+    },
+    {
+      "at_mcu_ms": 363000,
+      "command": "health"
+    },
+    {
+      "at_mcu_ms": 364500,
+      "command": "audit status"
+    },
+    {
+      "at_mcu_ms": 366000,
+      "command": "rxdiag"
+    },
+    {
+      "at_mcu_ms": 630000,
+      "command": "export"
+    },
+    {
+      "at_mcu_ms": 633000,
+      "command": "service on"
+    },
+    {
+      "at_mcu_ms": 635000,
+      "command": "service off"
+    },
+    {
+      "at_mcu_ms": 660000,
+      "command": "stats"
+    },
+    {
+      "at_mcu_ms": 661500,
+      "command": "tasks"
+    },
+    {
+      "at_mcu_ms": 663000,
+      "command": "health"
+    },
+    {
+      "at_mcu_ms": 664500,
+      "command": "audit status"
+    },
+    {
+      "at_mcu_ms": 666000,
+      "command": "rxdiag"
+    },
+    {
+      "at_mcu_ms": 930000,
+      "command": "export"
+    },
+    {
+      "at_mcu_ms": 933000,
+      "command": "service on"
+    },
+    {
+      "at_mcu_ms": 935000,
+      "command": "service off"
+    },
+    {
+      "at_mcu_ms": 960000,
+      "command": "stats"
+    },
+    {
+      "at_mcu_ms": 961500,
+      "command": "tasks"
+    },
+    {
+      "at_mcu_ms": 963000,
+      "command": "health"
+    },
+    {
+      "at_mcu_ms": 964500,
+      "command": "audit status"
+    },
+    {
+      "at_mcu_ms": 966000,
+      "command": "rxdiag"
+    },
+    {
+      "at_mcu_ms": 1230000,
+      "command": "export"
+    },
+    {
+      "at_mcu_ms": 1233000,
+      "command": "service on"
+    },
+    {
+      "at_mcu_ms": 1235000,
+      "command": "service off"
+    },
+    {
+      "at_mcu_ms": 1260000,
+      "command": "stats"
+    },
+    {
+      "at_mcu_ms": 1261500,
+      "command": "tasks"
+    },
+    {
+      "at_mcu_ms": 1263000,
+      "command": "health"
+    },
+    {
+      "at_mcu_ms": 1264500,
+      "command": "audit status"
+    },
+    {
+      "at_mcu_ms": 1266000,
+      "command": "rxdiag"
+    },
+    {
+      "at_mcu_ms": 1530000,
+      "command": "export"
+    },
+    {
+      "at_mcu_ms": 1533000,
+      "command": "service on"
+    },
+    {
+      "at_mcu_ms": 1535000,
+      "command": "service off"
+    },
+    {
+      "at_mcu_ms": 1560000,
+      "command": "stats"
+    },
+    {
+      "at_mcu_ms": 1561500,
+      "command": "tasks"
+    },
+    {
+      "at_mcu_ms": 1563000,
+      "command": "health"
+    },
+    {
+      "at_mcu_ms": 1564500,
+      "command": "audit status"
+    },
+    {
+      "at_mcu_ms": 1566000,
+      "command": "rxdiag"
+    },
+    {
+      "at_mcu_ms": 1830000,
+      "command": "export"
+    },
+    {
+      "at_mcu_ms": 1833000,
+      "command": "service on"
+    },
+    {
+      "at_mcu_ms": 1835000,
+      "command": "service off"
+    },
+    {
+      "at_mcu_ms": 1860000,
+      "command": "stats"
+    },
+    {
+      "at_mcu_ms": 1861500,
+      "command": "tasks"
+    },
+    {
+      "at_mcu_ms": 1863000,
+      "command": "health"
+    },
+    {
+      "at_mcu_ms": 1864500,
+      "command": "audit status"
+    },
+    {
+      "at_mcu_ms": 1866000,
+      "command": "rxdiag"
+    },
+    {
+      "at_mcu_ms": 2130000,
+      "command": "export"
+    },
+    {
+      "at_mcu_ms": 2133000,
+      "command": "service on"
+    },
+    {
+      "at_mcu_ms": 2135000,
+      "command": "service off"
+    },
+    {
+      "at_mcu_ms": 2160000,
+      "command": "stats"
+    },
+    {
+      "at_mcu_ms": 2161500,
+      "command": "tasks"
+    },
+    {
+      "at_mcu_ms": 2163000,
+      "command": "health"
+    },
+    {
+      "at_mcu_ms": 2164500,
+      "command": "audit status"
+    },
+    {
+      "at_mcu_ms": 2166000,
+      "command": "rxdiag"
+    },
+    {
+      "at_mcu_ms": 2430000,
+      "command": "export"
+    },
+    {
+      "at_mcu_ms": 2433000,
+      "command": "service on"
+    },
+    {
+      "at_mcu_ms": 2435000,
+      "command": "service off"
+    },
+    {
+      "at_mcu_ms": 2460000,
+      "command": "stats"
+    },
+    {
+      "at_mcu_ms": 2461500,
+      "command": "tasks"
+    },
+    {
+      "at_mcu_ms": 2463000,
+      "command": "health"
+    },
+    {
+      "at_mcu_ms": 2464500,
+      "command": "audit status"
+    },
+    {
+      "at_mcu_ms": 2466000,
+      "command": "rxdiag"
+    },
+    {
+      "at_mcu_ms": 2730000,
+      "command": "export"
+    },
+    {
+      "at_mcu_ms": 2733000,
+      "command": "service on"
+    },
+    {
+      "at_mcu_ms": 2735000,
+      "command": "service off"
+    },
+    {
+      "at_mcu_ms": 2760000,
+      "command": "stats"
+    },
+    {
+      "at_mcu_ms": 2761500,
+      "command": "tasks"
+    },
+    {
+      "at_mcu_ms": 2763000,
+      "command": "health"
+    },
+    {
+      "at_mcu_ms": 2764500,
+      "command": "audit status"
+    },
+    {
+      "at_mcu_ms": 2766000,
+      "command": "rxdiag"
+    },
+    {
+      "at_mcu_ms": 3030000,
+      "command": "export"
+    },
+    {
+      "at_mcu_ms": 3033000,
+      "command": "service on"
+    },
+    {
+      "at_mcu_ms": 3035000,
+      "command": "service off"
+    },
+    {
+      "at_mcu_ms": 3060000,
+      "command": "stats"
+    },
+    {
+      "at_mcu_ms": 3061500,
+      "command": "tasks"
+    },
+    {
+      "at_mcu_ms": 3063000,
+      "command": "health"
+    },
+    {
+      "at_mcu_ms": 3064500,
+      "command": "audit status"
+    },
+    {
+      "at_mcu_ms": 3066000,
+      "command": "rxdiag"
+    },
+    {
+      "at_mcu_ms": 3330000,
+      "command": "export"
+    },
+    {
+      "at_mcu_ms": 3333000,
+      "command": "service on"
+    },
+    {
+      "at_mcu_ms": 3335000,
+      "command": "service off"
+    },
+    {
+      "at_mcu_ms": 3360000,
+      "command": "stats"
+    },
+    {
+      "at_mcu_ms": 3361500,
+      "command": "tasks"
+    },
+    {
+      "at_mcu_ms": 3363000,
+      "command": "health"
+    },
+    {
+      "at_mcu_ms": 3364500,
+      "command": "audit status"
+    },
+    {
+      "at_mcu_ms": 3366000,
+      "command": "rxdiag"
+    },
+    {
+      "at_mcu_ms": 3590000,
+      "command": "export"
+    },
+    {
+      "at_mcu_ms": 3594000,
+      "command": "stats"
+    },
+    {
+      "at_mcu_ms": 3595000,
+      "command": "health"
+    },
+    {
+      "at_mcu_ms": 3596000,
+      "command": "audit status"
+    },
+    {
+      "at_mcu_ms": 3597000,
+      "command": "rxdiag"
+    },
+    {
+      "at_mcu_ms": 3598000,
+      "command": "tasks"
+    }
+  ]
+}

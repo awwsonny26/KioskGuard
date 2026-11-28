@@ -1,0 +1,45 @@
+{
+  "state": "incomplete",
+  "valid": false,
+  "scenario": "os-stack-off",
+  "identity": {
+    "name": "os-stack-off",
+    "scenario": "stack-off",
+    "rtos": true,
+    "created_utc": "2026-11-15T13:38:41.285742+00:00",
+    "sha256": {
+      "diagram.json": "50c779d10a8ca884f67ed33a4e18c8158939ad5306ad39b74f1f0839c3624f5a",
+      "firmware.elf": "dad49a9d01b7b87acf76d8ca9d45c58933a1a685be43da4a3d4198ee9ead5696",
+      "firmware.hex": "5134da66a1a333b9d58adc6c754531a6b4df52af2d44cdbcf40ebca8c2293502",
+      "wokwi.toml": "dc017fe8abc2b1457bfedb24081e4c8b369f0cf0bcbb7bcc74a8d4f1362c4f6b",
+      "chips/pirfixture.chip.wasm": "06f8ebc42bb962d42a0a7a789afde0fb3492742ab28727c8f7078cf2968d3058",
+      "chips/pirfixture.chip.c": "c83cad41e3dea79d7d6263a3a51bfcc175cde1b7c36d4929e260549fc881f63a",
+      "chips/pirfixture.chip.json": "618ca4e61bbbd32da6757cc6e34a47de2d48a9c921ee9a6a174fd45fdfbcf3a4",
+      ".vscode/settings.json": "e0ebb0fd046633b54d09769134525ef002f6fc18e544699b47059b560c14443a"
+    },
+    "analyzer_method": "singleprimary; newunrunconfig; secondaryexportlimit reusedfromENV15Nov",
+    "source_stand": "os-stack-off",
+    "copied_for_run": "os-stack-off24-01",
+    "comparison_day": "2026-11-24"
+  },
+  "started_utc": "2026-11-24T16:38:28.449280+00:00",
+  "collector_sha256": "c212569759ab1c2e64177f1c97e50444e119466f30b0cd600276a65908aa4a5f",
+  "scenario_sha256": "5d772a1d44c0e29835b384904f85c0248fce26ec11db536c1e4b4da4e7b4d38f",
+  "reason": "No UART progress for30hostseconds",
+  "prior_segments": [],
+  "first_mcu_ms": null,
+  "last_mcu_ms": null,
+  "elapsed_mcu_ms": 0,
+  "samples": 0,
+  "boots": 1,
+  "max_sample_gap_ms": 0,
+  "sent_actions": 0,
+  "finished_utc": "2026-11-24T16:39:06.027433+00:00",
+  "scope": "simulator UART; native VCD and FR analysis remain separate",
+  "uart.raw_sha256": "78180caed16bd2f961b479bf27ab223ea9791293797ba1046b804b18cd1b3c37",
+  "events.jsonl_sha256": "ec42a6920ecfc7c4cc7aea72e1756ace5828b24e79aba0985841707693592a7e",
+  "native_vcd": {
+    "sha256": "7058bcb804431cb07fe1c5668f7b2544c32018424ffb1b9c1753fd3dca9e5b9a",
+    "bytes": 6878
+  }
+}

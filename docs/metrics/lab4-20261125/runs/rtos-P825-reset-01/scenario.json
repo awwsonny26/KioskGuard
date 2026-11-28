@@ -1,0 +1,51 @@
+{
+  "name": "reset",
+  "duration_ms": 60000,
+  "absolute_mcu": false,
+  "actions": [
+    {
+      "at_mcu_ms": 1000,
+      "command": "stats"
+    },
+    {
+      "at_mcu_ms": 2000,
+      "command": "rxdiag"
+    },
+    {
+      "at_mcu_ms": 6000,
+      "command": "service on"
+    },
+    {
+      "at_mcu_ms": 9000,
+      "command": "audit save"
+    },
+    {
+      "at_mcu_ms": 12000,
+      "command": "audit status"
+    },
+    {
+      "at_mcu_ms": 15000,
+      "command": "restart"
+    },
+    {
+      "at_mcu_ms": 53000,
+      "command": "stats"
+    },
+    {
+      "at_mcu_ms": 54000,
+      "command": "health"
+    },
+    {
+      "at_mcu_ms": 55000,
+      "command": "audit status"
+    },
+    {
+      "at_mcu_ms": 56000,
+      "command": "rxdiag"
+    },
+    {
+      "at_mcu_ms": 57000,
+      "command": "tasks"
+    }
+  ]
+}

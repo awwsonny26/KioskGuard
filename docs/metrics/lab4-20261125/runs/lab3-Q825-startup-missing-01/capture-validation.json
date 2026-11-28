@@ -1,0 +1,16 @@
+{
+  "utc": "2026-11-24T23:54:47.334740+00:00",
+  "source_stand": "lab3-Q825-startup-missing",
+  "collector_state": "captured_pending_native_vcd",
+  "collector_valid": true,
+  "MCUms": 25000,
+  "UART_crosscheck": {
+    "raw_lines": 101,
+    "native_decoded_lines": 113,
+    "missing_raw_lines_in_vcd": [],
+    "missing_count": 0
+  },
+  "ELF_SHA256": "f590fce01599ede617ef5132aa32283ace665a380d6b937c8135ce19d3eff636",
+  "VCD_SHA256": "3b7d435012893510a06e943cef0e7b71c1cc337b33e9dcd4816db2f8099a2c27",
+  "ownedStop_export_verified": true
+}

@@ -1,0 +1,3 @@
+BOOT project=KioskGuard lab=4 diag=6 tick_hz=1000
+HEAP create_queue items=4 bytes=64 total=128
+FATAL malloc

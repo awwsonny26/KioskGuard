@@ -1,0 +1,614 @@
+{
+  "verified": false,
+  "checks": {
+    "continuous_hour": false,
+    "collector_valid": false,
+    "one_native_BOOT": true,
+    "native_all_raw": true,
+    "nominal_IMU_OK": true,
+    "all_exports_complete": false,
+    "event_sequence": true,
+    "no_RX_drop_or_error": true,
+    "no_range_errors": true,
+    "final_export_CRC": true,
+    "last_committed_in_export": false,
+    "whole_final_counters": false,
+    "OS_heap_constant": true,
+    "all_task_stacks_positive": true,
+    "OS_runtime_monotonic": true,
+    "C_heap_no_growth": true
+  },
+  "elapsed_mcu_ms": 1861572,
+  "samples": 3712,
+  "ELF_SHA256": "8dadadbfd5404180b5669ceb791800b136b16ed417cb67d7bd764c81d5a5d50a",
+  "VCD_SHA256": "cecffa7d900ca08b0bdb6bf9b4b49008485ebb13c3cf4074b0c26d56c24c0e51",
+  "raw_SHA256": "cf42c4b6b81f965eccba26699e0c69f4cd1d9aefbeb907bdb9e7c241bdc03f5c",
+  "raw_observed_boots": 1,
+  "native_observed_boots": 1,
+  "final_journal": {
+    "records": [
+      {
+        "slot": 0,
+        "generation": 1,
+        "totals": {
+          "near": 1,
+          "shock": 0,
+          "moved": 0,
+          "light": 0,
+          "errors": 0,
+          "service_changes": 0
+        }
+      },
+      {
+        "slot": 1,
+        "generation": 2,
+        "totals": {
+          "near": 1,
+          "shock": 0,
+          "moved": 0,
+          "light": 0,
+          "errors": 0,
+          "service_changes": 1
+        }
+      },
+      {
+        "slot": 2,
+        "generation": 3,
+        "totals": {
+          "near": 1,
+          "shock": 0,
+          "moved": 0,
+          "light": 0,
+          "errors": 0,
+          "service_changes": 2
+        }
+      },
+      {
+        "slot": 3,
+        "generation": 4,
+        "totals": {
+          "near": 2,
+          "shock": 0,
+          "moved": 0,
+          "light": 0,
+          "errors": 0,
+          "service_changes": 2
+        }
+      },
+      {
+        "slot": 4,
+        "generation": 5,
+        "totals": {
+          "near": 2,
+          "shock": 0,
+          "moved": 0,
+          "light": 0,
+          "errors": 0,
+          "service_changes": 3
+        }
+      },
+      {
+        "slot": 5,
+        "generation": 6,
+        "totals": {
+          "near": 2,
+          "shock": 0,
+          "moved": 0,
+          "light": 0,
+          "errors": 0,
+          "service_changes": 4
+        }
+      },
+      {
+        "slot": 6,
+        "generation": 7,
+        "totals": {
+          "near": 3,
+          "shock": 0,
+          "moved": 0,
+          "light": 0,
+          "errors": 0,
+          "service_changes": 4
+        }
+      },
+      {
+        "slot": 7,
+        "generation": 8,
+        "totals": {
+          "near": 3,
+          "shock": 0,
+          "moved": 0,
+          "light": 0,
+          "errors": 0,
+          "service_changes": 5
+        }
+      },
+      {
+        "slot": 8,
+        "generation": 9,
+        "totals": {
+          "near": 3,
+          "shock": 0,
+          "moved": 0,
+          "light": 0,
+          "errors": 0,
+          "service_changes": 6
+        }
+      },
+      {
+        "slot": 9,
+        "generation": 10,
+        "totals": {
+          "near": 4,
+          "shock": 0,
+          "moved": 0,
+          "light": 0,
+          "errors": 0,
+          "service_changes": 6
+        }
+      },
+      {
+        "slot": 10,
+        "generation": 11,
+        "totals": {
+          "near": 4,
+          "shock": 0,
+          "moved": 0,
+          "light": 0,
+          "errors": 0,
+          "service_changes": 7
+        }
+      },
+      {
+        "slot": 11,
+        "generation": 12,
+        "totals": {
+          "near": 4,
+          "shock": 0,
+          "moved": 0,
+          "light": 0,
+          "errors": 0,
+          "service_changes": 8
+        }
+      },
+      {
+        "slot": 12,
+        "generation": 13,
+        "totals": {
+          "near": 5,
+          "shock": 0,
+          "moved": 0,
+          "light": 0,
+          "errors": 0,
+          "service_changes": 8
+        }
+      },
+      {
+        "slot": 13,
+        "generation": 14,
+        "totals": {
+          "near": 5,
+          "shock": 0,
+          "moved": 0,
+          "light": 0,
+          "errors": 0,
+          "service_changes": 9
+        }
+      },
+      {
+        "slot": 14,
+        "generation": 15,
+        "totals": {
+          "near": 5,
+          "shock": 0,
+          "moved": 0,
+          "light": 0,
+          "errors": 0,
+          "service_changes": 10
+        }
+      },
+      {
+        "slot": 15,
+        "generation": 16,
+        "totals": {
+          "near": 6,
+          "shock": 0,
+          "moved": 0,
+          "light": 0,
+          "errors": 0,
+          "service_changes": 10
+        }
+      },
+      {
+        "slot": 16,
+        "generation": 17,
+        "totals": {
+          "near": 6,
+          "shock": 0,
+          "moved": 0,
+          "light": 0,
+          "errors": 0,
+          "service_changes": 11
+        }
+      },
+      {
+        "slot": 17,
+        "generation": 18,
+        "totals": {
+          "near": 6,
+          "shock": 0,
+          "moved": 0,
+          "light": 0,
+          "errors": 0,
+          "service_changes": 12
+        }
+      },
+      {
+        "slot": 18,
+        "generation": 19,
+        "totals": {
+          "near": 7,
+          "shock": 0,
+          "moved": 0,
+          "light": 0,
+          "errors": 0,
+          "service_changes": 12
+        }
+      }
+    ],
+    "blank": 45,
+    "invalid_slots": [],
+    "latest": {
+      "slot": 18,
+      "generation": 19,
+      "totals": {
+        "near": 7,
+        "shock": 0,
+        "moved": 0,
+        "light": 0,
+        "errors": 0,
+        "service_changes": 12
+      }
+    },
+    "last_AUDIT": {
+      "gen": "18",
+      "committed": "18",
+      "near": "6",
+      "shock": "0",
+      "moved": "0",
+      "light": "0",
+      "errors": "0",
+      "service_changes": "12",
+      "busy": "0",
+      "dirty": "0",
+      "failed": "0",
+      "invalid": "0",
+      "coalesced": "0"
+    }
+  },
+  "memory": {
+    "SYSTEM": [
+      {
+        "foreground_permille": "147",
+        "stack_used": "640",
+        "heap_peak": "0",
+        "range_errors": "0",
+        "cpu": "freertos"
+      },
+      {
+        "foreground_permille": "156",
+        "stack_used": "640",
+        "heap_peak": "0",
+        "range_errors": "0",
+        "cpu": "freertos"
+      },
+      {
+        "foreground_permille": "157",
+        "stack_used": "640",
+        "heap_peak": "0",
+        "range_errors": "0",
+        "cpu": "freertos"
+      },
+      {
+        "foreground_permille": "156",
+        "stack_used": "640",
+        "heap_peak": "0",
+        "range_errors": "0",
+        "cpu": "freertos"
+      },
+      {
+        "foreground_permille": "163",
+        "stack_used": "640",
+        "heap_peak": "0",
+        "range_errors": "0",
+        "cpu": "freertos"
+      },
+      {
+        "foreground_permille": "156",
+        "stack_used": "640",
+        "heap_peak": "0",
+        "range_errors": "0",
+        "cpu": "freertos"
+      },
+      {
+        "foreground_permille": "156",
+        "stack_used": "640",
+        "heap_peak": "0",
+        "range_errors": "0",
+        "cpu": "freertos"
+      },
+      {
+        "foreground_permille": "156",
+        "stack_used": "640",
+        "heap_peak": "0",
+        "range_errors": "0",
+        "cpu": "freertos"
+      }
+    ],
+    "OS": [
+      {
+        "t": "62438",
+        "total_ms": "62400",
+        "tick_hz": "1000",
+        "ticks": "62382",
+        "switches": "257201",
+        "heap_total": "4800",
+        "free": "856",
+        "min_free": "856",
+        "msp_used": "640",
+        "lock_timeout": "0",
+        "range_errors": "0"
+      },
+      {
+        "t": "362307",
+        "total_ms": "362266",
+        "tick_hz": "1000",
+        "ticks": "362251",
+        "switches": "1481462",
+        "heap_total": "4800",
+        "free": "856",
+        "min_free": "856",
+        "msp_used": "640",
+        "lock_timeout": "0",
+        "range_errors": "0"
+      },
+      {
+        "t": "662160",
+        "total_ms": "662123",
+        "tick_hz": "1000",
+        "ticks": "662104",
+        "switches": "2708846",
+        "heap_total": "4800",
+        "free": "856",
+        "min_free": "856",
+        "msp_used": "640",
+        "lock_timeout": "0",
+        "range_errors": "0"
+      },
+      {
+        "t": "962508",
+        "total_ms": "962473",
+        "tick_hz": "1000",
+        "ticks": "962452",
+        "switches": "3926721",
+        "heap_total": "4800",
+        "free": "856",
+        "min_free": "856",
+        "msp_used": "640",
+        "lock_timeout": "0",
+        "range_errors": "0"
+      },
+      {
+        "t": "1262393",
+        "total_ms": "1262355",
+        "tick_hz": "1000",
+        "ticks": "1262337",
+        "switches": "5143772",
+        "heap_total": "4800",
+        "free": "856",
+        "min_free": "856",
+        "msp_used": "640",
+        "lock_timeout": "0",
+        "range_errors": "0"
+      },
+      {
+        "t": "1562278",
+        "total_ms": "1562240",
+        "tick_hz": "1000",
+        "ticks": "1562222",
+        "switches": "6367434",
+        "heap_total": "4800",
+        "free": "856",
+        "min_free": "856",
+        "msp_used": "640",
+        "lock_timeout": "0",
+        "range_errors": "0"
+      }
+    ],
+    "TASK": [
+      {
+        "name": "service",
+        "priority": "2",
+        "runtime_ms": "3394",
+        "stack_free_words": "239",
+        "state": "0"
+      },
+      {
+        "name": "journal",
+        "priority": "1",
+        "runtime_ms": "25150",
+        "stack_free_words": "31",
+        "state": "1"
+      },
+      {
+        "name": "IDLE",
+        "priority": "0",
+        "runtime_ms": "26494",
+        "stack_free_words": "59",
+        "state": "1"
+      },
+      {
+        "name": "sensors",
+        "priority": "3",
+        "runtime_ms": "7360",
+        "stack_free_words": "74",
+        "state": "2"
+      },
+      {
+        "name": "service",
+        "priority": "3",
+        "runtime_ms": "17993",
+        "stack_free_words": "239",
+        "state": "0"
+      },
+      {
+        "name": "journal",
+        "priority": "1",
+        "runtime_ms": "133634",
+        "stack_free_words": "25",
+        "state": "1"
+      },
+      {
+        "name": "IDLE",
+        "priority": "0",
+        "runtime_ms": "169369",
+        "stack_free_words": "59",
+        "state": "1"
+      },
+      {
+        "name": "sensors",
+        "priority": "3",
+        "runtime_ms": "41268",
+        "stack_free_words": "71",
+        "state": "2"
+      },
+      {
+        "name": "service",
+        "priority": "2",
+        "runtime_ms": "32831",
+        "stack_free_words": "235",
+        "state": "0"
+      },
+      {
+        "name": "journal",
+        "priority": "1",
+        "runtime_ms": "242763",
+        "stack_free_words": "25",
+        "state": "1"
+      },
+      {
+        "name": "IDLE",
+        "priority": "0",
+        "runtime_ms": "311484",
+        "stack_free_words": "59",
+        "state": "1"
+      },
+      {
+        "name": "sensors",
+        "priority": "3",
+        "runtime_ms": "75043",
+        "stack_free_words": "71",
+        "state": "2"
+      },
+      {
+        "name": "service",
+        "priority": "2",
+        "runtime_ms": "47524",
+        "stack_free_words": "235",
+        "state": "0"
+      },
+      {
+        "name": "journal",
+        "priority": "1",
+        "runtime_ms": "344801",
+        "stack_free_words": "25",
+        "state": "1"
+      },
+      {
+        "name": "IDLE",
+        "priority": "0",
+        "runtime_ms": "461048",
+        "stack_free_words": "59",
+        "state": "1"
+      },
+      {
+        "name": "sensors",
+        "priority": "3",
+        "runtime_ms": "109097",
+        "stack_free_words": "71",
+        "state": "2"
+      },
+      {
+        "name": "service",
+        "priority": "2",
+        "runtime_ms": "61212",
+        "stack_free_words": "235",
+        "state": "0"
+      },
+      {
+        "name": "journal",
+        "priority": "1",
+        "runtime_ms": "447825",
+        "stack_free_words": "25",
+        "state": "1"
+      },
+      {
+        "name": "IDLE",
+        "priority": "0",
+        "runtime_ms": "609700",
+        "stack_free_words": "59",
+        "state": "1"
+      },
+      {
+        "name": "sensors",
+        "priority": "3",
+        "runtime_ms": "143616",
+        "stack_free_words": "71",
+        "state": "2"
+      },
+      {
+        "name": "service",
+        "priority": "2",
+        "runtime_ms": "75858",
+        "stack_free_words": "235",
+        "state": "0"
+      },
+      {
+        "name": "journal",
+        "priority": "1",
+        "runtime_ms": "554317",
+        "stack_free_words": "25",
+        "state": "1"
+      },
+      {
+        "name": "IDLE",
+        "priority": "0",
+        "runtime_ms": "754554",
+        "stack_free_words": "59",
+        "state": "1"
+      },
+      {
+        "name": "sensors",
+        "priority": "3",
+        "runtime_ms": "177509",
+        "stack_free_words": "71",
+        "state": "2"
+      }
+    ]
+  },
+  "commit_latency_ms": {
+    "n": 21,
+    "min_ms": 15,
+    "avg_ms": 22.61904761904762,
+    "max_ms": 43,
+    "p99_ms": 43
+  },
+  "full_ACK_ms": {
+    "n": 14,
+    "min_ms": 12.047525,
+    "avg_ms": 12.766823214285715,
+    "max_ms": 15.987525
+  },
+  "exports": 7,
+  "scope": "One continuous MCUhour on one frozenELF. FinalCRC/memory outcomes do not erase a failed rotation previously measured in FR/S3. TASK/HAL allocation remains quantized; GPIOtime is a model measurement."
+}

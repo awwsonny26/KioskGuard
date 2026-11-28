@@ -1,0 +1,62 @@
+{
+  "state": "captured_pending_native_vcd",
+  "valid": true,
+  "scenario": "powercut-recovery",
+  "identity": {
+    "name": "lab3-Q825-powercut-64",
+    "scenario": "powercut",
+    "rtos": false,
+    "created_utc": "2026-11-25T00:26:10.590822+00:00",
+    "sha256": {
+      "diagram.json": "b3f295c71bb2ed1015c0e0b789018f2f168345c6b06d99568bd5ceda8cf61bc1",
+      "firmware.elf": "f590fce01599ede617ef5132aa32283ace665a380d6b937c8135ce19d3eff636",
+      "firmware.hex": "e21495e879371f867c14fcb43c3bc5fc7a1ff618fac03f2f8c1c44c652cd85f6",
+      "wokwi.toml": "02fca82977fa088a7417431ff4a73eaef1ed1d0cef68d8bde50ef52b364826df",
+      "chips/kginputs.chip.wasm": "6c6489e68c96363f6e2a0aeb8f6f10a20bd68fe85cd9796b76a72567994667dd",
+      "chips/kginputs.chip.c": "5eb16f6d6680ffbf6aa6b6329dc2bf50db1a08f94a52f265f7a7e559d4869eb2",
+      "chips/kginputs.chip.json": "d6172ba95a98085a0544458e8e34ac18309cc8848bde3659d07ceed3bf2ae9c7",
+      ".vscode/settings.json": "322d3b0348d3eca3016eb6b510bdd1413a3a74bfce34138fe53fcc1a1bad6c1e",
+      "storage-image.bin": "e5f7c53d0d879175b0a4808c091f836a6674a943157c285c14fa013a2156716b"
+    },
+    "analyzer_method": "singleprimary; newunrunconfig; secondaryexportlimit reusedfromENV15Nov",
+    "derived_from": "lab3-P825-startup-missing",
+    "instrumentation": "SeparateOREcounteraddedidenticallybothversions; originalinterfacesprefixpreserved; newELFidentitiesrequireownchecks",
+    "comparison_day": "2026-11-25",
+    "comparison_timezone": "Europe/Kyiv",
+    "candidate": "Q1baselineRXNEIRQ; currentpairedshortsrequired; notfrozen",
+    "powercut": {
+      "source_run": "runs/lab3-Q825-FR-observed-01",
+      "raw_sha256": "78d057b07f3bfaf23631dd591003c4616cb9ae8d476683d7580201bbdb2e4017",
+      "exported_image_sha256": "1af486ff753450cd3aa014e3b7da0153c244f4ab32fe6a947c25811d41888bc6",
+      "latest_committed_generation": 64,
+      "latest_slot": 63,
+      "next_generation": 65,
+      "present_bytes": 64,
+      "expected_generation": 65,
+      "scope": "Preserved own model flash restarted after host-controlled page rotation and torn next audit-save image; not live physical brownout."
+    },
+    "source_stand": "lab3-Q825-powercut-64",
+    "copied_for_run": "lab3-Q825-powercut-64-01"
+  },
+  "started_utc": "2026-11-25T00:26:48.826312+00:00",
+  "collector_sha256": "8131f3a5d8f4f5cca62db3be8ab77e878bfe1f07f32a332e2395d7f04343656c",
+  "scenario_sha256": "c922c244d14610631bddb7045a93b6ca26ae9945bf33ff5ef73a4bed4769d51b",
+  "prior_segments": [],
+  "large_sample_gap_failures": [],
+  "bounded_sample_continuity": true,
+  "first_mcu_ms": 500,
+  "last_mcu_ms": 30817,
+  "elapsed_mcu_ms": 30317,
+  "samples": 60,
+  "boots": 1,
+  "max_sample_gap_ms": 1317,
+  "sent_actions": 14,
+  "finished_utc": "2026-11-25T00:27:21.833476+00:00",
+  "scope": "simulator UART; native VCD and FR analysis remain separate",
+  "uart.raw_sha256": "a0225714295fb8442206dd58e3f94b3a99a1f5297adcedfc54d54b09e7fe8e27",
+  "events.jsonl_sha256": "deda02c46874b2046cad560bb4f6c4e70287b3f0fd62b8db2ccbe874c1716541",
+  "native_vcd": {
+    "sha256": "ac151c1169eb598f01d92cee59a1ffccd88ec82fd878fc560204ef7899b17b0d",
+    "bytes": 8044242
+  }
+}

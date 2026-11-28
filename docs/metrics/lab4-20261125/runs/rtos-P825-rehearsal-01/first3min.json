@@ -1,0 +1,21 @@
+{
+  "verified": true,
+  "scenario": "rehearsal",
+  "checks": {
+    "MCU_first3minutes": true,
+    "at_most_one_raw_BOOT": true,
+    "no_reset_after_first_SAMPLE": true,
+    "continuous": true,
+    "noFATAL": true,
+    "nominal_IMU_OK": true
+  },
+  "samples": 377,
+  "elapsed_mcu_ms": 188881,
+  "max_gap_ms": 1381,
+  "raw_prefix_bytes": 51667,
+  "raw_prefix_sha256": "3bb92e2ae6f132a4e14ea09b5629c09d58176eee1e2722874872723ccee14c0e",
+  "ELF_SHA256": "8dadadbfd5404180b5669ceb791800b136b16ed417cb67d7bd764c81d5a5d50a",
+  "utc": "2026-11-25T00:36:13.818552+00:00",
+  "raw_observed_boots": 1,
+  "scope": "First3MCUminutes UART progress; initial RFC prefix may be absent, final nativeBOOTcount/hour/VCD validation still required"
+}

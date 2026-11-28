@@ -1,0 +1,44 @@
+{
+  "state": "diagnostic_captured",
+  "valid": true,
+  "scenario": "os-notify",
+  "identity": {
+    "name": "os-notify",
+    "scenario": "notify",
+    "rtos": true,
+    "created_utc": "2026-11-15T13:38:41.282138+00:00",
+    "sha256": {
+      "diagram.json": "b463d0b9390881e922bf4f43bcdf4d43358cdc1cc6e7ca6943fa28d7f89a1ad4",
+      "firmware.elf": "98709778c7a895d95f6aea6c49d38cb5e83eebe822f0c10a47d3a2dfd0a2c145",
+      "firmware.hex": "a5a9f8986a4f10257e96cc9efac1523c5307bc166676cd8275a9342278cb642c",
+      "wokwi.toml": "dc017fe8abc2b1457bfedb24081e4c8b369f0cf0bcbb7bcc74a8d4f1362c4f6b",
+      "chips/pirfixture.chip.wasm": "06f8ebc42bb962d42a0a7a789afde0fb3492742ab28727c8f7078cf2968d3058",
+      "chips/pirfixture.chip.c": "c83cad41e3dea79d7d6263a3a51bfcc175cde1b7c36d4929e260549fc881f63a",
+      "chips/pirfixture.chip.json": "618ca4e61bbbd32da6757cc6e34a47de2d48a9c921ee9a6a174fd45fdfbcf3a4",
+      ".vscode/settings.json": "e0ebb0fd046633b54d09769134525ef002f6fc18e544699b47059b560c14443a"
+    },
+    "analyzer_method": "singleprimary; newunrunconfig; secondaryexportlimit reusedfromENV15Nov",
+    "source_stand": "os-notify",
+    "copied_for_run": "os-notify24-01",
+    "comparison_day": "2026-11-24"
+  },
+  "started_utc": "2026-11-24T16:39:55.606784+00:00",
+  "collector_sha256": "c212569759ab1c2e64177f1c97e50444e119466f30b0cd600276a65908aa4a5f",
+  "scenario_sha256": "6d644f48303e7ef142fb9ca32b9d79603d77bc80b6259ad9f2176042b2dafdea",
+  "prior_segments": [],
+  "first_mcu_ms": null,
+  "last_mcu_ms": null,
+  "elapsed_mcu_ms": 0,
+  "samples": 0,
+  "boots": 1,
+  "max_sample_gap_ms": 0,
+  "sent_actions": 0,
+  "finished_utc": "2026-11-24T16:40:03.459808+00:00",
+  "scope": "simulator UART; native VCD and FR analysis remain separate",
+  "uart.raw_sha256": "02ab54aa03c08cc2e62707127b429e2dead2f373cdac291a7867521e2641c631",
+  "events.jsonl_sha256": "b29b6b7a28d5eefbbfa692793123975bcc43f1e1c699a6e79bfb5194ba5bf6e8",
+  "native_vcd": {
+    "sha256": "7b83d0a963f9de63f2543fdcede08c5ea838d18440aface58fcb1d21f51525b6",
+    "bytes": 336111
+  }
+}

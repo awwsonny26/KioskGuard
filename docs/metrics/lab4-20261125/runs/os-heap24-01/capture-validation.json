@@ -1,0 +1,19 @@
+{
+  "utc": "2026-11-24T16:39:54.289708+00:00",
+  "source_stand": "os-heap",
+  "collector_state": "diagnostic_captured",
+  "collector_valid": true,
+  "MCUms": 0,
+  "UART_crosscheck": {
+    "raw_lines": 3,
+    "native_decoded_lines": 3,
+    "missing_raw_lines_in_vcd": [],
+    "missing_count": 0
+  },
+  "ELF_SHA256": "3c5717a152eb1d258b6272b54fe6221600d5c4e5d61d3d0360f35e6b7b53e361",
+  "VCD_SHA256": "bfc867b763e98729e51c47e3aa6228585cf624b7fe9c1b377356ba3db31a9fec",
+  "ownedStop_export_verified": true,
+  "OS_verified": true,
+  "records": null,
+  "done": "FATAL malloc"
+}

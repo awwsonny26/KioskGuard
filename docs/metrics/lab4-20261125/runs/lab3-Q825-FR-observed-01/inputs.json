@@ -1,0 +1,24 @@
+{
+  "name": "lab3-Q825-FR-observed",
+  "scenario": "FR",
+  "rtos": false,
+  "created_utc": "2026-11-24T22:01:33.189487+00:00",
+  "sha256": {
+    "diagram.json": "7666b5f100d7f063e0b660aabc14951bd343182d4a17be74b5ab4278611e33c4",
+    "firmware.elf": "f590fce01599ede617ef5132aa32283ace665a380d6b937c8135ce19d3eff636",
+    "firmware.hex": "c1baf73c85e6c7d3720fb77d90125a5f478987a5cb59fee7263ad936d8c963b8",
+    "wokwi.toml": "02fca82977fa088a7417431ff4a73eaef1ed1d0cef68d8bde50ef52b364826df",
+    "chips/kginputs.chip.wasm": "4cef8e0d11b1add27a74b28a35d667d48caf5145a0af13afc4dae339f6829008",
+    "chips/kginputs.chip.c": "d8c9401a6400546a6ee11598ce8e0f5a2b5c6c04ee3d6e8d1b5544dc7359cef3",
+    "chips/kginputs.chip.json": "d6172ba95a98085a0544458e8e34ac18309cc8848bde3659d07ceed3bf2ae9c7",
+    ".vscode/settings.json": "cb9ec869e085bff7e73582be4976978df1489add2ee070ab578a6e235c92191e"
+  },
+  "analyzer_method": "one primary 10M buffer; same product pins and UART for paired versions",
+  "comparison_day": "2026-11-25",
+  "derived_from": "lab3-P825-FR-observed",
+  "instrumentation": "SeparateOREcounteraddedidenticallybothversions; originalinterfacesprefixpreserved; newELFidentitiesrequireownchecks",
+  "comparison_timezone": "Europe/Kyiv",
+  "candidate": "Q1baselineRXNEIRQ; currentpairedshortsrequired; notfrozen",
+  "source_stand": "lab3-Q825-FR-observed",
+  "copied_for_run": "lab3-Q825-FR-observed-01"
+}

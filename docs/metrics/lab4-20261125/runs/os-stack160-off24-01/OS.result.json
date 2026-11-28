@@ -1,0 +1,104 @@
+{
+  "input_identity": {
+    "name": "os-stack-off",
+    "scenario": "stack-off",
+    "rtos": true,
+    "created_utc": "2026-11-24T16:39:48.488569+00:00",
+    "sha256": {
+      "diagram.json": "50c779d10a8ca884f67ed33a4e18c8158939ad5306ad39b74f1f0839c3624f5a",
+      "firmware.elf": "6fe4880319513d87064f84d565eafb5f930e3a0f9043f7e30f89a78fc517d7df",
+      "firmware.hex": "5ffb2a71957115c97cdfb16a1bcdd2b1ca8c70bf10a56758f0fc11926f949248",
+      "wokwi.toml": "dc017fe8abc2b1457bfedb24081e4c8b369f0cf0bcbb7bcc74a8d4f1362c4f6b",
+      "chips/pirfixture.chip.wasm": "06f8ebc42bb962d42a0a7a789afde0fb3492742ab28727c8f7078cf2968d3058",
+      "chips/pirfixture.chip.c": "c83cad41e3dea79d7d6263a3a51bfcc175cde1b7c36d4929e260549fc881f63a",
+      "chips/pirfixture.chip.json": "618ca4e61bbbd32da6757cc6e34a47de2d48a9c921ee9a6a174fd45fdfbcf3a4",
+      ".vscode/settings.json": "e0ebb0fd046633b54d09769134525ef002f6fc18e544699b47059b560c14443a"
+    },
+    "analyzer_method": "singleprimary; newunrunconfig; secondaryexportlimit reusedfromENV15Nov",
+    "stack_words": 160,
+    "derived_from": "stands/os-stack-off",
+    "reason": "limitdeepovershoot;referenceactualused167words",
+    "source_stand": "os-stack160-off",
+    "copied_for_run": "os-stack160-off24-01",
+    "comparison_day": "2026-11-24"
+  },
+  "raw_sha256": "0cbd7ff81d543b05352c753a75c505ea24f362ef4dd7ae0e17c9322917048522",
+  "uart_record_source": "RFC2217 crosschecked with native VCD",
+  "independent_uart_crosscheck": true,
+  "vcd_sha256": "9aa576bfc5773f22f049f3cc9a703df41f2f2fede9dff4384b3199c88ec2daad",
+  "window_ns": [
+    3552525,
+    14003050
+  ],
+  "os_cost_window_ns": [
+    9931200,
+    14003050
+  ],
+  "uart_missing": [],
+  "done_or_fatal": null,
+  "mode": "os-stack-off",
+  "method": "Native GPIO intervals and independently decoded1152008N1 UART. All diagnostic events after BOOT retained; tick/task-tag cost starts at first kernel-tick GPIO rise (HAL-only startup/reconfiguration excluded), ends at done/fatal wire end. Task tags include ISR/scheduler attribution; HAL1ms runtime quantized. Tick and task shares overlap.",
+  "systick_wrapper": {
+    "width_us": {
+      "n": 4,
+      "min_us": 17.975,
+      "avg_us": 26.99375,
+      "max_us": 53.0,
+      "p99_us": 53.0
+    },
+    "period_us": {
+      "n": 3,
+      "min_us": 999.975,
+      "avg_us": 999.975,
+      "max_us": 999.975,
+      "p99_us": 999.975
+    },
+    "window_share_pct": 2.6517430651914977
+  },
+  "kernel_tick": {
+    "width_us": {
+      "n": 5,
+      "min_us": 12.525,
+      "avg_us": 19.715,
+      "max_us": 47.5,
+      "p99_us": 47.5
+    },
+    "period_us": {
+      "n": 4,
+      "min_us": 999.925,
+      "avg_us": 1000.025,
+      "max_us": 1000.175,
+      "p99_us": 1000.175
+    },
+    "window_share_pct": 2.4208897675503764
+  },
+  "boot_identity_matches": true,
+  "native_boot_text": "BOOT project=KioskGuard lab=4 diag=5 tick_hz=1000",
+  "records": [
+    "STACK begin words=160 check=0"
+  ],
+  "verified": null,
+  "task_tag_pct": {
+    "0": 2.449132458219237,
+    "1": 1.6393040018664735,
+    "2": 0.0,
+    "3": 95.91156353991428
+  },
+  "chronology_first100": [
+    {
+      "start_ns": 9931200,
+      "end_ns": 13836575,
+      "task_code": 3
+    },
+    {
+      "start_ns": 13836575,
+      "end_ns": 13903325,
+      "task_code": 1
+    },
+    {
+      "start_ns": 13903325,
+      "end_ns": 14003050,
+      "task_code": 0
+    }
+  ]
+}

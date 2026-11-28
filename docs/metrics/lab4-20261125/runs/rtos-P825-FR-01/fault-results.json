@@ -1,0 +1,48 @@
+{
+  "verified": true,
+  "checks": {
+    "one_error": true,
+    "one_recovered": true,
+    "PIR_continues": true,
+    "ADC_continues": true,
+    "heartbeat_continues": true,
+    "retry_attempts": true,
+    "native_all_raw": true
+  },
+  "raw_SHA256": "2ef7051d26199539988b453596945b2335caa03ebf0611c01a73c68f6c0f6e4c",
+  "VCD_SHA256": "7a9153a1788fdb792e90bbb5b213d78f44f2cf5d147d6f9e5b8e60e1ddf03f4e",
+  "SDA_low_ns": [
+    610000000000,
+    614000000000
+  ],
+  "ERROR_fullwire_after_clamp_ms": 55.642381,
+  "RECOVERED_fullwire_after_release_ms": 30.824456,
+  "IMU_timeout_spans_us": {
+    "n": 4,
+    "min_us": 4482.15,
+    "avg_us": 4750.081249999999,
+    "max_us": 4845.9,
+    "p99_us": 4845.9
+  },
+  "retry_start_period_us": {
+    "n": 3,
+    "min_us": 999979.15,
+    "avg_us": 1001524.7166666667,
+    "max_us": 1004608.575,
+    "p99_us": 1004608.575
+  },
+  "PIR": [
+    {
+      "rise_ns": 610000000000,
+      "fall_ns": 614000000000,
+      "markers": 1,
+      "events": 1,
+      "policy_us": 11365.825,
+      "uart_complete_us": 24357.381
+    }
+  ],
+  "ADC_release_count": 80,
+  "heartbeat_lines": 4,
+  "LIGHT_changed_lines": 1,
+  "method": "Observed continuous PB9low3..10s identifies configured610..614s clamp. PA6/PA4/PA1 and decodedUART independently show timeout,retry,PIR,ADC,heartbeat. Allwithin one model clock; GPIOspan includes interrupts/waiting."
+}

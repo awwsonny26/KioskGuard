@@ -1,0 +1,5194 @@
+{
+  "method": "Final measured linked ELF sections; text symbols attributed by DWARF addr2line and map cross references. LTO inlining can move code into callers; symbol attribution is not pre-link object size. OS heap includes dynamic task stacks/TCBs/mutex; do not add them twice.",
+  "toolchain": "arm-none-eabi-gcc (15:13.2.rel1-2) 13.2.1 20231009",
+  "versions": {
+    "lab3": {
+      "elf_sha256": "f590fce01599ede617ef5132aa32283ace665a380d6b937c8135ce19d3eff636",
+      "map_sha256": "ecf7efdc80f72d0e3bb4fc3ec553222fc4374ac7b465f55391ac42c8826e0f20",
+      "sections": {
+        ".isr_vector": {
+          "bytes": 192,
+          "address": 134217728
+        },
+        ".text": {
+          "bytes": 19232,
+          "address": 134217920
+        },
+        ".rodata": {
+          "bytes": 2240,
+          "address": 134237152
+        },
+        ".ARM": {
+          "bytes": 8,
+          "address": 134239392
+        },
+        ".init_array": {
+          "bytes": 4,
+          "address": 134239400
+        },
+        ".fini_array": {
+          "bytes": 4,
+          "address": 134239404
+        },
+        ".data": {
+          "bytes": 12,
+          "address": 536870912
+        },
+        ".bss": {
+          "bytes": 3668,
+          "address": 536870928
+        },
+        "._user_heap_stack": {
+          "bytes": 4612,
+          "address": 536874596
+        },
+        ".ARM.attributes": {
+          "bytes": 40,
+          "address": 0
+        },
+        ".comment": {
+          "bytes": 38,
+          "address": 0
+        },
+        ".debug_info": {
+          "bytes": 107716,
+          "address": 0
+        },
+        ".debug_abbrev": {
+          "bytes": 14506,
+          "address": 0
+        },
+        ".debug_loclists": {
+          "bytes": 19922,
+          "address": 0
+        },
+        ".debug_aranges": {
+          "bytes": 600,
+          "address": 0
+        },
+        ".debug_rnglists": {
+          "bytes": 2742,
+          "address": 0
+        },
+        ".debug_line": {
+          "bytes": 39376,
+          "address": 0
+        },
+        ".debug_str": {
+          "bytes": 28265,
+          "address": 0
+        },
+        ".debug_frame": {
+          "bytes": 2064,
+          "address": 0
+        },
+        ".debug_loc": {
+          "bytes": 143,
+          "address": 0
+        },
+        ".debug_ranges": {
+          "bytes": 56,
+          "address": 0
+        },
+        ".debug_line_str": {
+          "bytes": 312,
+          "address": 0
+        }
+      },
+      "flash_bytes": 21692,
+      "data_bss_bytes": 3680,
+      "stack_reserved_bytes": 4096,
+      "c_heap_reserved_bytes": 512,
+      "os_heap_reserved_bytes": 0,
+      "task_stack_reserved_bytes": 0,
+      "text_by_linked_source": {
+        "./firmware/startup_stm32c031xx.s": 2,
+        "/workspace/firmware/Core/Src/stm32c0xx_it.c": 1092,
+        "/build/gcc-arm-none-eabi-Kb2Qbx/gcc-arm-none-eabi-13.2.rel1/build/arm-none-eabi/thumb/v6-m/nofp/libgcc/../../../../../../libgcc/config/arm/lib1funcs.S": 114,
+        "/workspace/firmware/Core/Src/system_stm32c0xx.c": 16,
+        "/workspace/firmware/App/audit.c": 494,
+        "/workspace/firmware/Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_flash.c": 148,
+        "/workspace/firmware/Platform/textfmt.c": 454,
+        "/workspace/firmware/Platform/nvflash.c": 390,
+        "./firmware/Core/Src/sysmem.c": 24,
+        "/workspace/firmware/Devices/imu.c": 278,
+        "/workspace/firmware/Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_gpio.c": 944,
+        "/workspace/firmware/Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_uart.c": 2028,
+        "/workspace/firmware/Platform/bus.c": 520,
+        "/workspace/firmware/App/kiosk.c": 448,
+        "/workspace/firmware/Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_rcc.c": 112,
+        "/workspace/firmware/Platform/runtime_measured.c": 1784,
+        "/build/gcc-arm-none-eabi-Kb2Qbx/gcc-arm-none-eabi-13.2.rel1/build/arm-none-eabi/thumb/v6-m/nofp/libgcc/../../../../../../libgcc/config/arm/bpabi-v6m.S": 62,
+        "/workspace/firmware/Platform/boottext.c": 66,
+        "/workspace/firmware/Core/Src/main.c": 7992,
+        "/build/newlib-38V0JC/newlib-4.4.0.20231231/build_nano/arm-none-eabi/thumb/v6-m/nofp/newlib/../../../../../../newlib/libc/string/memcmp.c": 70,
+        "/build/newlib-38V0JC/newlib-4.4.0.20231231/build_nano/arm-none-eabi/thumb/v6-m/nofp/newlib/../../../../../../newlib/libc/misc/init.c": 72,
+        "/build/gcc-arm-none-eabi-Kb2Qbx/gcc-arm-none-eabi-13.2.rel1/build/arm-none-eabi/thumb/v6-m/nofp/libgcc/../../../../../../libgcc/libgcc2.c": 588,
+        "/workspace/firmware/Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal.c": 92,
+        "/workspace/firmware/Drivers/STM32C0xx_HAL_Driver/Inc/stm32c0xx_ll_adc.h": 116,
+        "/build/newlib-38V0JC/newlib-4.4.0.20231231/build_nano/arm-none-eabi/thumb/v6-m/nofp/newlib/../../../../../../newlib/libc/machine/arm/strcmp-armv6m.S": 132,
+        "/build/newlib-38V0JC/newlib-4.4.0.20231231/build_nano/arm-none-eabi/thumb/v6-m/nofp/newlib/../../../../../../newlib/libc/machine/arm/../../string/memcpy.c": 140,
+        "/build/newlib-38V0JC/newlib-4.4.0.20231231/build_nano/arm-none-eabi/thumb/v6-m/nofp/newlib/../../../../../../newlib/libc/string/memset.c": 166,
+        "??": 726
+      },
+      "text_symbols": [
+        {
+          "address": 134237124,
+          "bytes": 2,
+          "kind": "T",
+          "name": "Default_Handler",
+          "source": "./firmware/startup_stm32c031xx.s:109"
+        },
+        {
+          "address": 134225886,
+          "bytes": 2,
+          "kind": "T",
+          "name": "HardFault_Handler",
+          "source": "/workspace/firmware/Core/Src/stm32c0xx_it.c:103"
+        },
+        {
+          "address": 134225884,
+          "bytes": 2,
+          "kind": "T",
+          "name": "NMI_Handler",
+          "source": "/workspace/firmware/Core/Src/stm32c0xx_it.c:75"
+        },
+        {
+          "address": 134225890,
+          "bytes": 2,
+          "kind": "T",
+          "name": "PendSV_Handler",
+          "source": "/workspace/firmware/Core/Src/stm32c0xx_it.c:129"
+        },
+        {
+          "address": 134225888,
+          "bytes": 2,
+          "kind": "T",
+          "name": "SVC_Handler",
+          "source": "/workspace/firmware/Core/Src/stm32c0xx_it.c:124"
+        },
+        {
+          "address": 134228436,
+          "bytes": 8,
+          "kind": "T",
+          "name": "__aeabi_idivmod",
+          "source": "/build/gcc-arm-none-eabi-Kb2Qbx/gcc-arm-none-eabi-13.2.rel1/build/arm-none-eabi/thumb/v6-m/nofp/libgcc/../../../../../../libgcc/config/arm/lib1funcs.S:1346"
+        },
+        {
+          "address": 134227968,
+          "bytes": 8,
+          "kind": "T",
+          "name": "__aeabi_uidivmod",
+          "source": "/build/gcc-arm-none-eabi-Kb2Qbx/gcc-arm-none-eabi-13.2.rel1/build/arm-none-eabi/thumb/v6-m/nofp/libgcc/../../../../../../libgcc/config/arm/lib1funcs.S:1134"
+        },
+        {
+          "address": 134227004,
+          "bytes": 16,
+          "kind": "T",
+          "name": "SystemInit",
+          "source": "/workspace/firmware/Core/Src/system_stm32c0xx.c:143"
+        },
+        {
+          "address": 134219666,
+          "bytes": 16,
+          "kind": "t",
+          "name": "put",
+          "source": "/workspace/firmware/App/audit.c:12 (discriminator 3)"
+        },
+        {
+          "address": 134227660,
+          "bytes": 18,
+          "kind": "T",
+          "name": "__gnu_thumb1_case_uqi",
+          "source": "/build/gcc-arm-none-eabi-Kb2Qbx/gcc-arm-none-eabi-13.2.rel1/build/arm-none-eabi/thumb/v6-m/nofp/libgcc/../../../../../../libgcc/config/arm/lib1funcs.S:2098"
+        },
+        {
+          "address": 134223880,
+          "bytes": 20,
+          "kind": "t",
+          "name": "HAL_FLASH_Lock.isra.0",
+          "source": "/workspace/firmware/Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_flash.c:454"
+        },
+        {
+          "address": 134227680,
+          "bytes": 20,
+          "kind": "T",
+          "name": "__gnu_thumb1_case_uhi",
+          "source": "/build/gcc-arm-none-eabi-Kb2Qbx/gcc-arm-none-eabi-13.2.rel1/build/arm-none-eabi/thumb/v6-m/nofp/libgcc/../../../../../../libgcc/config/arm/lib1funcs.S:2137"
+        },
+        {
+          "address": 134221640,
+          "bytes": 20,
+          "kind": "t",
+          "name": "append",
+          "source": "/workspace/firmware/Platform/textfmt.c:7"
+        },
+        {
+          "address": 134225728,
+          "bytes": 22,
+          "kind": "t",
+          "name": "kg_format",
+          "source": "/workspace/firmware/Platform/textfmt.c:45"
+        },
+        {
+          "address": 134219682,
+          "bytes": 22,
+          "kind": "t",
+          "name": "kg_nvflash_io",
+          "source": "/workspace/firmware/Platform/nvflash.c:35"
+        },
+        {
+          "address": 134219644,
+          "bytes": 22,
+          "kind": "t",
+          "name": "word",
+          "source": "/workspace/firmware/App/audit.c:8"
+        },
+        {
+          "address": 134237020,
+          "bytes": 24,
+          "kind": "T",
+          "name": "kg_heap_peak",
+          "source": "./firmware/Core/Src/sysmem.c:86"
+        },
+        {
+          "address": 134219550,
+          "bytes": 26,
+          "kind": "t",
+          "name": "signed_word",
+          "source": "/workspace/firmware/Devices/imu.c:4"
+        },
+        {
+          "address": 134225924,
+          "bytes": 28,
+          "kind": "T",
+          "name": "EXTI4_15_IRQHandler",
+          "source": "/workspace/firmware/Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_gpio.c:494"
+        },
+        {
+          "address": 134225892,
+          "bytes": 32,
+          "kind": "T",
+          "name": "SysTick_Handler",
+          "source": "/workspace/firmware/Core/Src/stm32c0xx_it.c:150"
+        },
+        {
+          "address": 134221184,
+          "bytes": 32,
+          "kind": "t",
+          "name": "UART_DMAAbortOnError",
+          "source": "/workspace/firmware/Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_uart.c:3793"
+        },
+        {
+          "address": 134219516,
+          "bytes": 34,
+          "kind": "t",
+          "name": "write_register",
+          "source": "/workspace/firmware/Platform/bus.c:116"
+        },
+        {
+          "address": 134218276,
+          "bytes": 36,
+          "kind": "t",
+          "name": "HAL_FLASH_Unlock",
+          "source": "/workspace/firmware/Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_flash.c:427"
+        },
+        {
+          "address": 134223472,
+          "bytes": 36,
+          "kind": "t",
+          "name": "kg_request_baseline.constprop.0",
+          "source": "/workspace/firmware/App/kiosk.c:63"
+        },
+        {
+          "address": 134224476,
+          "bytes": 36,
+          "kind": "t",
+          "name": "read_bytes",
+          "source": "/workspace/firmware/Platform/nvflash.c:6"
+        },
+        {
+          "address": 134218236,
+          "bytes": 40,
+          "kind": "t",
+          "name": "HAL_RCC_GetPCLK1Freq",
+          "source": "/workspace/firmware/Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_rcc.c:925 (discriminator 1)"
+        },
+        {
+          "address": 134219476,
+          "bytes": 40,
+          "kind": "t",
+          "name": "read_register",
+          "source": "/workspace/firmware/Platform/bus.c:109"
+        },
+        {
+          "address": 134218928,
+          "bytes": 50,
+          "kind": "t",
+          "name": "UART_TxISR_16BIT.part.0",
+          "source": "/workspace/firmware/Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_uart.c:3987"
+        },
+        {
+          "address": 134218978,
+          "bytes": 50,
+          "kind": "t",
+          "name": "UART_TxISR_8BIT",
+          "source": "/workspace/firmware/Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_uart.c:3990"
+        },
+        {
+          "address": 134218928,
+          "bytes": 50,
+          "kind": "t",
+          "name": "UART_TxISR_8BIT.part.0",
+          "source": "/workspace/firmware/Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_uart.c:3987"
+        },
+        {
+          "address": 134227020,
+          "bytes": 52,
+          "kind": "T",
+          "name": "I2C1_IRQHandler",
+          "source": "/workspace/firmware/Platform/bus.c:10"
+        },
+        {
+          "address": 134223240,
+          "bytes": 52,
+          "kind": "t",
+          "name": "kg_audit_crc.constprop.0",
+          "source": "/workspace/firmware/App/audit.c:14"
+        },
+        {
+          "address": 134219028,
+          "bytes": 54,
+          "kind": "t",
+          "name": "UART_TxISR_16BIT",
+          "source": "/workspace/firmware/Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_uart.c:4021"
+        },
+        {
+          "address": 134220704,
+          "bytes": 60,
+          "kind": "t",
+          "name": "HAL_UART_ErrorCallback.part.0",
+          "source": "/workspace/firmware/Platform/runtime_measured.c:150"
+        },
+        {
+          "address": 134229036,
+          "bytes": 60,
+          "kind": "T",
+          "name": "__clzsi2",
+          "source": "/build/gcc-arm-none-eabi-Kb2Qbx/gcc-arm-none-eabi-13.2.rel1/build/arm-none-eabi/thumb/v6-m/nofp/libgcc/../../../../../../libgcc/config/arm/lib1funcs.S:1703"
+        },
+        {
+          "address": 134228448,
+          "bytes": 62,
+          "kind": "T",
+          "name": "__aeabi_uldivmod",
+          "source": "/build/gcc-arm-none-eabi-Kb2Qbx/gcc-arm-none-eabi-13.2.rel1/build/arm-none-eabi/thumb/v6-m/nofp/libgcc/../../../../../../libgcc/config/arm/bpabi-v6m.S:148"
+        },
+        {
+          "address": 134219082,
+          "bytes": 62,
+          "kind": "t",
+          "name": "await_flag",
+          "source": "/workspace/firmware/Platform/bus.c:44"
+        },
+        {
+          "address": 134225750,
+          "bytes": 66,
+          "kind": "t",
+          "name": "kg_boot_printf",
+          "source": "/workspace/firmware/Platform/boottext.c:5"
+        },
+        {
+          "address": 134225816,
+          "bytes": 68,
+          "kind": "T",
+          "name": "__io_putchar",
+          "source": "/workspace/firmware/Core/Src/main.c:69"
+        },
+        {
+          "address": 134219576,
+          "bytes": 68,
+          "kind": "t",
+          "name": "length2",
+          "source": "/workspace/firmware/App/kiosk.c:4"
+        },
+        {
+          "address": 134227588,
+          "bytes": 70,
+          "kind": "T",
+          "name": "memcmp",
+          "source": "/build/newlib-38V0JC/newlib-4.4.0.20231231/build_nano/arm-none-eabi/thumb/v6-m/nofp/newlib/../../../../../../newlib/libc/string/memcmp.c:49"
+        },
+        {
+          "address": 134218164,
+          "bytes": 72,
+          "kind": "t",
+          "name": "HAL_RCC_GetSysClockFreq",
+          "source": "/workspace/firmware/Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_rcc.c:872"
+        },
+        {
+          "address": 134227072,
+          "bytes": 72,
+          "kind": "T",
+          "name": "__libc_init_array",
+          "source": "/build/newlib-38V0JC/newlib-4.4.0.20231231/build_nano/arm-none-eabi/thumb/v6-m/nofp/newlib/../../../../../../newlib/libc/misc/init.c:31"
+        },
+        {
+          "address": 134219704,
+          "bytes": 88,
+          "kind": "t",
+          "name": "inputs",
+          "source": "/workspace/firmware/Platform/runtime_measured.c:97"
+        },
+        {
+          "address": 134228512,
+          "bytes": 90,
+          "kind": "T",
+          "name": "__aeabi_lmul",
+          "source": "/build/gcc-arm-none-eabi-Kb2Qbx/gcc-arm-none-eabi-13.2.rel1/build/arm-none-eabi/thumb/v6-m/nofp/libgcc/../../../../../../libgcc/libgcc2.c:529"
+        },
+        {
+          "address": 134228512,
+          "bytes": 90,
+          "kind": "T",
+          "name": "__muldi3",
+          "source": "/build/gcc-arm-none-eabi-Kb2Qbx/gcc-arm-none-eabi-13.2.rel1/build/arm-none-eabi/thumb/v6-m/nofp/libgcc/../../../../../../libgcc/libgcc2.c:529"
+        },
+        {
+          "address": 134222072,
+          "bytes": 92,
+          "kind": "t",
+          "name": "FLASH_WaitForLastOperation.constprop.0",
+          "source": "/workspace/firmware/Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_flash.c:586 (discriminator 1)"
+        },
+        {
+          "address": 134218072,
+          "bytes": 92,
+          "kind": "t",
+          "name": "HAL_InitTick",
+          "source": "/workspace/firmware/Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal.c:243"
+        },
+        {
+          "address": 134222328,
+          "bytes": 92,
+          "kind": "t",
+          "name": "kg_imu_start.constprop.0",
+          "source": "/workspace/firmware/Devices/imu.c:7"
+        },
+        {
+          "address": 134220268,
+          "bytes": 104,
+          "kind": "t",
+          "name": "HAL_UART_RxCpltCallback",
+          "source": "/workspace/firmware/Platform/runtime_measured.c:135"
+        },
+        {
+          "address": 134222580,
+          "bytes": 116,
+          "kind": "t",
+          "name": "ADC_Disable.constprop.0",
+          "source": "/workspace/firmware/Drivers/STM32C0xx_HAL_Driver/Inc/stm32c0xx_ll_adc.h:4308"
+        },
+        {
+          "address": 134218684,
+          "bytes": 120,
+          "kind": "t",
+          "name": "UART_TxISR_8BIT_FIFOEN",
+          "source": "/workspace/firmware/Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_uart.c:4053"
+        },
+        {
+          "address": 134218804,
+          "bytes": 124,
+          "kind": "t",
+          "name": "UART_TxISR_16BIT_FIFOEN",
+          "source": "/workspace/firmware/Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_uart.c:4094"
+        },
+        {
+          "address": 134227312,
+          "bytes": 132,
+          "kind": "T",
+          "name": "strcmp",
+          "source": "/build/newlib-38V0JC/newlib-4.4.0.20231231/build_nano/arm-none-eabi/thumb/v6-m/nofp/newlib/../../../../../../newlib/libc/machine/arm/strcmp-armv6m.S:58"
+        },
+        {
+          "address": 134227448,
+          "bytes": 140,
+          "kind": "T",
+          "name": "memcpy",
+          "source": "/build/newlib-38V0JC/newlib-4.4.0.20231231/build_nano/arm-none-eabi/thumb/v6-m/nofp/newlib/../../../../../../newlib/libc/machine/arm/../../string/memcpy.c:52"
+        },
+        {
+          "address": 134222420,
+          "bytes": 160,
+          "kind": "t",
+          "name": "kg_imu_read.constprop.0",
+          "source": "/workspace/firmware/Devices/imu.c:22"
+        },
+        {
+          "address": 134224512,
+          "bytes": 160,
+          "kind": "t",
+          "name": "program_word",
+          "source": "/workspace/firmware/Platform/nvflash.c:12"
+        },
+        {
+          "address": 134220540,
+          "bytes": 164,
+          "kind": "t",
+          "name": "UART_RxISR_16BIT",
+          "source": "/workspace/firmware/Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_uart.c:4238"
+        },
+        {
+          "address": 134222164,
+          "bytes": 164,
+          "kind": "t",
+          "name": "beyond_angle.constprop.0",
+          "source": "/workspace/firmware/App/kiosk.c:98"
+        },
+        {
+          "address": 134227144,
+          "bytes": 166,
+          "kind": "T",
+          "name": "memset",
+          "source": "/build/newlib-38V0JC/newlib-4.4.0.20231231/build_nano/arm-none-eabi/thumb/v6-m/nofp/newlib/../../../../../../newlib/libc/string/memset.c:41"
+        },
+        {
+          "address": 134220372,
+          "bytes": 168,
+          "kind": "t",
+          "name": "UART_RxISR_8BIT",
+          "source": "/workspace/firmware/Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_uart.c:4160"
+        },
+        {
+          "address": 134223900,
+          "bytes": 172,
+          "kind": "t",
+          "name": "erase_page",
+          "source": "/workspace/firmware/Platform/nvflash.c:21"
+        },
+        {
+          "address": 134223704,
+          "bytes": 176,
+          "kind": "t",
+          "name": "HAL_UART_Transmit.part.0.constprop.0",
+          "source": "/workspace/firmware/Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_uart.c:1124"
+        },
+        {
+          "address": 134223292,
+          "bytes": 180,
+          "kind": "t",
+          "name": "kg_emit.constprop.0",
+          "source": "/workspace/firmware/App/kiosk.c:21"
+        },
+        {
+          "address": 134223508,
+          "bytes": 196,
+          "kind": "t",
+          "name": "UART_WaitOnFlagUntilTimeout.constprop.0",
+          "source": "/workspace/firmware/Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_uart.c:3370"
+        },
+        {
+          "address": 134227700,
+          "bytes": 266,
+          "kind": "T",
+          "name": "__udivsi3",
+          "source": "??:?"
+        },
+        {
+          "address": 134219144,
+          "bytes": 332,
+          "kind": "t",
+          "name": "transfer",
+          "source": "/workspace/firmware/Platform/bus.c:63"
+        },
+        {
+          "address": 134218312,
+          "bytes": 372,
+          "kind": "t",
+          "name": "HAL_GPIO_Init",
+          "source": "/workspace/firmware/Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_gpio.c:174"
+        },
+        {
+          "address": 134224072,
+          "bytes": 404,
+          "kind": "t",
+          "name": "kg_audit_mount.constprop.0.isra.0",
+          "source": "/workspace/firmware/App/audit.c:40"
+        },
+        {
+          "address": 134228604,
+          "bytes": 408,
+          "kind": "T",
+          "name": "__udivmoddi4",
+          "source": "/build/gcc-arm-none-eabi-Kb2Qbx/gcc-arm-none-eabi-13.2.rel1/build/arm-none-eabi/thumb/v6-m/nofp/libgcc/../../../../../../libgcc/libgcc2.c:928"
+        },
+        {
+          "address": 134221660,
+          "bytes": 412,
+          "kind": "t",
+          "name": "kg_vformat",
+          "source": "/workspace/firmware/Platform/textfmt.c:12"
+        },
+        {
+          "address": 134220764,
+          "bytes": 420,
+          "kind": "t",
+          "name": "UART_RxISR_16BIT_FIFOEN",
+          "source": "/workspace/firmware/Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_uart.c:4461"
+        },
+        {
+          "address": 134221216,
+          "bytes": 424,
+          "kind": "t",
+          "name": "UART_RxISR_8BIT_FIFOEN",
+          "source": "/workspace/firmware/Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_uart.c:4312"
+        },
+        {
+          "address": 134227976,
+          "bytes": 460,
+          "kind": "T",
+          "name": "__divsi3",
+          "source": "??:?"
+        },
+        {
+          "address": 134219792,
+          "bytes": 476,
+          "kind": "t",
+          "name": "rx_arm",
+          "source": "/workspace/firmware/Platform/runtime_measured.c:112"
+        },
+        {
+          "address": 134222696,
+          "bytes": 544,
+          "kind": "t",
+          "name": "read_light",
+          "source": "/workspace/firmware/Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_gpio.c:420"
+        },
+        {
+          "address": 134225952,
+          "bytes": 1052,
+          "kind": "T",
+          "name": "USART2_IRQHandler",
+          "source": "/workspace/firmware/Core/Src/stm32c0xx_it.c:189"
+        },
+        {
+          "address": 134224672,
+          "bytes": 1056,
+          "kind": "t",
+          "name": "process_commands",
+          "source": "/workspace/firmware/Platform/runtime_measured.c:156"
+        },
+        {
+          "address": 134229096,
+          "bytes": 7924,
+          "kind": "T",
+          "name": "main",
+          "source": "/workspace/firmware/Core/Src/main.c:85"
+        }
+      ],
+      "ram_symbols": [
+        {
+          "address": 536871529,
+          "bytes": 1,
+          "kind": "b",
+          "name": "adc_fresh_pending"
+        },
+        {
+          "address": 536871013,
+          "bytes": 1,
+          "kind": "b",
+          "name": "adc_ok"
+        },
+        {
+          "address": 536871364,
+          "bytes": 1,
+          "kind": "b",
+          "name": "audit_pending"
+        },
+        {
+          "address": 536871372,
+          "bytes": 1,
+          "kind": "b",
+          "name": "capture_pending"
+        },
+        {
+          "address": 536871528,
+          "bytes": 1,
+          "kind": "b",
+          "name": "clock_pending"
+        },
+        {
+          "address": 536871460,
+          "bytes": 1,
+          "kind": "b",
+          "name": "clock_ready"
+        },
+        {
+          "address": 536871552,
+          "bytes": 1,
+          "kind": "b",
+          "name": "commit_pending"
+        },
+        {
+          "address": 536870928,
+          "bytes": 1,
+          "kind": "b",
+          "name": "completed.1"
+        },
+        {
+          "address": 536871365,
+          "bytes": 1,
+          "kind": "b",
+          "name": "exporting"
+        },
+        {
+          "address": 536871024,
+          "bytes": 1,
+          "kind": "b",
+          "name": "first_rearm_recorded"
+        },
+        {
+          "address": 536871356,
+          "bytes": 1,
+          "kind": "b",
+          "name": "health_pending"
+        },
+        {
+          "address": 536871530,
+          "bytes": 1,
+          "kind": "b",
+          "name": "imu_fresh_pending"
+        },
+        {
+          "address": 536871012,
+          "bytes": 1,
+          "kind": "b",
+          "name": "imu_ok"
+        },
+        {
+          "address": 536871015,
+          "bytes": 1,
+          "kind": "b",
+          "name": "imu_status"
+        },
+        {
+          "address": 536871014,
+          "bytes": 1,
+          "kind": "b",
+          "name": "pir_level"
+        },
+        {
+          "address": 536871018,
+          "bytes": 1,
+          "kind": "b",
+          "name": "rx_byte"
+        },
+        {
+          "address": 536871357,
+          "bytes": 1,
+          "kind": "b",
+          "name": "rx_diag_pending"
+        },
+        {
+          "address": 536871052,
+          "bytes": 1,
+          "kind": "b",
+          "name": "rx_overflow"
+        },
+        {
+          "address": 536871019,
+          "bytes": 1,
+          "kind": "b",
+          "name": "rx_rearm_pending"
+        },
+        {
+          "address": 536871358,
+          "bytes": 1,
+          "kind": "b",
+          "name": "stats_pending"
+        },
+        {
+          "address": 536871560,
+          "bytes": 1,
+          "kind": "b",
+          "name": "tick_pending"
+        },
+        {
+          "address": 536871516,
+          "bytes": 1,
+          "kind": "b",
+          "name": "timer_checked"
+        },
+        {
+          "address": 536871016,
+          "bytes": 2,
+          "kind": "b",
+          "name": "light"
+        },
+        {
+          "address": 536870912,
+          "bytes": 4,
+          "kind": "d",
+          "name": "SystemCoreClock"
+        },
+        {
+          "address": 536874592,
+          "bytes": 4,
+          "kind": "b",
+          "name": "__sbrk_heap_peak"
+        },
+        {
+          "address": 536871452,
+          "bytes": 4,
+          "kind": "b",
+          "name": "boot_clock"
+        },
+        {
+          "address": 536871456,
+          "bytes": 4,
+          "kind": "b",
+          "name": "boot_tick"
+        },
+        {
+          "address": 536871580,
+          "bytes": 4,
+          "kind": "b",
+          "name": "busy_us"
+        },
+        {
+          "address": 536871524,
+          "bytes": 4,
+          "kind": "b",
+          "name": "clock_elapsed_ms"
+        },
+        {
+          "address": 536871520,
+          "bytes": 4,
+          "kind": "b",
+          "name": "clock_elapsed_us"
+        },
+        {
+          "address": 536871284,
+          "bytes": 4,
+          "kind": "b",
+          "name": "command_count"
+        },
+        {
+          "address": 536871280,
+          "bytes": 4,
+          "kind": "b",
+          "name": "command_max"
+        },
+        {
+          "address": 536871548,
+          "bytes": 4,
+          "kind": "b",
+          "name": "commit_event_t"
+        },
+        {
+          "address": 536871544,
+          "bytes": 4,
+          "kind": "b",
+          "name": "commit_gen"
+        },
+        {
+          "address": 536871540,
+          "bytes": 4,
+          "kind": "b",
+          "name": "commit_t"
+        },
+        {
+          "address": 536871564,
+          "bytes": 4,
+          "kind": "b",
+          "name": "event_age_max"
+        },
+        {
+          "address": 536871368,
+          "bytes": 4,
+          "kind": "b",
+          "name": "export_slot"
+        },
+        {
+          "address": 536871468,
+          "bytes": 4,
+          "kind": "b",
+          "name": "first_adc_us"
+        },
+        {
+          "address": 536871464,
+          "bytes": 4,
+          "kind": "b",
+          "name": "first_imu_us"
+        },
+        {
+          "address": 536871472,
+          "bytes": 4,
+          "kind": "b",
+          "name": "first_pir_us"
+        },
+        {
+          "address": 536871036,
+          "bytes": 4,
+          "kind": "b",
+          "name": "first_rearm_error"
+        },
+        {
+          "address": 536871032,
+          "bytes": 4,
+          "kind": "b",
+          "name": "first_rearm_state"
+        },
+        {
+          "address": 536871028,
+          "bytes": 4,
+          "kind": "b",
+          "name": "first_rearm_status"
+        },
+        {
+          "address": 536870976,
+          "bytes": 4,
+          "kind": "b",
+          "name": "kg_bus_fault_position"
+        },
+        {
+          "address": 536871568,
+          "bytes": 4,
+          "kind": "b",
+          "name": "load_permille"
+        },
+        {
+          "address": 536871480,
+          "bytes": 4,
+          "kind": "b",
+          "name": "load_start"
+        },
+        {
+          "address": 536871496,
+          "bytes": 4,
+          "kind": "b",
+          "name": "loop_count"
+        },
+        {
+          "address": 536871476,
+          "bytes": 4,
+          "kind": "b",
+          "name": "loop_last"
+        },
+        {
+          "address": 536871504,
+          "bytes": 4,
+          "kind": "b",
+          "name": "loop_max"
+        },
+        {
+          "address": 536871500,
+          "bytes": 4,
+          "kind": "b",
+          "name": "loop_min"
+        },
+        {
+          "address": 536871508,
+          "bytes": 4,
+          "kind": "b",
+          "name": "next_rx_retry"
+        },
+        {
+          "address": 536870920,
+          "bytes": 4,
+          "kind": "d",
+          "name": "nominal_imu_period"
+        },
+        {
+          "address": 536871572,
+          "bytes": 4,
+          "kind": "b",
+          "name": "range_errors"
+        },
+        {
+          "address": 536871360,
+          "bytes": 4,
+          "kind": "b",
+          "name": "report_line"
+        },
+        {
+          "address": 536871040,
+          "bytes": 4,
+          "kind": "b",
+          "name": "rx_bytes"
+        },
+        {
+          "address": 536870972,
+          "bytes": 4,
+          "kind": "b",
+          "name": "rx_count"
+        },
+        {
+          "address": 536871056,
+          "bytes": 4,
+          "kind": "b",
+          "name": "rx_dropped"
+        },
+        {
+          "address": 536871060,
+          "bytes": 4,
+          "kind": "b",
+          "name": "rx_errors"
+        },
+        {
+          "address": 536871044,
+          "bytes": 4,
+          "kind": "b",
+          "name": "rx_head"
+        },
+        {
+          "address": 536870968,
+          "bytes": 4,
+          "kind": "b",
+          "name": "rx_index"
+        },
+        {
+          "address": 536871352,
+          "bytes": 4,
+          "kind": "b",
+          "name": "rx_last_dispatch"
+        },
+        {
+          "address": 536871064,
+          "bytes": 4,
+          "kind": "b",
+          "name": "rx_overruns"
+        },
+        {
+          "address": 536871020,
+          "bytes": 4,
+          "kind": "b",
+          "name": "rx_rearm_fail"
+        },
+        {
+          "address": 536871512,
+          "bytes": 4,
+          "kind": "b",
+          "name": "rx_retry_attempts"
+        },
+        {
+          "address": 536871048,
+          "bytes": 4,
+          "kind": "b",
+          "name": "rx_tail"
+        },
+        {
+          "address": 536870964,
+          "bytes": 4,
+          "kind": "b",
+          "name": "rx_target"
+        },
+        {
+          "address": 536871576,
+          "bytes": 4,
+          "kind": "b",
+          "name": "sample_time"
+        },
+        {
+          "address": 536871556,
+          "bytes": 4,
+          "kind": "b",
+          "name": "tick_number"
+        },
+        {
+          "address": 536870960,
+          "bytes": 4,
+          "kind": "b",
+          "name": "uwTick"
+        },
+        {
+          "address": 536870916,
+          "bytes": 4,
+          "kind": "d",
+          "name": "uwTickPrio"
+        },
+        {
+          "address": 536871532,
+          "bytes": 8,
+          "kind": "b",
+          "name": "button"
+        },
+        {
+          "address": 536871488,
+          "bytes": 8,
+          "kind": "b",
+          "name": "loop_sum"
+        },
+        {
+          "address": 536871092,
+          "bytes": 16,
+          "kind": "b",
+          "name": "imu"
+        },
+        {
+          "address": 536870932,
+          "bytes": 24,
+          "kind": "b",
+          "name": "object.0"
+        },
+        {
+          "address": 536871068,
+          "bytes": 24,
+          "kind": "b",
+          "name": "pFlash"
+        },
+        {
+          "address": 536870980,
+          "bytes": 32,
+          "kind": "b",
+          "name": "motion"
+        },
+        {
+          "address": 536871288,
+          "bytes": 64,
+          "kind": "b",
+          "name": "rx_last_line"
+        },
+        {
+          "address": 536871208,
+          "bytes": 72,
+          "kind": "b",
+          "name": "command_line"
+        },
+        {
+          "address": 536871376,
+          "bytes": 76,
+          "kind": "b",
+          "name": "hi2c1"
+        },
+        {
+          "address": 536871108,
+          "bytes": 100,
+          "kind": "b",
+          "name": "adc"
+        },
+        {
+          "address": 536872096,
+          "bytes": 128,
+          "kind": "b",
+          "name": "rx_ring"
+        },
+        {
+          "address": 536874448,
+          "bytes": 144,
+          "kind": "b",
+          "name": "huart2"
+        },
+        {
+          "address": 536872480,
+          "bytes": 164,
+          "kind": "b",
+          "name": "audit"
+        },
+        {
+          "address": 536872224,
+          "bytes": 256,
+          "kind": "b",
+          "name": "tx"
+        },
+        {
+          "address": 536871584,
+          "bytes": 512,
+          "kind": "b",
+          "name": "rx_times"
+        },
+        {
+          "address": 536873680,
+          "bytes": 768,
+          "kind": "b",
+          "name": "clocks"
+        },
+        {
+          "address": 536872644,
+          "bytes": 1036,
+          "kind": "b",
+          "name": "kiosk"
+        }
+      ],
+      "linker_reserves_bytes": 4612,
+      "kernel_text_attributed_bytes": 0,
+      "kernel_objects": {
+        "tasks": 0,
+        "queue": 0,
+        "list": 0,
+        "timers": 0,
+        "port": 0,
+        "portasm": 0,
+        "heap_4": 0,
+        "timers_note": "disabled; source not linked"
+      },
+      "kernel_ram_by_source": {
+        "tasks": {
+          "bytes": 0,
+          "symbols": []
+        },
+        "queue": {
+          "bytes": 0,
+          "symbols": []
+        },
+        "list": {
+          "bytes": 0,
+          "symbols": []
+        },
+        "timers": {
+          "bytes": 0,
+          "symbols": []
+        },
+        "port": {
+          "bytes": 0,
+          "symbols": []
+        },
+        "heap_4": {
+          "bytes": 0,
+          "symbols": []
+        }
+      },
+      "kernel_ram_attributed_bytes": 0,
+      "other_static_ram_and_alignment_bytes": 3680,
+      "ram_attribution_method": "Final nm sizes grouped by named tasks/heap_4/port global declarations; includes ucHeap once. Remaining data+bss includes application/runtime/HAL and alignment. Not pre-LTO object sizes."
+    },
+    "rtos": {
+      "elf_sha256": "8dadadbfd5404180b5669ceb791800b136b16ed417cb67d7bd764c81d5a5d50a",
+      "map_sha256": "5604c640afd05f4c40cba4a8740f56175450620049a372f8183960005f2d557e",
+      "sections": {
+        ".isr_vector": {
+          "bytes": 192,
+          "address": 134217728
+        },
+        ".text": {
+          "bytes": 25468,
+          "address": 134217920
+        },
+        ".rodata": {
+          "bytes": 2812,
+          "address": 134243388
+        },
+        ".ARM": {
+          "bytes": 8,
+          "address": 134246200
+        },
+        ".init_array": {
+          "bytes": 4,
+          "address": 134246208
+        },
+        ".fini_array": {
+          "bytes": 4,
+          "address": 134246212
+        },
+        ".data": {
+          "bytes": 16,
+          "address": 536870912
+        },
+        ".bss": {
+          "bytes": 8952,
+          "address": 536870928
+        },
+        "._user_heap_stack": {
+          "bytes": 2048,
+          "address": 536879880
+        },
+        ".ARM.attributes": {
+          "bytes": 40,
+          "address": 0
+        },
+        ".comment": {
+          "bytes": 38,
+          "address": 0
+        },
+        ".debug_info": {
+          "bytes": 133657,
+          "address": 0
+        },
+        ".debug_abbrev": {
+          "bytes": 17827,
+          "address": 0
+        },
+        ".debug_loclists": {
+          "bytes": 25881,
+          "address": 0
+        },
+        ".debug_aranges": {
+          "bytes": 872,
+          "address": 0
+        },
+        ".debug_rnglists": {
+          "bytes": 3649,
+          "address": 0
+        },
+        ".debug_line": {
+          "bytes": 52172,
+          "address": 0
+        },
+        ".debug_str": {
+          "bytes": 36862,
+          "address": 0
+        },
+        ".debug_frame": {
+          "bytes": 3156,
+          "address": 0
+        },
+        ".debug_loc": {
+          "bytes": 1445,
+          "address": 0
+        },
+        ".debug_ranges": {
+          "bytes": 256,
+          "address": 0
+        },
+        ".debug_line_str": {
+          "bytes": 312,
+          "address": 0
+        }
+      },
+      "flash_bytes": 28504,
+      "data_bss_bytes": 8968,
+      "stack_reserved_bytes": 1536,
+      "c_heap_reserved_bytes": 512,
+      "os_heap_reserved_bytes": 4800,
+      "task_stack_reserved_bytes": 3392,
+      "text_by_linked_source": {
+        "./firmware/startup_stm32c031xx.s": 2,
+        "/workspace/firmware/Core/Src/stm32c0xx_it.c": 1160,
+        "./firmware/Middlewares/FreeRTOS/portable/GCC/ARM_CM0/portasm.c": 158,
+        "/build/gcc-arm-none-eabi-Kb2Qbx/gcc-arm-none-eabi-13.2.rel1/build/arm-none-eabi/thumb/v6-m/nofp/libgcc/../../../../../../libgcc/config/arm/lib1funcs.S": 840,
+        "/workspace/firmware/Core/Src/system_stm32c0xx.c": 16,
+        "/workspace/firmware/App/audit.c": 494,
+        "/workspace/firmware/Middlewares/FreeRTOS/tasks.c": 1942,
+        "/workspace/firmware/Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_flash.c": 156,
+        "/workspace/firmware/Platform/textfmt.c": 454,
+        "/workspace/firmware/Platform/rtos_support.c": 540,
+        "??": 84,
+        "/workspace/firmware/Platform/nvflash.c": 374,
+        "./firmware/Core/Src/sysmem.c": 24,
+        "./firmware/Middlewares/FreeRTOS/portable/GCC/ARM_CM0/port.c": 496,
+        "/workspace/firmware/Devices/imu.c": 298,
+        "/workspace/firmware/Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_gpio.c": 996,
+        "/workspace/firmware/Middlewares/FreeRTOS/list.c": 76,
+        "/workspace/firmware/Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_uart.c": 2028,
+        "/workspace/firmware/Platform/bus.c": 524,
+        "/workspace/firmware/App/kiosk.c": 446,
+        "/workspace/firmware/Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_rcc.c": 112,
+        "/workspace/firmware/Platform/rtos_runtime.c": 7884,
+        "/workspace/firmware/Platform/boottext.c": 66,
+        "/workspace/firmware/Core/Src/main.c": 3864,
+        "/build/newlib-38V0JC/newlib-4.4.0.20231231/build_nano/arm-none-eabi/thumb/v6-m/nofp/newlib/../../../../../../newlib/libc/string/memcmp.c": 70,
+        "/build/newlib-38V0JC/newlib-4.4.0.20231231/build_nano/arm-none-eabi/thumb/v6-m/nofp/newlib/../../../../../../newlib/libc/misc/init.c": 72,
+        "/build/gcc-arm-none-eabi-Kb2Qbx/gcc-arm-none-eabi-13.2.rel1/build/arm-none-eabi/thumb/v6-m/nofp/libgcc/../../../../../../libgcc/libgcc2.c": 588,
+        "/workspace/firmware/Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal.c": 92,
+        "/build/newlib-38V0JC/newlib-4.4.0.20231231/build_nano/arm-none-eabi/thumb/v6-m/nofp/newlib/../../../../../../newlib/libc/machine/arm/../../string/strlen.c": 92,
+        "/workspace/firmware/Middlewares/FreeRTOS/queue.c": 412,
+        "/workspace/firmware/Drivers/STM32C0xx_HAL_Driver/Inc/stm32c0xx_ll_adc.h": 128,
+        "/build/newlib-38V0JC/newlib-4.4.0.20231231/build_nano/arm-none-eabi/thumb/v6-m/nofp/newlib/../../../../../../newlib/libc/machine/arm/strcmp-armv6m.S": 132,
+        "/build/newlib-38V0JC/newlib-4.4.0.20231231/build_nano/arm-none-eabi/thumb/v6-m/nofp/newlib/../../../../../../newlib/libc/machine/arm/../../string/memcpy.c": 140,
+        "/build/newlib-38V0JC/newlib-4.4.0.20231231/build_nano/arm-none-eabi/thumb/v6-m/nofp/newlib/../../../../../../newlib/libc/string/memset.c": 166,
+        "/workspace/firmware/Middlewares/FreeRTOS/portable/MemMang/heap_4.c": 332
+      },
+      "text_symbols": [
+        {
+          "address": 134243360,
+          "bytes": 2,
+          "kind": "T",
+          "name": "Default_Handler",
+          "source": "./firmware/startup_stm32c031xx.s:109"
+        },
+        {
+          "address": 134225436,
+          "bytes": 2,
+          "kind": "T",
+          "name": "NMI_Handler",
+          "source": "/workspace/firmware/Core/Src/stm32c0xx_it.c:75"
+        },
+        {
+          "address": 134243160,
+          "bytes": 6,
+          "kind": "T",
+          "name": "vClearInterruptMask",
+          "source": "./firmware/Middlewares/FreeRTOS/portable/GCC/ARM_CM0/portasm.c:260"
+        },
+        {
+          "address": 134238104,
+          "bytes": 8,
+          "kind": "T",
+          "name": "__aeabi_idivmod",
+          "source": "/build/gcc-arm-none-eabi-Kb2Qbx/gcc-arm-none-eabi-13.2.rel1/build/arm-none-eabi/thumb/v6-m/nofp/libgcc/../../../../../../libgcc/config/arm/lib1funcs.S:1346"
+        },
+        {
+          "address": 134237568,
+          "bytes": 8,
+          "kind": "T",
+          "name": "__aeabi_uidivmod",
+          "source": "/build/gcc-arm-none-eabi-Kb2Qbx/gcc-arm-none-eabi-13.2.rel1/build/arm-none-eabi/thumb/v6-m/nofp/libgcc/../../../../../../libgcc/config/arm/lib1funcs.S:1134"
+        },
+        {
+          "address": 134243152,
+          "bytes": 8,
+          "kind": "T",
+          "name": "ulSetInterruptMask",
+          "source": "./firmware/Middlewares/FreeRTOS/portable/GCC/ARM_CM0/portasm.c:245"
+        },
+        {
+          "address": 134226624,
+          "bytes": 16,
+          "kind": "T",
+          "name": "SystemInit",
+          "source": "/workspace/firmware/Core/Src/system_stm32c0xx.c:143"
+        },
+        {
+          "address": 134219670,
+          "bytes": 16,
+          "kind": "t",
+          "name": "put",
+          "source": "/workspace/firmware/App/audit.c:12 (discriminator 3)"
+        },
+        {
+          "address": 134243136,
+          "bytes": 16,
+          "kind": "T",
+          "name": "vStartFirstTask",
+          "source": "./firmware/Middlewares/FreeRTOS/portable/GCC/ARM_CM0/portasm.c:227"
+        },
+        {
+          "address": 134222332,
+          "bytes": 16,
+          "kind": "t",
+          "name": "vTaskSuspendAll",
+          "source": "/workspace/firmware/Middlewares/FreeRTOS/tasks.c:3828"
+        },
+        {
+          "address": 134237580,
+          "bytes": 18,
+          "kind": "T",
+          "name": "__gnu_thumb1_case_uqi",
+          "source": "/build/gcc-arm-none-eabi-Kb2Qbx/gcc-arm-none-eabi-13.2.rel1/build/arm-none-eabi/thumb/v6-m/nofp/libgcc/../../../../../../libgcc/config/arm/lib1funcs.S:2098"
+        },
+        {
+          "address": 134224480,
+          "bytes": 20,
+          "kind": "t",
+          "name": "HAL_FLASH_Lock.isra.0",
+          "source": "/workspace/firmware/Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_flash.c:454"
+        },
+        {
+          "address": 134225438,
+          "bytes": 20,
+          "kind": "T",
+          "name": "HardFault_Handler",
+          "source": "/workspace/firmware/Core/Src/stm32c0xx_it.c:87"
+        },
+        {
+          "address": 134237600,
+          "bytes": 20,
+          "kind": "T",
+          "name": "__gnu_thumb1_case_uhi",
+          "source": "/build/gcc-arm-none-eabi-Kb2Qbx/gcc-arm-none-eabi-13.2.rel1/build/arm-none-eabi/thumb/v6-m/nofp/libgcc/../../../../../../libgcc/config/arm/lib1funcs.S:2137"
+        },
+        {
+          "address": 134221900,
+          "bytes": 20,
+          "kind": "t",
+          "name": "append",
+          "source": "/workspace/firmware/Platform/textfmt.c:7"
+        },
+        {
+          "address": 134221808,
+          "bytes": 20,
+          "kind": "t",
+          "name": "fatal_text",
+          "source": "/workspace/firmware/Platform/rtos_support.c:98"
+        },
+        {
+          "address": 134237620,
+          "bytes": 22,
+          "kind": "T",
+          "name": "__gnu_thumb1_case_si",
+          "source": "??:?"
+        },
+        {
+          "address": 134225280,
+          "bytes": 22,
+          "kind": "t",
+          "name": "kg_format",
+          "source": "/workspace/firmware/Platform/textfmt.c:45"
+        },
+        {
+          "address": 134219686,
+          "bytes": 22,
+          "kind": "t",
+          "name": "kg_nvflash_io",
+          "source": "/workspace/firmware/Platform/nvflash.c:35"
+        },
+        {
+          "address": 134219648,
+          "bytes": 22,
+          "kind": "t",
+          "name": "word",
+          "source": "/workspace/firmware/App/audit.c:8"
+        },
+        {
+          "address": 134242556,
+          "bytes": 24,
+          "kind": "T",
+          "name": "kg_heap_peak",
+          "source": "./firmware/Core/Src/sysmem.c:86"
+        },
+        {
+          "address": 134224664,
+          "bytes": 24,
+          "kind": "t",
+          "name": "prvIdleTask",
+          "source": "/workspace/firmware/Middlewares/FreeRTOS/tasks.c:5749"
+        },
+        {
+          "address": 134242648,
+          "bytes": 24,
+          "kind": "T",
+          "name": "vPortEnterCritical",
+          "source": "./firmware/Middlewares/FreeRTOS/portable/GCC/ARM_CM0/port.c:790"
+        },
+        {
+          "address": 134242624,
+          "bytes": 24,
+          "kind": "T",
+          "name": "vPortYield",
+          "source": "./firmware/Middlewares/FreeRTOS/portable/GCC/ARM_CM0/port.c:778"
+        },
+        {
+          "address": 134219554,
+          "bytes": 26,
+          "kind": "t",
+          "name": "signed_word",
+          "source": "/workspace/firmware/Devices/imu.c:4"
+        },
+        {
+          "address": 134225544,
+          "bytes": 28,
+          "kind": "T",
+          "name": "EXTI4_15_IRQHandler",
+          "source": "/workspace/firmware/Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_gpio.c:494"
+        },
+        {
+          "address": 134222348,
+          "bytes": 28,
+          "kind": "t",
+          "name": "prvResetNextTaskUnblockTime",
+          "source": "/workspace/firmware/Middlewares/FreeRTOS/tasks.c:6458"
+        },
+        {
+          "address": 134224320,
+          "bytes": 30,
+          "kind": "t",
+          "name": "uxListRemove.isra.0",
+          "source": "/workspace/firmware/Middlewares/FreeRTOS/list.c:219"
+        },
+        {
+          "address": 134243248,
+          "bytes": 32,
+          "kind": "T",
+          "name": "SVC_Handler",
+          "source": "./firmware/Middlewares/FreeRTOS/portable/GCC/ARM_CM0/portasm.c:499"
+        },
+        {
+          "address": 134221188,
+          "bytes": 32,
+          "kind": "t",
+          "name": "UART_DMAAbortOnError",
+          "source": "/workspace/firmware/Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_uart.c:3793"
+        },
+        {
+          "address": 134243088,
+          "bytes": 32,
+          "kind": "T",
+          "name": "vRestoreContextOfFirstTask",
+          "source": "./firmware/Middlewares/FreeRTOS/portable/GCC/ARM_CM0/portasm.c:140"
+        },
+        {
+          "address": 134219520,
+          "bytes": 34,
+          "kind": "t",
+          "name": "write_register",
+          "source": "/workspace/firmware/Platform/bus.c:116"
+        },
+        {
+          "address": 134218276,
+          "bytes": 36,
+          "kind": "t",
+          "name": "HAL_FLASH_Unlock",
+          "source": "/workspace/firmware/Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_flash.c:427"
+        },
+        {
+          "address": 134221772,
+          "bytes": 36,
+          "kind": "t",
+          "name": "fatal_byte",
+          "source": "/workspace/firmware/Platform/rtos_support.c:94 (discriminator 2)"
+        },
+        {
+          "address": 134221828,
+          "bytes": 36,
+          "kind": "t",
+          "name": "fatal_hex",
+          "source": "/workspace/firmware/Platform/rtos_support.c:100"
+        },
+        {
+          "address": 134242720,
+          "bytes": 36,
+          "kind": "T",
+          "name": "kg_kernel_tick",
+          "source": "./firmware/Middlewares/FreeRTOS/portable/GCC/ARM_CM0/port.c:815"
+        },
+        {
+          "address": 134223912,
+          "bytes": 36,
+          "kind": "t",
+          "name": "kg_request_baseline.constprop.0",
+          "source": "/workspace/firmware/App/kiosk.c:63"
+        },
+        {
+          "address": 134221864,
+          "bytes": 36,
+          "kind": "t",
+          "name": "kg_rtos_fatal",
+          "source": "/workspace/firmware/Platform/rtos_support.c:121"
+        },
+        {
+          "address": 134225092,
+          "bytes": 36,
+          "kind": "t",
+          "name": "read_bytes",
+          "source": "/workspace/firmware/Platform/nvflash.c:6"
+        },
+        {
+          "address": 134242756,
+          "bytes": 36,
+          "kind": "T",
+          "name": "vPortSVCHandler_C",
+          "source": "./firmware/Middlewares/FreeRTOS/portable/GCC/ARM_CM0/port.c:841"
+        },
+        {
+          "address": 134218236,
+          "bytes": 40,
+          "kind": "t",
+          "name": "HAL_RCC_GetPCLK1Freq",
+          "source": "/workspace/firmware/Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_rcc.c:925 (discriminator 1)"
+        },
+        {
+          "address": 134219480,
+          "bytes": 40,
+          "kind": "t",
+          "name": "read_register",
+          "source": "/workspace/firmware/Platform/bus.c:109"
+        },
+        {
+          "address": 134242580,
+          "bytes": 44,
+          "kind": "t",
+          "name": "prvTaskExitError",
+          "source": "./firmware/Middlewares/FreeRTOS/portable/GCC/ARM_CM0/port.c:645"
+        },
+        {
+          "address": 134222376,
+          "bytes": 46,
+          "kind": "t",
+          "name": "vListInsert",
+          "source": "/workspace/firmware/Middlewares/FreeRTOS/list.c:192"
+        },
+        {
+          "address": 134242672,
+          "bytes": 48,
+          "kind": "T",
+          "name": "vPortExitCritical",
+          "source": "./firmware/Middlewares/FreeRTOS/portable/GCC/ARM_CM0/port.c:802"
+        },
+        {
+          "address": 134218928,
+          "bytes": 50,
+          "kind": "t",
+          "name": "UART_TxISR_16BIT.part.0",
+          "source": "/workspace/firmware/Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_uart.c:3987"
+        },
+        {
+          "address": 134218978,
+          "bytes": 50,
+          "kind": "t",
+          "name": "UART_TxISR_8BIT",
+          "source": "/workspace/firmware/Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_uart.c:3990"
+        },
+        {
+          "address": 134218928,
+          "bytes": 50,
+          "kind": "t",
+          "name": "UART_TxISR_8BIT.part.0",
+          "source": "/workspace/firmware/Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_uart.c:3987"
+        },
+        {
+          "address": 134226640,
+          "bytes": 52,
+          "kind": "T",
+          "name": "I2C1_IRQHandler",
+          "source": "/workspace/firmware/Platform/bus.c:10"
+        },
+        {
+          "address": 134223680,
+          "bytes": 52,
+          "kind": "t",
+          "name": "kg_audit_crc.constprop.0",
+          "source": "/workspace/firmware/App/audit.c:14"
+        },
+        {
+          "address": 134226692,
+          "bytes": 52,
+          "kind": "T",
+          "name": "vPortSetupTimerInterrupt",
+          "source": "/workspace/firmware/Platform/rtos_support.c:50"
+        },
+        {
+          "address": 134219028,
+          "bytes": 54,
+          "kind": "t",
+          "name": "UART_TxISR_16BIT",
+          "source": "/workspace/firmware/Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_uart.c:4021"
+        },
+        {
+          "address": 134220708,
+          "bytes": 60,
+          "kind": "t",
+          "name": "HAL_UART_ErrorCallback.part.0",
+          "source": "/workspace/firmware/Platform/rtos_runtime.c:156"
+        },
+        {
+          "address": 134238700,
+          "bytes": 60,
+          "kind": "T",
+          "name": "__clzsi2",
+          "source": "/build/gcc-arm-none-eabi-Kb2Qbx/gcc-arm-none-eabi-13.2.rel1/build/arm-none-eabi/thumb/v6-m/nofp/libgcc/../../../../../../libgcc/config/arm/lib1funcs.S:1703"
+        },
+        {
+          "address": 134238112,
+          "bytes": 62,
+          "kind": "T",
+          "name": "__aeabi_uldivmod",
+          "source": "??:?"
+        },
+        {
+          "address": 134219082,
+          "bytes": 62,
+          "kind": "t",
+          "name": "await_flag",
+          "source": "/workspace/firmware/Platform/bus.c:44"
+        },
+        {
+          "address": 134243168,
+          "bytes": 64,
+          "kind": "T",
+          "name": "PendSV_Handler",
+          "source": "./firmware/Middlewares/FreeRTOS/portable/GCC/ARM_CM0/portasm.c:394"
+        },
+        {
+          "address": 134225302,
+          "bytes": 66,
+          "kind": "t",
+          "name": "kg_boot_printf",
+          "source": "/workspace/firmware/Platform/boottext.c:5"
+        },
+        {
+          "address": 134225368,
+          "bytes": 68,
+          "kind": "T",
+          "name": "__io_putchar",
+          "source": "/workspace/firmware/Core/Src/main.c:69"
+        },
+        {
+          "address": 134219580,
+          "bytes": 68,
+          "kind": "t",
+          "name": "length2",
+          "source": "/workspace/firmware/App/kiosk.c:4"
+        },
+        {
+          "address": 134237228,
+          "bytes": 70,
+          "kind": "T",
+          "name": "memcmp",
+          "source": "/build/newlib-38V0JC/newlib-4.4.0.20231231/build_nano/arm-none-eabi/thumb/v6-m/nofp/newlib/../../../../../../newlib/libc/string/memcmp.c:49"
+        },
+        {
+          "address": 134218164,
+          "bytes": 72,
+          "kind": "t",
+          "name": "HAL_RCC_GetSysClockFreq",
+          "source": "/workspace/firmware/Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_rcc.c:872"
+        },
+        {
+          "address": 134236620,
+          "bytes": 72,
+          "kind": "T",
+          "name": "__libc_init_array",
+          "source": "/build/newlib-38V0JC/newlib-4.4.0.20231231/build_nano/arm-none-eabi/thumb/v6-m/nofp/newlib/../../../../../../newlib/libc/misc/init.c:31"
+        },
+        {
+          "address": 134225458,
+          "bytes": 86,
+          "kind": "T",
+          "name": "SysTick_Handler",
+          "source": "/workspace/firmware/Core/Src/stm32c0xx_it.c:150"
+        },
+        {
+          "address": 134219708,
+          "bytes": 88,
+          "kind": "t",
+          "name": "inputs",
+          "source": "/workspace/firmware/Platform/rtos_runtime.c:103"
+        },
+        {
+          "address": 134238176,
+          "bytes": 90,
+          "kind": "T",
+          "name": "__aeabi_lmul",
+          "source": "/build/gcc-arm-none-eabi-Kb2Qbx/gcc-arm-none-eabi-13.2.rel1/build/arm-none-eabi/thumb/v6-m/nofp/libgcc/../../../../../../libgcc/libgcc2.c:529"
+        },
+        {
+          "address": 134238176,
+          "bytes": 90,
+          "kind": "T",
+          "name": "__muldi3",
+          "source": "/build/gcc-arm-none-eabi-Kb2Qbx/gcc-arm-none-eabi-13.2.rel1/build/arm-none-eabi/thumb/v6-m/nofp/libgcc/../../../../../../libgcc/libgcc2.c:529"
+        },
+        {
+          "address": 134218072,
+          "bytes": 92,
+          "kind": "t",
+          "name": "HAL_InitTick",
+          "source": "/workspace/firmware/Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal.c:243"
+        },
+        {
+          "address": 134236860,
+          "bytes": 92,
+          "kind": "T",
+          "name": "strlen",
+          "source": "/build/newlib-38V0JC/newlib-4.4.0.20231231/build_nano/arm-none-eabi/thumb/v6-m/nofp/newlib/../../../../../../newlib/libc/machine/arm/../../string/strlen.c:53"
+        },
+        {
+          "address": 134222584,
+          "bytes": 100,
+          "kind": "t",
+          "name": "FLASH_WaitForLastOperation.constprop.0",
+          "source": "/workspace/firmware/Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_flash.c:586 (discriminator 1)"
+        },
+        {
+          "address": 134220272,
+          "bytes": 104,
+          "kind": "t",
+          "name": "HAL_UART_RxCpltCallback",
+          "source": "/workspace/firmware/Platform/rtos_runtime.c:141"
+        },
+        {
+          "address": 134222684,
+          "bytes": 104,
+          "kind": "t",
+          "name": "kg_imu_start.constprop.0",
+          "source": "/workspace/firmware/Devices/imu.c:7"
+        },
+        {
+          "address": 134226864,
+          "bytes": 112,
+          "kind": "T",
+          "name": "kg_rtos_assert",
+          "source": "/workspace/firmware/Platform/rtos_support.c:127"
+        },
+        {
+          "address": 134227172,
+          "bytes": 116,
+          "kind": "t",
+          "name": "prvUnlockQueue",
+          "source": "/workspace/firmware/Middlewares/FreeRTOS/queue.c:2495"
+        },
+        {
+          "address": 134218684,
+          "bytes": 120,
+          "kind": "t",
+          "name": "UART_TxISR_8BIT_FIFOEN",
+          "source": "/workspace/firmware/Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_uart.c:4053"
+        },
+        {
+          "address": 134226744,
+          "bytes": 120,
+          "kind": "T",
+          "name": "kg_rtos_hardfault",
+          "source": "/workspace/firmware/Platform/rtos_support.c:107"
+        },
+        {
+          "address": 134218804,
+          "bytes": 124,
+          "kind": "t",
+          "name": "UART_TxISR_16BIT_FIFOEN",
+          "source": "/workspace/firmware/Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_uart.c:4094"
+        },
+        {
+          "address": 134242952,
+          "bytes": 124,
+          "kind": "T",
+          "name": "xPortStartScheduler",
+          "source": "./firmware/Middlewares/FreeRTOS/portable/GCC/ARM_CM0/port.c:1281"
+        },
+        {
+          "address": 134222956,
+          "bytes": 128,
+          "kind": "t",
+          "name": "ADC_Disable.constprop.0",
+          "source": "/workspace/firmware/Drivers/STM32C0xx_HAL_Driver/Inc/stm32c0xx_ll_adc.h:4308"
+        },
+        {
+          "address": 134221644,
+          "bytes": 128,
+          "kind": "t",
+          "name": "kg_trace_switch",
+          "source": "/workspace/firmware/Platform/rtos_support.c:38"
+        },
+        {
+          "address": 134224350,
+          "bytes": 130,
+          "kind": "t",
+          "name": "prvAddCurrentTaskToDelayedList",
+          "source": "/workspace/firmware/Middlewares/FreeRTOS/tasks.c:8417"
+        },
+        {
+          "address": 134236952,
+          "bytes": 132,
+          "kind": "T",
+          "name": "strcmp",
+          "source": "/build/newlib-38V0JC/newlib-4.4.0.20231231/build_nano/arm-none-eabi/thumb/v6-m/nofp/newlib/../../../../../../newlib/libc/machine/arm/strcmp-armv6m.S:58"
+        },
+        {
+          "address": 134237088,
+          "bytes": 140,
+          "kind": "T",
+          "name": "memcpy",
+          "source": "/build/newlib-38V0JC/newlib-4.4.0.20231231/build_nano/arm-none-eabi/thumb/v6-m/nofp/newlib/../../../../../../newlib/libc/machine/arm/../../string/memcpy.c:52"
+        },
+        {
+          "address": 134225128,
+          "bytes": 152,
+          "kind": "t",
+          "name": "program_word",
+          "source": "/workspace/firmware/Platform/nvflash.c:12"
+        },
+        {
+          "address": 134242792,
+          "bytes": 160,
+          "kind": "T",
+          "name": "pxPortInitialiseStack",
+          "source": "./firmware/Middlewares/FreeRTOS/portable/GCC/ARM_CM0/port.c:1203"
+        },
+        {
+          "address": 134222422,
+          "bytes": 162,
+          "kind": "t",
+          "name": "beyond_angle.constprop.0",
+          "source": "/workspace/firmware/App/kiosk.c:98"
+        },
+        {
+          "address": 134220544,
+          "bytes": 164,
+          "kind": "t",
+          "name": "UART_RxISR_16BIT",
+          "source": "/workspace/firmware/Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_uart.c:4238"
+        },
+        {
+          "address": 134224500,
+          "bytes": 164,
+          "kind": "t",
+          "name": "erase_page",
+          "source": "/workspace/firmware/Platform/nvflash.c:21"
+        },
+        {
+          "address": 134236692,
+          "bytes": 166,
+          "kind": "T",
+          "name": "memset",
+          "source": "/build/newlib-38V0JC/newlib-4.4.0.20231231/build_nano/arm-none-eabi/thumb/v6-m/nofp/newlib/../../../../../../newlib/libc/string/memset.c:41"
+        },
+        {
+          "address": 134220376,
+          "bytes": 168,
+          "kind": "t",
+          "name": "UART_RxISR_8BIT",
+          "source": "/workspace/firmware/Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_uart.c:4160"
+        },
+        {
+          "address": 134222788,
+          "bytes": 168,
+          "kind": "t",
+          "name": "kg_imu_read.constprop.0",
+          "source": "/workspace/firmware/Devices/imu.c:22"
+        },
+        {
+          "address": 134224144,
+          "bytes": 176,
+          "kind": "t",
+          "name": "HAL_UART_Transmit.part.0.constprop.0",
+          "source": "/workspace/firmware/Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_uart.c:1124"
+        },
+        {
+          "address": 134227864,
+          "bytes": 176,
+          "kind": "t",
+          "name": "prvListTasksWithinSingleList",
+          "source": "/workspace/firmware/Middlewares/FreeRTOS/tasks.c:6271"
+        },
+        {
+          "address": 134223732,
+          "bytes": 180,
+          "kind": "t",
+          "name": "kg_emit.constprop.0",
+          "source": "/workspace/firmware/App/kiosk.c:21"
+        },
+        {
+          "address": 134223948,
+          "bytes": 196,
+          "kind": "t",
+          "name": "UART_WaitOnFlagUntilTimeout.constprop.0",
+          "source": "/workspace/firmware/Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_uart.c:3370"
+        },
+        {
+          "address": 134226976,
+          "bytes": 196,
+          "kind": "t",
+          "name": "xTaskRemoveFromEventList.isra.0",
+          "source": "/workspace/firmware/Middlewares/FreeRTOS/tasks.c:5364"
+        },
+        {
+          "address": 134236416,
+          "bytes": 204,
+          "kind": "T",
+          "name": "vTaskSwitchContext",
+          "source": "/workspace/firmware/Middlewares/FreeRTOS/tasks.c:5060"
+        },
+        {
+          "address": 134227604,
+          "bytes": 260,
+          "kind": "t",
+          "name": "xTaskResumeAll",
+          "source": "/workspace/firmware/Middlewares/FreeRTOS/tasks.c:3957"
+        },
+        {
+          "address": 134237300,
+          "bytes": 266,
+          "kind": "T",
+          "name": "__udivsi3",
+          "source": "/build/gcc-arm-none-eabi-Kb2Qbx/gcc-arm-none-eabi-13.2.rel1/build/arm-none-eabi/thumb/v6-m/nofp/libgcc/../../../../../../libgcc/config/arm/lib1funcs.S:1081"
+        },
+        {
+          "address": 134228964,
+          "bytes": 296,
+          "kind": "t",
+          "name": "xQueueGenericSend.constprop.0.isra.0",
+          "source": "/workspace/firmware/Middlewares/FreeRTOS/queue.c:939"
+        },
+        {
+          "address": 134227288,
+          "bytes": 316,
+          "kind": "T",
+          "name": "xTaskIncrementTick",
+          "source": "/workspace/firmware/Middlewares/FreeRTOS/tasks.c:4671"
+        },
+        {
+          "address": 134228040,
+          "bytes": 332,
+          "kind": "t",
+          "name": "pvPortMalloc",
+          "source": "/workspace/firmware/Middlewares/FreeRTOS/portable/MemMang/heap_4.c:181"
+        },
+        {
+          "address": 134219144,
+          "bytes": 336,
+          "kind": "t",
+          "name": "transfer",
+          "source": "/workspace/firmware/Platform/bus.c:63"
+        },
+        {
+          "address": 134218312,
+          "bytes": 372,
+          "kind": "t",
+          "name": "HAL_GPIO_Init",
+          "source": "/workspace/firmware/Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_gpio.c:174"
+        },
+        {
+          "address": 134224688,
+          "bytes": 404,
+          "kind": "t",
+          "name": "kg_audit_mount.constprop.0.isra.0",
+          "source": "/workspace/firmware/App/audit.c:40"
+        },
+        {
+          "address": 134238268,
+          "bytes": 408,
+          "kind": "T",
+          "name": "__udivmoddi4",
+          "source": "/build/gcc-arm-none-eabi-Kb2Qbx/gcc-arm-none-eabi-13.2.rel1/build/arm-none-eabi/thumb/v6-m/nofp/libgcc/../../../../../../libgcc/libgcc2.c:928"
+        },
+        {
+          "address": 134221920,
+          "bytes": 412,
+          "kind": "t",
+          "name": "kg_vformat",
+          "source": "/workspace/firmware/Platform/textfmt.c:12"
+        },
+        {
+          "address": 134220768,
+          "bytes": 420,
+          "kind": "t",
+          "name": "UART_RxISR_16BIT_FIFOEN",
+          "source": "/workspace/firmware/Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_uart.c:4461"
+        },
+        {
+          "address": 134221220,
+          "bytes": 424,
+          "kind": "t",
+          "name": "UART_RxISR_8BIT_FIFOEN",
+          "source": "/workspace/firmware/Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_uart.c:4312"
+        },
+        {
+          "address": 134237644,
+          "bytes": 460,
+          "kind": "T",
+          "name": "__divsi3",
+          "source": "/build/gcc-arm-none-eabi-Kb2Qbx/gcc-arm-none-eabi-13.2.rel1/build/arm-none-eabi/thumb/v6-m/nofp/libgcc/../../../../../../libgcc/config/arm/lib1funcs.S:1270"
+        },
+        {
+          "address": 134219796,
+          "bytes": 476,
+          "kind": "t",
+          "name": "rx_arm",
+          "source": "/workspace/firmware/Platform/rtos_runtime.c:118"
+        },
+        {
+          "address": 134228372,
+          "bytes": 592,
+          "kind": "t",
+          "name": "xTaskCreate",
+          "source": "/workspace/firmware/Middlewares/FreeRTOS/tasks.c:1724"
+        },
+        {
+          "address": 134223084,
+          "bytes": 596,
+          "kind": "t",
+          "name": "read_light",
+          "source": "/workspace/firmware/Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_gpio.c:420"
+        },
+        {
+          "address": 134225572,
+          "bytes": 1052,
+          "kind": "T",
+          "name": "USART2_IRQHandler",
+          "source": "/workspace/firmware/Core/Src/stm32c0xx_it.c:189"
+        },
+        {
+          "address": 134238760,
+          "bytes": 3796,
+          "kind": "T",
+          "name": "main",
+          "source": "/workspace/firmware/Core/Src/main.c:85"
+        },
+        {
+          "address": 134229260,
+          "bytes": 7156,
+          "kind": "t",
+          "name": "role_task",
+          "source": "/workspace/firmware/Platform/rtos_runtime.c:474"
+        }
+      ],
+      "ram_symbols": [
+        {
+          "address": 536871745,
+          "bytes": 1,
+          "kind": "b",
+          "name": "adc_fresh_pending"
+        },
+        {
+          "address": 536871017,
+          "bytes": 1,
+          "kind": "b",
+          "name": "adc_ok"
+        },
+        {
+          "address": 536871736,
+          "bytes": 1,
+          "kind": "b",
+          "name": "audit_pending"
+        },
+        {
+          "address": 536871784,
+          "bytes": 1,
+          "kind": "b",
+          "name": "bus_fault_reported"
+        },
+        {
+          "address": 536871744,
+          "bytes": 1,
+          "kind": "b",
+          "name": "capture_pending"
+        },
+        {
+          "address": 536871560,
+          "bytes": 1,
+          "kind": "b",
+          "name": "clock_pending"
+        },
+        {
+          "address": 536871500,
+          "bytes": 1,
+          "kind": "b",
+          "name": "clock_ready"
+        },
+        {
+          "address": 536871768,
+          "bytes": 1,
+          "kind": "b",
+          "name": "commit_pending"
+        },
+        {
+          "address": 536870928,
+          "bytes": 1,
+          "kind": "b",
+          "name": "completed.1"
+        },
+        {
+          "address": 536871777,
+          "bytes": 1,
+          "kind": "b",
+          "name": "event_turn"
+        },
+        {
+          "address": 536871737,
+          "bytes": 1,
+          "kind": "b",
+          "name": "exporting"
+        },
+        {
+          "address": 536871028,
+          "bytes": 1,
+          "kind": "b",
+          "name": "first_rearm_recorded"
+        },
+        {
+          "address": 536871712,
+          "bytes": 1,
+          "kind": "b",
+          "name": "health_pending"
+        },
+        {
+          "address": 536871746,
+          "bytes": 1,
+          "kind": "b",
+          "name": "imu_fresh_pending"
+        },
+        {
+          "address": 536871016,
+          "bytes": 1,
+          "kind": "b",
+          "name": "imu_ok"
+        },
+        {
+          "address": 536871019,
+          "bytes": 1,
+          "kind": "b",
+          "name": "imu_status"
+        },
+        {
+          "address": 536871713,
+          "bytes": 1,
+          "kind": "b",
+          "name": "os_pending"
+        },
+        {
+          "address": 536871018,
+          "bytes": 1,
+          "kind": "b",
+          "name": "pir_level"
+        },
+        {
+          "address": 536871022,
+          "bytes": 1,
+          "kind": "b",
+          "name": "rx_byte"
+        },
+        {
+          "address": 536871728,
+          "bytes": 1,
+          "kind": "b",
+          "name": "rx_diag_pending"
+        },
+        {
+          "address": 536871056,
+          "bytes": 1,
+          "kind": "b",
+          "name": "rx_overflow"
+        },
+        {
+          "address": 536871023,
+          "bytes": 1,
+          "kind": "b",
+          "name": "rx_rearm_pending"
+        },
+        {
+          "address": 536871368,
+          "bytes": 1,
+          "kind": "b",
+          "name": "scheduler_ready"
+        },
+        {
+          "address": 536871729,
+          "bytes": 1,
+          "kind": "b",
+          "name": "stats_pending"
+        },
+        {
+          "address": 536871776,
+          "bytes": 1,
+          "kind": "b",
+          "name": "tick_pending"
+        },
+        {
+          "address": 536871540,
+          "bytes": 1,
+          "kind": "b",
+          "name": "timer_checked"
+        },
+        {
+          "address": 536871020,
+          "bytes": 2,
+          "kind": "b",
+          "name": "light"
+        },
+        {
+          "address": 536870912,
+          "bytes": 4,
+          "kind": "D",
+          "name": "SystemCoreClock"
+        },
+        {
+          "address": 536879876,
+          "bytes": 4,
+          "kind": "b",
+          "name": "__sbrk_heap_peak"
+        },
+        {
+          "address": 536871552,
+          "bytes": 4,
+          "kind": "b",
+          "name": "boot_clock"
+        },
+        {
+          "address": 536871544,
+          "bytes": 4,
+          "kind": "b",
+          "name": "boot_tick"
+        },
+        {
+          "address": 536871804,
+          "bytes": 4,
+          "kind": "b",
+          "name": "busy_us"
+        },
+        {
+          "address": 536871556,
+          "bytes": 4,
+          "kind": "b",
+          "name": "clock_elapsed_ms"
+        },
+        {
+          "address": 536871548,
+          "bytes": 4,
+          "kind": "b",
+          "name": "clock_elapsed_us"
+        },
+        {
+          "address": 536871640,
+          "bytes": 4,
+          "kind": "b",
+          "name": "command_count"
+        },
+        {
+          "address": 536871636,
+          "bytes": 4,
+          "kind": "b",
+          "name": "command_max"
+        },
+        {
+          "address": 536871764,
+          "bytes": 4,
+          "kind": "b",
+          "name": "commit_event_t"
+        },
+        {
+          "address": 536871760,
+          "bytes": 4,
+          "kind": "b",
+          "name": "commit_gen"
+        },
+        {
+          "address": 536871756,
+          "bytes": 4,
+          "kind": "b",
+          "name": "commit_t"
+        },
+        {
+          "address": 536871372,
+          "bytes": 4,
+          "kind": "b",
+          "name": "divider.0"
+        },
+        {
+          "address": 536871788,
+          "bytes": 4,
+          "kind": "b",
+          "name": "event_age_max"
+        },
+        {
+          "address": 536871740,
+          "bytes": 4,
+          "kind": "b",
+          "name": "export_slot"
+        },
+        {
+          "address": 536871892,
+          "bytes": 4,
+          "kind": "b",
+          "name": "first_adc_us"
+        },
+        {
+          "address": 536871888,
+          "bytes": 4,
+          "kind": "b",
+          "name": "first_imu_us"
+        },
+        {
+          "address": 536871896,
+          "bytes": 4,
+          "kind": "b",
+          "name": "first_pir_us"
+        },
+        {
+          "address": 536871040,
+          "bytes": 4,
+          "kind": "b",
+          "name": "first_rearm_error"
+        },
+        {
+          "address": 536871036,
+          "bytes": 4,
+          "kind": "b",
+          "name": "first_rearm_state"
+        },
+        {
+          "address": 536871032,
+          "bytes": 4,
+          "kind": "b",
+          "name": "first_rearm_status"
+        },
+        {
+          "address": 536870980,
+          "bytes": 4,
+          "kind": "b",
+          "name": "kg_bus_fault_flags"
+        },
+        {
+          "address": 536870976,
+          "bytes": 4,
+          "kind": "b",
+          "name": "kg_bus_fault_position"
+        },
+        {
+          "address": 536871792,
+          "bytes": 4,
+          "kind": "b",
+          "name": "load_permille"
+        },
+        {
+          "address": 536871808,
+          "bytes": 4,
+          "kind": "b",
+          "name": "load_start"
+        },
+        {
+          "address": 536871780,
+          "bytes": 4,
+          "kind": "b",
+          "name": "lock_timeouts"
+        },
+        {
+          "address": 536871520,
+          "bytes": 4,
+          "kind": "b",
+          "name": "loop_count"
+        },
+        {
+          "address": 536871504,
+          "bytes": 4,
+          "kind": "b",
+          "name": "loop_last"
+        },
+        {
+          "address": 536871528,
+          "bytes": 4,
+          "kind": "b",
+          "name": "loop_max"
+        },
+        {
+          "address": 536871524,
+          "bytes": 4,
+          "kind": "b",
+          "name": "loop_min"
+        },
+        {
+          "address": 536871532,
+          "bytes": 4,
+          "kind": "b",
+          "name": "next_rx_retry"
+        },
+        {
+          "address": 536870920,
+          "bytes": 4,
+          "kind": "d",
+          "name": "nominal_imu_period"
+        },
+        {
+          "address": 536871724,
+          "bytes": 4,
+          "kind": "b",
+          "name": "os_line"
+        },
+        {
+          "address": 536871076,
+          "bytes": 4,
+          "kind": "b",
+          "name": "previous_ms.1"
+        },
+        {
+          "address": 536871244,
+          "bytes": 4,
+          "kind": "B",
+          "name": "pxCurrentTCB"
+        },
+        {
+          "address": 536871088,
+          "bytes": 4,
+          "kind": "b",
+          "name": "pxDelayedTaskList"
+        },
+        {
+          "address": 536871428,
+          "bytes": 4,
+          "kind": "b",
+          "name": "pxEnd"
+        },
+        {
+          "address": 536871240,
+          "bytes": 4,
+          "kind": "b",
+          "name": "pxOverflowDelayedTaskList"
+        },
+        {
+          "address": 536871796,
+          "bytes": 4,
+          "kind": "b",
+          "name": "range_errors"
+        },
+        {
+          "address": 536871732,
+          "bytes": 4,
+          "kind": "b",
+          "name": "report_line"
+        },
+        {
+          "address": 536871044,
+          "bytes": 4,
+          "kind": "b",
+          "name": "rx_bytes"
+        },
+        {
+          "address": 536870972,
+          "bytes": 4,
+          "kind": "b",
+          "name": "rx_count"
+        },
+        {
+          "address": 536871060,
+          "bytes": 4,
+          "kind": "b",
+          "name": "rx_dropped"
+        },
+        {
+          "address": 536871064,
+          "bytes": 4,
+          "kind": "b",
+          "name": "rx_errors"
+        },
+        {
+          "address": 536871048,
+          "bytes": 4,
+          "kind": "b",
+          "name": "rx_head"
+        },
+        {
+          "address": 536870968,
+          "bytes": 4,
+          "kind": "b",
+          "name": "rx_index"
+        },
+        {
+          "address": 536871708,
+          "bytes": 4,
+          "kind": "b",
+          "name": "rx_last_dispatch"
+        },
+        {
+          "address": 536871068,
+          "bytes": 4,
+          "kind": "b",
+          "name": "rx_overruns"
+        },
+        {
+          "address": 536871024,
+          "bytes": 4,
+          "kind": "b",
+          "name": "rx_rearm_fail"
+        },
+        {
+          "address": 536871536,
+          "bytes": 4,
+          "kind": "b",
+          "name": "rx_retry_attempts"
+        },
+        {
+          "address": 536871052,
+          "bytes": 4,
+          "kind": "b",
+          "name": "rx_tail"
+        },
+        {
+          "address": 536870964,
+          "bytes": 4,
+          "kind": "b",
+          "name": "rx_target"
+        },
+        {
+          "address": 536871800,
+          "bytes": 4,
+          "kind": "b",
+          "name": "sample_time"
+        },
+        {
+          "address": 536871080,
+          "bytes": 4,
+          "kind": "b",
+          "name": "span_range_errors"
+        },
+        {
+          "address": 536871496,
+          "bytes": 4,
+          "kind": "b",
+          "name": "state_lock"
+        },
+        {
+          "address": 536871720,
+          "bytes": 4,
+          "kind": "b",
+          "name": "status_count"
+        },
+        {
+          "address": 536871072,
+          "bytes": 4,
+          "kind": "b",
+          "name": "switches"
+        },
+        {
+          "address": 536871376,
+          "bytes": 4,
+          "kind": "b",
+          "name": "tick_count"
+        },
+        {
+          "address": 536871772,
+          "bytes": 4,
+          "kind": "b",
+          "name": "tick_number"
+        },
+        {
+          "address": 536871716,
+          "bytes": 4,
+          "kind": "b",
+          "name": "total_counter"
+        },
+        {
+          "address": 536870924,
+          "bytes": 4,
+          "kind": "d",
+          "name": "ulCriticalNesting"
+        },
+        {
+          "address": 536871920,
+          "bytes": 4,
+          "kind": "b",
+          "name": "ulTaskSwitchedInTime"
+        },
+        {
+          "address": 536871916,
+          "bytes": 4,
+          "kind": "b",
+          "name": "ulTotalRunTime"
+        },
+        {
+          "address": 536870960,
+          "bytes": 4,
+          "kind": "b",
+          "name": "uwTick"
+        },
+        {
+          "address": 536870916,
+          "bytes": 4,
+          "kind": "d",
+          "name": "uwTickPrio"
+        },
+        {
+          "address": 536871416,
+          "bytes": 4,
+          "kind": "b",
+          "name": "uxCurrentNumberOfTasks"
+        },
+        {
+          "address": 536871084,
+          "bytes": 4,
+          "kind": "b",
+          "name": "uxSchedulerSuspended"
+        },
+        {
+          "address": 536871492,
+          "bytes": 4,
+          "kind": "b",
+          "name": "uxTaskNumber"
+        },
+        {
+          "address": 536871380,
+          "bytes": 4,
+          "kind": "b",
+          "name": "uxTopReadyPriority"
+        },
+        {
+          "address": 536871436,
+          "bytes": 4,
+          "kind": "b",
+          "name": "xFreeBytesRemaining"
+        },
+        {
+          "address": 536871912,
+          "bytes": 4,
+          "kind": "b",
+          "name": "xIdleTaskHandles"
+        },
+        {
+          "address": 536871432,
+          "bytes": 4,
+          "kind": "b",
+          "name": "xMinimumEverFreeBytesRemaining"
+        },
+        {
+          "address": 536871092,
+          "bytes": 4,
+          "kind": "b",
+          "name": "xNextTaskUnblockTime"
+        },
+        {
+          "address": 536871408,
+          "bytes": 4,
+          "kind": "b",
+          "name": "xNumOfOverflows"
+        },
+        {
+          "address": 536871440,
+          "bytes": 4,
+          "kind": "b",
+          "name": "xNumberOfSuccessfulAllocations"
+        },
+        {
+          "address": 536871444,
+          "bytes": 4,
+          "kind": "b",
+          "name": "xNumberOfSuccessfulFrees"
+        },
+        {
+          "address": 536871412,
+          "bytes": 4,
+          "kind": "b",
+          "name": "xPendedTicks"
+        },
+        {
+          "address": 536871488,
+          "bytes": 4,
+          "kind": "b",
+          "name": "xSchedulerRunning"
+        },
+        {
+          "address": 536871236,
+          "bytes": 4,
+          "kind": "b",
+          "name": "xTickCount"
+        },
+        {
+          "address": 536871404,
+          "bytes": 4,
+          "kind": "b",
+          "name": "xYieldPendings"
+        },
+        {
+          "address": 536871748,
+          "bytes": 8,
+          "kind": "b",
+          "name": "button"
+        },
+        {
+          "address": 536871512,
+          "bytes": 8,
+          "kind": "b",
+          "name": "loop_sum"
+        },
+        {
+          "address": 536871420,
+          "bytes": 8,
+          "kind": "b",
+          "name": "xStart"
+        },
+        {
+          "address": 536871900,
+          "bytes": 12,
+          "kind": "b",
+          "name": "roles"
+        },
+        {
+          "address": 536871120,
+          "bytes": 16,
+          "kind": "b",
+          "name": "imu"
+        },
+        {
+          "address": 536871448,
+          "bytes": 20,
+          "kind": "b",
+          "name": "xDelayedTaskList1"
+        },
+        {
+          "address": 536871468,
+          "bytes": 20,
+          "kind": "b",
+          "name": "xDelayedTaskList2"
+        },
+        {
+          "address": 536871384,
+          "bytes": 20,
+          "kind": "b",
+          "name": "xPendingReadyList"
+        },
+        {
+          "address": 536871248,
+          "bytes": 20,
+          "kind": "b",
+          "name": "xSuspendedTaskList"
+        },
+        {
+          "address": 536870932,
+          "bytes": 24,
+          "kind": "b",
+          "name": "object.0"
+        },
+        {
+          "address": 536871096,
+          "bytes": 24,
+          "kind": "b",
+          "name": "pFlash"
+        },
+        {
+          "address": 536870984,
+          "bytes": 32,
+          "kind": "b",
+          "name": "motion"
+        },
+        {
+          "address": 536871644,
+          "bytes": 64,
+          "kind": "b",
+          "name": "rx_last_line"
+        },
+        {
+          "address": 536871564,
+          "bytes": 72,
+          "kind": "b",
+          "name": "command_line"
+        },
+        {
+          "address": 536871812,
+          "bytes": 76,
+          "kind": "b",
+          "name": "hi2c1"
+        },
+        {
+          "address": 536871136,
+          "bytes": 100,
+          "kind": "b",
+          "name": "adc"
+        },
+        {
+          "address": 536871268,
+          "bytes": 100,
+          "kind": "b",
+          "name": "pxReadyTasksLists"
+        },
+        {
+          "address": 536877636,
+          "bytes": 128,
+          "kind": "b",
+          "name": "rx_ring"
+        },
+        {
+          "address": 536879732,
+          "bytes": 144,
+          "kind": "b",
+          "name": "huart2"
+        },
+        {
+          "address": 536876724,
+          "bytes": 144,
+          "kind": "b",
+          "name": "status"
+        },
+        {
+          "address": 536877764,
+          "bytes": 164,
+          "kind": "b",
+          "name": "audit"
+        },
+        {
+          "address": 536876868,
+          "bytes": 256,
+          "kind": "b",
+          "name": "tx"
+        },
+        {
+          "address": 536877124,
+          "bytes": 512,
+          "kind": "b",
+          "name": "rx_times"
+        },
+        {
+          "address": 536877928,
+          "bytes": 768,
+          "kind": "b",
+          "name": "clocks"
+        },
+        {
+          "address": 536878696,
+          "bytes": 1036,
+          "kind": "b",
+          "name": "kiosk"
+        },
+        {
+          "address": 536871924,
+          "bytes": 4800,
+          "kind": "b",
+          "name": "ucHeap"
+        }
+      ],
+      "linker_reserves_bytes": 2048,
+      "kernel_text_attributed_bytes": 3416,
+      "kernel_objects": {
+        "tasks": 1942,
+        "queue": 412,
+        "list": 76,
+        "timers": 0,
+        "port": 496,
+        "portasm": 158,
+        "heap_4": 332,
+        "timers_note": "disabled; source not linked"
+      },
+      "kernel_ram_by_source": {
+        "tasks": {
+          "bytes": 244,
+          "symbols": [
+            {
+              "address": 536871244,
+              "bytes": 4,
+              "kind": "B",
+              "name": "pxCurrentTCB"
+            },
+            {
+              "address": 536871088,
+              "bytes": 4,
+              "kind": "b",
+              "name": "pxDelayedTaskList"
+            },
+            {
+              "address": 536871240,
+              "bytes": 4,
+              "kind": "b",
+              "name": "pxOverflowDelayedTaskList"
+            },
+            {
+              "address": 536871920,
+              "bytes": 4,
+              "kind": "b",
+              "name": "ulTaskSwitchedInTime"
+            },
+            {
+              "address": 536871916,
+              "bytes": 4,
+              "kind": "b",
+              "name": "ulTotalRunTime"
+            },
+            {
+              "address": 536871416,
+              "bytes": 4,
+              "kind": "b",
+              "name": "uxCurrentNumberOfTasks"
+            },
+            {
+              "address": 536871084,
+              "bytes": 4,
+              "kind": "b",
+              "name": "uxSchedulerSuspended"
+            },
+            {
+              "address": 536871492,
+              "bytes": 4,
+              "kind": "b",
+              "name": "uxTaskNumber"
+            },
+            {
+              "address": 536871380,
+              "bytes": 4,
+              "kind": "b",
+              "name": "uxTopReadyPriority"
+            },
+            {
+              "address": 536871912,
+              "bytes": 4,
+              "kind": "b",
+              "name": "xIdleTaskHandles"
+            },
+            {
+              "address": 536871092,
+              "bytes": 4,
+              "kind": "b",
+              "name": "xNextTaskUnblockTime"
+            },
+            {
+              "address": 536871408,
+              "bytes": 4,
+              "kind": "b",
+              "name": "xNumOfOverflows"
+            },
+            {
+              "address": 536871412,
+              "bytes": 4,
+              "kind": "b",
+              "name": "xPendedTicks"
+            },
+            {
+              "address": 536871488,
+              "bytes": 4,
+              "kind": "b",
+              "name": "xSchedulerRunning"
+            },
+            {
+              "address": 536871236,
+              "bytes": 4,
+              "kind": "b",
+              "name": "xTickCount"
+            },
+            {
+              "address": 536871404,
+              "bytes": 4,
+              "kind": "b",
+              "name": "xYieldPendings"
+            },
+            {
+              "address": 536871448,
+              "bytes": 20,
+              "kind": "b",
+              "name": "xDelayedTaskList1"
+            },
+            {
+              "address": 536871468,
+              "bytes": 20,
+              "kind": "b",
+              "name": "xDelayedTaskList2"
+            },
+            {
+              "address": 536871384,
+              "bytes": 20,
+              "kind": "b",
+              "name": "xPendingReadyList"
+            },
+            {
+              "address": 536871248,
+              "bytes": 20,
+              "kind": "b",
+              "name": "xSuspendedTaskList"
+            },
+            {
+              "address": 536871268,
+              "bytes": 100,
+              "kind": "b",
+              "name": "pxReadyTasksLists"
+            }
+          ]
+        },
+        "queue": {
+          "bytes": 0,
+          "symbols": []
+        },
+        "list": {
+          "bytes": 0,
+          "symbols": []
+        },
+        "timers": {
+          "bytes": 0,
+          "symbols": []
+        },
+        "port": {
+          "bytes": 4,
+          "symbols": [
+            {
+              "address": 536870924,
+              "bytes": 4,
+              "kind": "d",
+              "name": "ulCriticalNesting"
+            }
+          ]
+        },
+        "heap_4": {
+          "bytes": 4828,
+          "symbols": [
+            {
+              "address": 536871428,
+              "bytes": 4,
+              "kind": "b",
+              "name": "pxEnd"
+            },
+            {
+              "address": 536871436,
+              "bytes": 4,
+              "kind": "b",
+              "name": "xFreeBytesRemaining"
+            },
+            {
+              "address": 536871432,
+              "bytes": 4,
+              "kind": "b",
+              "name": "xMinimumEverFreeBytesRemaining"
+            },
+            {
+              "address": 536871440,
+              "bytes": 4,
+              "kind": "b",
+              "name": "xNumberOfSuccessfulAllocations"
+            },
+            {
+              "address": 536871444,
+              "bytes": 4,
+              "kind": "b",
+              "name": "xNumberOfSuccessfulFrees"
+            },
+            {
+              "address": 536871420,
+              "bytes": 8,
+              "kind": "b",
+              "name": "xStart"
+            },
+            {
+              "address": 536871924,
+              "bytes": 4800,
+              "kind": "b",
+              "name": "ucHeap"
+            }
+          ]
+        }
+      },
+      "kernel_ram_attributed_bytes": 5076,
+      "other_static_ram_and_alignment_bytes": 3892,
+      "ram_attribution_method": "Final nm sizes grouped by named tasks/heap_4/port global declarations; includes ucHeap once. Remaining data+bss includes application/runtime/HAL and alignment. Not pre-LTO object sizes."
+    },
+    "rtos100": {
+      "elf_sha256": "e955c7e2372e5c2ca4b8cb7a023c6167fcd6982ababbe4bb62d93d39481921ee",
+      "map_sha256": "42cdbb0d8fce86a5e59f9dcc85aa4becc8080493adfd5c01aa98bf8cba2c0a10",
+      "sections": {
+        ".isr_vector": {
+          "bytes": 192,
+          "address": 134217728
+        },
+        ".text": {
+          "bytes": 25468,
+          "address": 134217920
+        },
+        ".rodata": {
+          "bytes": 2812,
+          "address": 134243388
+        },
+        ".ARM": {
+          "bytes": 8,
+          "address": 134246200
+        },
+        ".init_array": {
+          "bytes": 4,
+          "address": 134246208
+        },
+        ".fini_array": {
+          "bytes": 4,
+          "address": 134246212
+        },
+        ".data": {
+          "bytes": 16,
+          "address": 536870912
+        },
+        ".bss": {
+          "bytes": 8952,
+          "address": 536870928
+        },
+        "._user_heap_stack": {
+          "bytes": 2048,
+          "address": 536879880
+        },
+        ".ARM.attributes": {
+          "bytes": 40,
+          "address": 0
+        },
+        ".comment": {
+          "bytes": 38,
+          "address": 0
+        },
+        ".debug_info": {
+          "bytes": 133660,
+          "address": 0
+        },
+        ".debug_abbrev": {
+          "bytes": 17827,
+          "address": 0
+        },
+        ".debug_loclists": {
+          "bytes": 25878,
+          "address": 0
+        },
+        ".debug_aranges": {
+          "bytes": 872,
+          "address": 0
+        },
+        ".debug_rnglists": {
+          "bytes": 3637,
+          "address": 0
+        },
+        ".debug_line": {
+          "bytes": 52170,
+          "address": 0
+        },
+        ".debug_str": {
+          "bytes": 36862,
+          "address": 0
+        },
+        ".debug_frame": {
+          "bytes": 3156,
+          "address": 0
+        },
+        ".debug_loc": {
+          "bytes": 1445,
+          "address": 0
+        },
+        ".debug_ranges": {
+          "bytes": 256,
+          "address": 0
+        },
+        ".debug_line_str": {
+          "bytes": 312,
+          "address": 0
+        }
+      },
+      "flash_bytes": 28504,
+      "data_bss_bytes": 8968,
+      "stack_reserved_bytes": 1536,
+      "c_heap_reserved_bytes": 512,
+      "os_heap_reserved_bytes": 4800,
+      "task_stack_reserved_bytes": 3392,
+      "text_by_linked_source": {
+        "./firmware/startup_stm32c031xx.s": 2,
+        "/workspace/firmware/Core/Src/stm32c0xx_it.c": 1164,
+        "./firmware/Middlewares/FreeRTOS/portable/GCC/ARM_CM0/portasm.c": 158,
+        "/build/gcc-arm-none-eabi-Kb2Qbx/gcc-arm-none-eabi-13.2.rel1/build/arm-none-eabi/thumb/v6-m/nofp/libgcc/../../../../../../libgcc/config/arm/lib1funcs.S": 840,
+        "/workspace/firmware/Core/Src/system_stm32c0xx.c": 16,
+        "/workspace/firmware/App/audit.c": 494,
+        "/workspace/firmware/Middlewares/FreeRTOS/tasks.c": 1942,
+        "/workspace/firmware/Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_flash.c": 156,
+        "/workspace/firmware/Platform/textfmt.c": 454,
+        "/workspace/firmware/Platform/rtos_support.c": 540,
+        "??": 84,
+        "/workspace/firmware/Platform/nvflash.c": 374,
+        "./firmware/Core/Src/sysmem.c": 24,
+        "./firmware/Middlewares/FreeRTOS/portable/GCC/ARM_CM0/port.c": 496,
+        "/workspace/firmware/Devices/imu.c": 298,
+        "/workspace/firmware/Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_gpio.c": 996,
+        "/workspace/firmware/Middlewares/FreeRTOS/list.c": 76,
+        "/workspace/firmware/Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_uart.c": 2028,
+        "/workspace/firmware/Platform/bus.c": 524,
+        "/workspace/firmware/App/kiosk.c": 446,
+        "/workspace/firmware/Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_rcc.c": 112,
+        "/workspace/firmware/Platform/rtos_runtime.c": 7880,
+        "/workspace/firmware/Platform/boottext.c": 66,
+        "/workspace/firmware/Core/Src/main.c": 3864,
+        "/build/newlib-38V0JC/newlib-4.4.0.20231231/build_nano/arm-none-eabi/thumb/v6-m/nofp/newlib/../../../../../../newlib/libc/string/memcmp.c": 70,
+        "/build/newlib-38V0JC/newlib-4.4.0.20231231/build_nano/arm-none-eabi/thumb/v6-m/nofp/newlib/../../../../../../newlib/libc/misc/init.c": 72,
+        "/build/gcc-arm-none-eabi-Kb2Qbx/gcc-arm-none-eabi-13.2.rel1/build/arm-none-eabi/thumb/v6-m/nofp/libgcc/../../../../../../libgcc/libgcc2.c": 588,
+        "/workspace/firmware/Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal.c": 92,
+        "/build/newlib-38V0JC/newlib-4.4.0.20231231/build_nano/arm-none-eabi/thumb/v6-m/nofp/newlib/../../../../../../newlib/libc/machine/arm/../../string/strlen.c": 92,
+        "/workspace/firmware/Middlewares/FreeRTOS/queue.c": 412,
+        "/workspace/firmware/Drivers/STM32C0xx_HAL_Driver/Inc/stm32c0xx_ll_adc.h": 128,
+        "/build/newlib-38V0JC/newlib-4.4.0.20231231/build_nano/arm-none-eabi/thumb/v6-m/nofp/newlib/../../../../../../newlib/libc/machine/arm/strcmp-armv6m.S": 132,
+        "/build/newlib-38V0JC/newlib-4.4.0.20231231/build_nano/arm-none-eabi/thumb/v6-m/nofp/newlib/../../../../../../newlib/libc/machine/arm/../../string/memcpy.c": 140,
+        "/build/newlib-38V0JC/newlib-4.4.0.20231231/build_nano/arm-none-eabi/thumb/v6-m/nofp/newlib/../../../../../../newlib/libc/string/memset.c": 166,
+        "/workspace/firmware/Middlewares/FreeRTOS/portable/MemMang/heap_4.c": 332
+      },
+      "text_symbols": [
+        {
+          "address": 134243360,
+          "bytes": 2,
+          "kind": "T",
+          "name": "Default_Handler",
+          "source": "./firmware/startup_stm32c031xx.s:109"
+        },
+        {
+          "address": 134225436,
+          "bytes": 2,
+          "kind": "T",
+          "name": "NMI_Handler",
+          "source": "/workspace/firmware/Core/Src/stm32c0xx_it.c:75"
+        },
+        {
+          "address": 134243160,
+          "bytes": 6,
+          "kind": "T",
+          "name": "vClearInterruptMask",
+          "source": "./firmware/Middlewares/FreeRTOS/portable/GCC/ARM_CM0/portasm.c:260"
+        },
+        {
+          "address": 134238104,
+          "bytes": 8,
+          "kind": "T",
+          "name": "__aeabi_idivmod",
+          "source": "/build/gcc-arm-none-eabi-Kb2Qbx/gcc-arm-none-eabi-13.2.rel1/build/arm-none-eabi/thumb/v6-m/nofp/libgcc/../../../../../../libgcc/config/arm/lib1funcs.S:1346"
+        },
+        {
+          "address": 134237568,
+          "bytes": 8,
+          "kind": "T",
+          "name": "__aeabi_uidivmod",
+          "source": "/build/gcc-arm-none-eabi-Kb2Qbx/gcc-arm-none-eabi-13.2.rel1/build/arm-none-eabi/thumb/v6-m/nofp/libgcc/../../../../../../libgcc/config/arm/lib1funcs.S:1134"
+        },
+        {
+          "address": 134243152,
+          "bytes": 8,
+          "kind": "T",
+          "name": "ulSetInterruptMask",
+          "source": "./firmware/Middlewares/FreeRTOS/portable/GCC/ARM_CM0/portasm.c:245"
+        },
+        {
+          "address": 134226628,
+          "bytes": 16,
+          "kind": "T",
+          "name": "SystemInit",
+          "source": "/workspace/firmware/Core/Src/system_stm32c0xx.c:143"
+        },
+        {
+          "address": 134219670,
+          "bytes": 16,
+          "kind": "t",
+          "name": "put",
+          "source": "/workspace/firmware/App/audit.c:12 (discriminator 3)"
+        },
+        {
+          "address": 134243136,
+          "bytes": 16,
+          "kind": "T",
+          "name": "vStartFirstTask",
+          "source": "./firmware/Middlewares/FreeRTOS/portable/GCC/ARM_CM0/portasm.c:227"
+        },
+        {
+          "address": 134222332,
+          "bytes": 16,
+          "kind": "t",
+          "name": "vTaskSuspendAll",
+          "source": "/workspace/firmware/Middlewares/FreeRTOS/tasks.c:3828"
+        },
+        {
+          "address": 134237580,
+          "bytes": 18,
+          "kind": "T",
+          "name": "__gnu_thumb1_case_uqi",
+          "source": "/build/gcc-arm-none-eabi-Kb2Qbx/gcc-arm-none-eabi-13.2.rel1/build/arm-none-eabi/thumb/v6-m/nofp/libgcc/../../../../../../libgcc/config/arm/lib1funcs.S:2098"
+        },
+        {
+          "address": 134224480,
+          "bytes": 20,
+          "kind": "t",
+          "name": "HAL_FLASH_Lock.isra.0",
+          "source": "/workspace/firmware/Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_flash.c:454"
+        },
+        {
+          "address": 134225438,
+          "bytes": 20,
+          "kind": "T",
+          "name": "HardFault_Handler",
+          "source": "/workspace/firmware/Core/Src/stm32c0xx_it.c:87"
+        },
+        {
+          "address": 134237600,
+          "bytes": 20,
+          "kind": "T",
+          "name": "__gnu_thumb1_case_uhi",
+          "source": "/build/gcc-arm-none-eabi-Kb2Qbx/gcc-arm-none-eabi-13.2.rel1/build/arm-none-eabi/thumb/v6-m/nofp/libgcc/../../../../../../libgcc/config/arm/lib1funcs.S:2137"
+        },
+        {
+          "address": 134221900,
+          "bytes": 20,
+          "kind": "t",
+          "name": "append",
+          "source": "/workspace/firmware/Platform/textfmt.c:7"
+        },
+        {
+          "address": 134221808,
+          "bytes": 20,
+          "kind": "t",
+          "name": "fatal_text",
+          "source": "/workspace/firmware/Platform/rtos_support.c:98"
+        },
+        {
+          "address": 134237620,
+          "bytes": 22,
+          "kind": "T",
+          "name": "__gnu_thumb1_case_si",
+          "source": "??:?"
+        },
+        {
+          "address": 134225280,
+          "bytes": 22,
+          "kind": "t",
+          "name": "kg_format",
+          "source": "/workspace/firmware/Platform/textfmt.c:45"
+        },
+        {
+          "address": 134219686,
+          "bytes": 22,
+          "kind": "t",
+          "name": "kg_nvflash_io",
+          "source": "/workspace/firmware/Platform/nvflash.c:35"
+        },
+        {
+          "address": 134219648,
+          "bytes": 22,
+          "kind": "t",
+          "name": "word",
+          "source": "/workspace/firmware/App/audit.c:8"
+        },
+        {
+          "address": 134242556,
+          "bytes": 24,
+          "kind": "T",
+          "name": "kg_heap_peak",
+          "source": "./firmware/Core/Src/sysmem.c:86"
+        },
+        {
+          "address": 134224664,
+          "bytes": 24,
+          "kind": "t",
+          "name": "prvIdleTask",
+          "source": "/workspace/firmware/Middlewares/FreeRTOS/tasks.c:5749"
+        },
+        {
+          "address": 134242648,
+          "bytes": 24,
+          "kind": "T",
+          "name": "vPortEnterCritical",
+          "source": "./firmware/Middlewares/FreeRTOS/portable/GCC/ARM_CM0/port.c:790"
+        },
+        {
+          "address": 134242624,
+          "bytes": 24,
+          "kind": "T",
+          "name": "vPortYield",
+          "source": "./firmware/Middlewares/FreeRTOS/portable/GCC/ARM_CM0/port.c:778"
+        },
+        {
+          "address": 134219554,
+          "bytes": 26,
+          "kind": "t",
+          "name": "signed_word",
+          "source": "/workspace/firmware/Devices/imu.c:4"
+        },
+        {
+          "address": 134225548,
+          "bytes": 28,
+          "kind": "T",
+          "name": "EXTI4_15_IRQHandler",
+          "source": "/workspace/firmware/Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_gpio.c:494"
+        },
+        {
+          "address": 134222348,
+          "bytes": 28,
+          "kind": "t",
+          "name": "prvResetNextTaskUnblockTime",
+          "source": "/workspace/firmware/Middlewares/FreeRTOS/tasks.c:6458"
+        },
+        {
+          "address": 134224320,
+          "bytes": 30,
+          "kind": "t",
+          "name": "uxListRemove.isra.0",
+          "source": "/workspace/firmware/Middlewares/FreeRTOS/list.c:219"
+        },
+        {
+          "address": 134243248,
+          "bytes": 32,
+          "kind": "T",
+          "name": "SVC_Handler",
+          "source": "./firmware/Middlewares/FreeRTOS/portable/GCC/ARM_CM0/portasm.c:499"
+        },
+        {
+          "address": 134221188,
+          "bytes": 32,
+          "kind": "t",
+          "name": "UART_DMAAbortOnError",
+          "source": "/workspace/firmware/Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_uart.c:3793"
+        },
+        {
+          "address": 134243088,
+          "bytes": 32,
+          "kind": "T",
+          "name": "vRestoreContextOfFirstTask",
+          "source": "./firmware/Middlewares/FreeRTOS/portable/GCC/ARM_CM0/portasm.c:140"
+        },
+        {
+          "address": 134219520,
+          "bytes": 34,
+          "kind": "t",
+          "name": "write_register",
+          "source": "/workspace/firmware/Platform/bus.c:116"
+        },
+        {
+          "address": 134218276,
+          "bytes": 36,
+          "kind": "t",
+          "name": "HAL_FLASH_Unlock",
+          "source": "/workspace/firmware/Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_flash.c:427"
+        },
+        {
+          "address": 134221772,
+          "bytes": 36,
+          "kind": "t",
+          "name": "fatal_byte",
+          "source": "/workspace/firmware/Platform/rtos_support.c:94 (discriminator 2)"
+        },
+        {
+          "address": 134221828,
+          "bytes": 36,
+          "kind": "t",
+          "name": "fatal_hex",
+          "source": "/workspace/firmware/Platform/rtos_support.c:100"
+        },
+        {
+          "address": 134242720,
+          "bytes": 36,
+          "kind": "T",
+          "name": "kg_kernel_tick",
+          "source": "./firmware/Middlewares/FreeRTOS/portable/GCC/ARM_CM0/port.c:815"
+        },
+        {
+          "address": 134223912,
+          "bytes": 36,
+          "kind": "t",
+          "name": "kg_request_baseline.constprop.0",
+          "source": "/workspace/firmware/App/kiosk.c:63"
+        },
+        {
+          "address": 134221864,
+          "bytes": 36,
+          "kind": "t",
+          "name": "kg_rtos_fatal",
+          "source": "/workspace/firmware/Platform/rtos_support.c:121"
+        },
+        {
+          "address": 134225092,
+          "bytes": 36,
+          "kind": "t",
+          "name": "read_bytes",
+          "source": "/workspace/firmware/Platform/nvflash.c:6"
+        },
+        {
+          "address": 134242756,
+          "bytes": 36,
+          "kind": "T",
+          "name": "vPortSVCHandler_C",
+          "source": "./firmware/Middlewares/FreeRTOS/portable/GCC/ARM_CM0/port.c:841"
+        },
+        {
+          "address": 134218236,
+          "bytes": 40,
+          "kind": "t",
+          "name": "HAL_RCC_GetPCLK1Freq",
+          "source": "/workspace/firmware/Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_rcc.c:925 (discriminator 1)"
+        },
+        {
+          "address": 134219480,
+          "bytes": 40,
+          "kind": "t",
+          "name": "read_register",
+          "source": "/workspace/firmware/Platform/bus.c:109"
+        },
+        {
+          "address": 134242580,
+          "bytes": 44,
+          "kind": "t",
+          "name": "prvTaskExitError",
+          "source": "./firmware/Middlewares/FreeRTOS/portable/GCC/ARM_CM0/port.c:645"
+        },
+        {
+          "address": 134222376,
+          "bytes": 46,
+          "kind": "t",
+          "name": "vListInsert",
+          "source": "/workspace/firmware/Middlewares/FreeRTOS/list.c:192"
+        },
+        {
+          "address": 134242672,
+          "bytes": 48,
+          "kind": "T",
+          "name": "vPortExitCritical",
+          "source": "./firmware/Middlewares/FreeRTOS/portable/GCC/ARM_CM0/port.c:802"
+        },
+        {
+          "address": 134218928,
+          "bytes": 50,
+          "kind": "t",
+          "name": "UART_TxISR_16BIT.part.0",
+          "source": "/workspace/firmware/Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_uart.c:3987"
+        },
+        {
+          "address": 134218978,
+          "bytes": 50,
+          "kind": "t",
+          "name": "UART_TxISR_8BIT",
+          "source": "/workspace/firmware/Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_uart.c:3990"
+        },
+        {
+          "address": 134218928,
+          "bytes": 50,
+          "kind": "t",
+          "name": "UART_TxISR_8BIT.part.0",
+          "source": "/workspace/firmware/Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_uart.c:3987"
+        },
+        {
+          "address": 134226644,
+          "bytes": 52,
+          "kind": "T",
+          "name": "I2C1_IRQHandler",
+          "source": "/workspace/firmware/Platform/bus.c:10"
+        },
+        {
+          "address": 134223680,
+          "bytes": 52,
+          "kind": "t",
+          "name": "kg_audit_crc.constprop.0",
+          "source": "/workspace/firmware/App/audit.c:14"
+        },
+        {
+          "address": 134226696,
+          "bytes": 52,
+          "kind": "T",
+          "name": "vPortSetupTimerInterrupt",
+          "source": "/workspace/firmware/Platform/rtos_support.c:50"
+        },
+        {
+          "address": 134219028,
+          "bytes": 54,
+          "kind": "t",
+          "name": "UART_TxISR_16BIT",
+          "source": "/workspace/firmware/Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_uart.c:4021"
+        },
+        {
+          "address": 134220708,
+          "bytes": 60,
+          "kind": "t",
+          "name": "HAL_UART_ErrorCallback.part.0",
+          "source": "/workspace/firmware/Platform/rtos_runtime.c:156"
+        },
+        {
+          "address": 134238700,
+          "bytes": 60,
+          "kind": "T",
+          "name": "__clzsi2",
+          "source": "/build/gcc-arm-none-eabi-Kb2Qbx/gcc-arm-none-eabi-13.2.rel1/build/arm-none-eabi/thumb/v6-m/nofp/libgcc/../../../../../../libgcc/config/arm/lib1funcs.S:1703"
+        },
+        {
+          "address": 134238112,
+          "bytes": 62,
+          "kind": "T",
+          "name": "__aeabi_uldivmod",
+          "source": "??:?"
+        },
+        {
+          "address": 134219082,
+          "bytes": 62,
+          "kind": "t",
+          "name": "await_flag",
+          "source": "/workspace/firmware/Platform/bus.c:44"
+        },
+        {
+          "address": 134243168,
+          "bytes": 64,
+          "kind": "T",
+          "name": "PendSV_Handler",
+          "source": "./firmware/Middlewares/FreeRTOS/portable/GCC/ARM_CM0/portasm.c:394"
+        },
+        {
+          "address": 134225302,
+          "bytes": 66,
+          "kind": "t",
+          "name": "kg_boot_printf",
+          "source": "/workspace/firmware/Platform/boottext.c:5"
+        },
+        {
+          "address": 134225368,
+          "bytes": 68,
+          "kind": "T",
+          "name": "__io_putchar",
+          "source": "/workspace/firmware/Core/Src/main.c:69"
+        },
+        {
+          "address": 134219580,
+          "bytes": 68,
+          "kind": "t",
+          "name": "length2",
+          "source": "/workspace/firmware/App/kiosk.c:4"
+        },
+        {
+          "address": 134237228,
+          "bytes": 70,
+          "kind": "T",
+          "name": "memcmp",
+          "source": "/build/newlib-38V0JC/newlib-4.4.0.20231231/build_nano/arm-none-eabi/thumb/v6-m/nofp/newlib/../../../../../../newlib/libc/string/memcmp.c:49"
+        },
+        {
+          "address": 134218164,
+          "bytes": 72,
+          "kind": "t",
+          "name": "HAL_RCC_GetSysClockFreq",
+          "source": "/workspace/firmware/Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_rcc.c:872"
+        },
+        {
+          "address": 134236620,
+          "bytes": 72,
+          "kind": "T",
+          "name": "__libc_init_array",
+          "source": "/build/newlib-38V0JC/newlib-4.4.0.20231231/build_nano/arm-none-eabi/thumb/v6-m/nofp/newlib/../../../../../../newlib/libc/misc/init.c:31"
+        },
+        {
+          "address": 134219708,
+          "bytes": 88,
+          "kind": "t",
+          "name": "inputs",
+          "source": "/workspace/firmware/Platform/rtos_runtime.c:103"
+        },
+        {
+          "address": 134225458,
+          "bytes": 90,
+          "kind": "T",
+          "name": "SysTick_Handler",
+          "source": "/workspace/firmware/Core/Src/stm32c0xx_it.c:150"
+        },
+        {
+          "address": 134238176,
+          "bytes": 90,
+          "kind": "T",
+          "name": "__aeabi_lmul",
+          "source": "/build/gcc-arm-none-eabi-Kb2Qbx/gcc-arm-none-eabi-13.2.rel1/build/arm-none-eabi/thumb/v6-m/nofp/libgcc/../../../../../../libgcc/libgcc2.c:529"
+        },
+        {
+          "address": 134238176,
+          "bytes": 90,
+          "kind": "T",
+          "name": "__muldi3",
+          "source": "/build/gcc-arm-none-eabi-Kb2Qbx/gcc-arm-none-eabi-13.2.rel1/build/arm-none-eabi/thumb/v6-m/nofp/libgcc/../../../../../../libgcc/libgcc2.c:529"
+        },
+        {
+          "address": 134218072,
+          "bytes": 92,
+          "kind": "t",
+          "name": "HAL_InitTick",
+          "source": "/workspace/firmware/Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal.c:243"
+        },
+        {
+          "address": 134236860,
+          "bytes": 92,
+          "kind": "T",
+          "name": "strlen",
+          "source": "/build/newlib-38V0JC/newlib-4.4.0.20231231/build_nano/arm-none-eabi/thumb/v6-m/nofp/newlib/../../../../../../newlib/libc/machine/arm/../../string/strlen.c:53"
+        },
+        {
+          "address": 134222584,
+          "bytes": 100,
+          "kind": "t",
+          "name": "FLASH_WaitForLastOperation.constprop.0",
+          "source": "/workspace/firmware/Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_flash.c:586 (discriminator 1)"
+        },
+        {
+          "address": 134220272,
+          "bytes": 104,
+          "kind": "t",
+          "name": "HAL_UART_RxCpltCallback",
+          "source": "/workspace/firmware/Platform/rtos_runtime.c:141"
+        },
+        {
+          "address": 134222684,
+          "bytes": 104,
+          "kind": "t",
+          "name": "kg_imu_start.constprop.0",
+          "source": "/workspace/firmware/Devices/imu.c:7"
+        },
+        {
+          "address": 134226868,
+          "bytes": 112,
+          "kind": "T",
+          "name": "kg_rtos_assert",
+          "source": "/workspace/firmware/Platform/rtos_support.c:127"
+        },
+        {
+          "address": 134227176,
+          "bytes": 116,
+          "kind": "t",
+          "name": "prvUnlockQueue",
+          "source": "/workspace/firmware/Middlewares/FreeRTOS/queue.c:2495"
+        },
+        {
+          "address": 134218684,
+          "bytes": 120,
+          "kind": "t",
+          "name": "UART_TxISR_8BIT_FIFOEN",
+          "source": "/workspace/firmware/Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_uart.c:4053"
+        },
+        {
+          "address": 134226748,
+          "bytes": 120,
+          "kind": "T",
+          "name": "kg_rtos_hardfault",
+          "source": "/workspace/firmware/Platform/rtos_support.c:107"
+        },
+        {
+          "address": 134218804,
+          "bytes": 124,
+          "kind": "t",
+          "name": "UART_TxISR_16BIT_FIFOEN",
+          "source": "/workspace/firmware/Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_uart.c:4094"
+        },
+        {
+          "address": 134242952,
+          "bytes": 124,
+          "kind": "T",
+          "name": "xPortStartScheduler",
+          "source": "./firmware/Middlewares/FreeRTOS/portable/GCC/ARM_CM0/port.c:1281"
+        },
+        {
+          "address": 134222956,
+          "bytes": 128,
+          "kind": "t",
+          "name": "ADC_Disable.constprop.0",
+          "source": "/workspace/firmware/Drivers/STM32C0xx_HAL_Driver/Inc/stm32c0xx_ll_adc.h:4308"
+        },
+        {
+          "address": 134221644,
+          "bytes": 128,
+          "kind": "t",
+          "name": "kg_trace_switch",
+          "source": "/workspace/firmware/Platform/rtos_support.c:38"
+        },
+        {
+          "address": 134224350,
+          "bytes": 130,
+          "kind": "t",
+          "name": "prvAddCurrentTaskToDelayedList",
+          "source": "/workspace/firmware/Middlewares/FreeRTOS/tasks.c:8417"
+        },
+        {
+          "address": 134236952,
+          "bytes": 132,
+          "kind": "T",
+          "name": "strcmp",
+          "source": "/build/newlib-38V0JC/newlib-4.4.0.20231231/build_nano/arm-none-eabi/thumb/v6-m/nofp/newlib/../../../../../../newlib/libc/machine/arm/strcmp-armv6m.S:58"
+        },
+        {
+          "address": 134237088,
+          "bytes": 140,
+          "kind": "T",
+          "name": "memcpy",
+          "source": "/build/newlib-38V0JC/newlib-4.4.0.20231231/build_nano/arm-none-eabi/thumb/v6-m/nofp/newlib/../../../../../../newlib/libc/machine/arm/../../string/memcpy.c:52"
+        },
+        {
+          "address": 134225128,
+          "bytes": 152,
+          "kind": "t",
+          "name": "program_word",
+          "source": "/workspace/firmware/Platform/nvflash.c:12"
+        },
+        {
+          "address": 134242792,
+          "bytes": 160,
+          "kind": "T",
+          "name": "pxPortInitialiseStack",
+          "source": "./firmware/Middlewares/FreeRTOS/portable/GCC/ARM_CM0/port.c:1203"
+        },
+        {
+          "address": 134222422,
+          "bytes": 162,
+          "kind": "t",
+          "name": "beyond_angle.constprop.0",
+          "source": "/workspace/firmware/App/kiosk.c:98"
+        },
+        {
+          "address": 134220544,
+          "bytes": 164,
+          "kind": "t",
+          "name": "UART_RxISR_16BIT",
+          "source": "/workspace/firmware/Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_uart.c:4238"
+        },
+        {
+          "address": 134224500,
+          "bytes": 164,
+          "kind": "t",
+          "name": "erase_page",
+          "source": "/workspace/firmware/Platform/nvflash.c:21"
+        },
+        {
+          "address": 134236692,
+          "bytes": 166,
+          "kind": "T",
+          "name": "memset",
+          "source": "/build/newlib-38V0JC/newlib-4.4.0.20231231/build_nano/arm-none-eabi/thumb/v6-m/nofp/newlib/../../../../../../newlib/libc/string/memset.c:41"
+        },
+        {
+          "address": 134220376,
+          "bytes": 168,
+          "kind": "t",
+          "name": "UART_RxISR_8BIT",
+          "source": "/workspace/firmware/Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_uart.c:4160"
+        },
+        {
+          "address": 134222788,
+          "bytes": 168,
+          "kind": "t",
+          "name": "kg_imu_read.constprop.0",
+          "source": "/workspace/firmware/Devices/imu.c:22"
+        },
+        {
+          "address": 134224144,
+          "bytes": 176,
+          "kind": "t",
+          "name": "HAL_UART_Transmit.part.0.constprop.0",
+          "source": "/workspace/firmware/Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_uart.c:1124"
+        },
+        {
+          "address": 134227868,
+          "bytes": 176,
+          "kind": "t",
+          "name": "prvListTasksWithinSingleList",
+          "source": "/workspace/firmware/Middlewares/FreeRTOS/tasks.c:6271"
+        },
+        {
+          "address": 134223732,
+          "bytes": 180,
+          "kind": "t",
+          "name": "kg_emit.constprop.0",
+          "source": "/workspace/firmware/App/kiosk.c:21"
+        },
+        {
+          "address": 134223948,
+          "bytes": 196,
+          "kind": "t",
+          "name": "UART_WaitOnFlagUntilTimeout.constprop.0",
+          "source": "/workspace/firmware/Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_uart.c:3370"
+        },
+        {
+          "address": 134226980,
+          "bytes": 196,
+          "kind": "t",
+          "name": "xTaskRemoveFromEventList.isra.0",
+          "source": "/workspace/firmware/Middlewares/FreeRTOS/tasks.c:5364"
+        },
+        {
+          "address": 134236416,
+          "bytes": 204,
+          "kind": "T",
+          "name": "vTaskSwitchContext",
+          "source": "/workspace/firmware/Middlewares/FreeRTOS/tasks.c:5060"
+        },
+        {
+          "address": 134227608,
+          "bytes": 260,
+          "kind": "t",
+          "name": "xTaskResumeAll",
+          "source": "/workspace/firmware/Middlewares/FreeRTOS/tasks.c:3957"
+        },
+        {
+          "address": 134237300,
+          "bytes": 266,
+          "kind": "T",
+          "name": "__udivsi3",
+          "source": "/build/gcc-arm-none-eabi-Kb2Qbx/gcc-arm-none-eabi-13.2.rel1/build/arm-none-eabi/thumb/v6-m/nofp/libgcc/../../../../../../libgcc/config/arm/lib1funcs.S:1081"
+        },
+        {
+          "address": 134228968,
+          "bytes": 296,
+          "kind": "t",
+          "name": "xQueueGenericSend.constprop.0.isra.0",
+          "source": "/workspace/firmware/Middlewares/FreeRTOS/queue.c:939"
+        },
+        {
+          "address": 134227292,
+          "bytes": 316,
+          "kind": "T",
+          "name": "xTaskIncrementTick",
+          "source": "/workspace/firmware/Middlewares/FreeRTOS/tasks.c:4671"
+        },
+        {
+          "address": 134228044,
+          "bytes": 332,
+          "kind": "t",
+          "name": "pvPortMalloc",
+          "source": "/workspace/firmware/Middlewares/FreeRTOS/portable/MemMang/heap_4.c:181"
+        },
+        {
+          "address": 134219144,
+          "bytes": 336,
+          "kind": "t",
+          "name": "transfer",
+          "source": "/workspace/firmware/Platform/bus.c:63"
+        },
+        {
+          "address": 134218312,
+          "bytes": 372,
+          "kind": "t",
+          "name": "HAL_GPIO_Init",
+          "source": "/workspace/firmware/Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_gpio.c:174"
+        },
+        {
+          "address": 134224688,
+          "bytes": 404,
+          "kind": "t",
+          "name": "kg_audit_mount.constprop.0.isra.0",
+          "source": "/workspace/firmware/App/audit.c:40"
+        },
+        {
+          "address": 134238268,
+          "bytes": 408,
+          "kind": "T",
+          "name": "__udivmoddi4",
+          "source": "/build/gcc-arm-none-eabi-Kb2Qbx/gcc-arm-none-eabi-13.2.rel1/build/arm-none-eabi/thumb/v6-m/nofp/libgcc/../../../../../../libgcc/libgcc2.c:928"
+        },
+        {
+          "address": 134221920,
+          "bytes": 412,
+          "kind": "t",
+          "name": "kg_vformat",
+          "source": "/workspace/firmware/Platform/textfmt.c:12"
+        },
+        {
+          "address": 134220768,
+          "bytes": 420,
+          "kind": "t",
+          "name": "UART_RxISR_16BIT_FIFOEN",
+          "source": "/workspace/firmware/Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_uart.c:4461"
+        },
+        {
+          "address": 134221220,
+          "bytes": 424,
+          "kind": "t",
+          "name": "UART_RxISR_8BIT_FIFOEN",
+          "source": "/workspace/firmware/Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_uart.c:4312"
+        },
+        {
+          "address": 134237644,
+          "bytes": 460,
+          "kind": "T",
+          "name": "__divsi3",
+          "source": "/build/gcc-arm-none-eabi-Kb2Qbx/gcc-arm-none-eabi-13.2.rel1/build/arm-none-eabi/thumb/v6-m/nofp/libgcc/../../../../../../libgcc/config/arm/lib1funcs.S:1270"
+        },
+        {
+          "address": 134219796,
+          "bytes": 476,
+          "kind": "t",
+          "name": "rx_arm",
+          "source": "/workspace/firmware/Platform/rtos_runtime.c:118"
+        },
+        {
+          "address": 134228376,
+          "bytes": 592,
+          "kind": "t",
+          "name": "xTaskCreate",
+          "source": "/workspace/firmware/Middlewares/FreeRTOS/tasks.c:1724"
+        },
+        {
+          "address": 134223084,
+          "bytes": 596,
+          "kind": "t",
+          "name": "read_light",
+          "source": "/workspace/firmware/Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_gpio.c:420"
+        },
+        {
+          "address": 134225576,
+          "bytes": 1052,
+          "kind": "T",
+          "name": "USART2_IRQHandler",
+          "source": "/workspace/firmware/Core/Src/stm32c0xx_it.c:189"
+        },
+        {
+          "address": 134238760,
+          "bytes": 3796,
+          "kind": "T",
+          "name": "main",
+          "source": "/workspace/firmware/Core/Src/main.c:85"
+        },
+        {
+          "address": 134229264,
+          "bytes": 7152,
+          "kind": "t",
+          "name": "role_task",
+          "source": "/workspace/firmware/Platform/rtos_runtime.c:474"
+        }
+      ],
+      "ram_symbols": [
+        {
+          "address": 536871745,
+          "bytes": 1,
+          "kind": "b",
+          "name": "adc_fresh_pending"
+        },
+        {
+          "address": 536871017,
+          "bytes": 1,
+          "kind": "b",
+          "name": "adc_ok"
+        },
+        {
+          "address": 536871736,
+          "bytes": 1,
+          "kind": "b",
+          "name": "audit_pending"
+        },
+        {
+          "address": 536871784,
+          "bytes": 1,
+          "kind": "b",
+          "name": "bus_fault_reported"
+        },
+        {
+          "address": 536871744,
+          "bytes": 1,
+          "kind": "b",
+          "name": "capture_pending"
+        },
+        {
+          "address": 536871560,
+          "bytes": 1,
+          "kind": "b",
+          "name": "clock_pending"
+        },
+        {
+          "address": 536871500,
+          "bytes": 1,
+          "kind": "b",
+          "name": "clock_ready"
+        },
+        {
+          "address": 536871768,
+          "bytes": 1,
+          "kind": "b",
+          "name": "commit_pending"
+        },
+        {
+          "address": 536870928,
+          "bytes": 1,
+          "kind": "b",
+          "name": "completed.1"
+        },
+        {
+          "address": 536871777,
+          "bytes": 1,
+          "kind": "b",
+          "name": "event_turn"
+        },
+        {
+          "address": 536871737,
+          "bytes": 1,
+          "kind": "b",
+          "name": "exporting"
+        },
+        {
+          "address": 536871028,
+          "bytes": 1,
+          "kind": "b",
+          "name": "first_rearm_recorded"
+        },
+        {
+          "address": 536871712,
+          "bytes": 1,
+          "kind": "b",
+          "name": "health_pending"
+        },
+        {
+          "address": 536871746,
+          "bytes": 1,
+          "kind": "b",
+          "name": "imu_fresh_pending"
+        },
+        {
+          "address": 536871016,
+          "bytes": 1,
+          "kind": "b",
+          "name": "imu_ok"
+        },
+        {
+          "address": 536871019,
+          "bytes": 1,
+          "kind": "b",
+          "name": "imu_status"
+        },
+        {
+          "address": 536871713,
+          "bytes": 1,
+          "kind": "b",
+          "name": "os_pending"
+        },
+        {
+          "address": 536871018,
+          "bytes": 1,
+          "kind": "b",
+          "name": "pir_level"
+        },
+        {
+          "address": 536871022,
+          "bytes": 1,
+          "kind": "b",
+          "name": "rx_byte"
+        },
+        {
+          "address": 536871728,
+          "bytes": 1,
+          "kind": "b",
+          "name": "rx_diag_pending"
+        },
+        {
+          "address": 536871056,
+          "bytes": 1,
+          "kind": "b",
+          "name": "rx_overflow"
+        },
+        {
+          "address": 536871023,
+          "bytes": 1,
+          "kind": "b",
+          "name": "rx_rearm_pending"
+        },
+        {
+          "address": 536871368,
+          "bytes": 1,
+          "kind": "b",
+          "name": "scheduler_ready"
+        },
+        {
+          "address": 536871729,
+          "bytes": 1,
+          "kind": "b",
+          "name": "stats_pending"
+        },
+        {
+          "address": 536871776,
+          "bytes": 1,
+          "kind": "b",
+          "name": "tick_pending"
+        },
+        {
+          "address": 536871540,
+          "bytes": 1,
+          "kind": "b",
+          "name": "timer_checked"
+        },
+        {
+          "address": 536871020,
+          "bytes": 2,
+          "kind": "b",
+          "name": "light"
+        },
+        {
+          "address": 536870912,
+          "bytes": 4,
+          "kind": "D",
+          "name": "SystemCoreClock"
+        },
+        {
+          "address": 536879876,
+          "bytes": 4,
+          "kind": "b",
+          "name": "__sbrk_heap_peak"
+        },
+        {
+          "address": 536871552,
+          "bytes": 4,
+          "kind": "b",
+          "name": "boot_clock"
+        },
+        {
+          "address": 536871544,
+          "bytes": 4,
+          "kind": "b",
+          "name": "boot_tick"
+        },
+        {
+          "address": 536871804,
+          "bytes": 4,
+          "kind": "b",
+          "name": "busy_us"
+        },
+        {
+          "address": 536871556,
+          "bytes": 4,
+          "kind": "b",
+          "name": "clock_elapsed_ms"
+        },
+        {
+          "address": 536871548,
+          "bytes": 4,
+          "kind": "b",
+          "name": "clock_elapsed_us"
+        },
+        {
+          "address": 536871640,
+          "bytes": 4,
+          "kind": "b",
+          "name": "command_count"
+        },
+        {
+          "address": 536871636,
+          "bytes": 4,
+          "kind": "b",
+          "name": "command_max"
+        },
+        {
+          "address": 536871764,
+          "bytes": 4,
+          "kind": "b",
+          "name": "commit_event_t"
+        },
+        {
+          "address": 536871760,
+          "bytes": 4,
+          "kind": "b",
+          "name": "commit_gen"
+        },
+        {
+          "address": 536871756,
+          "bytes": 4,
+          "kind": "b",
+          "name": "commit_t"
+        },
+        {
+          "address": 536871372,
+          "bytes": 4,
+          "kind": "b",
+          "name": "divider.0"
+        },
+        {
+          "address": 536871788,
+          "bytes": 4,
+          "kind": "b",
+          "name": "event_age_max"
+        },
+        {
+          "address": 536871740,
+          "bytes": 4,
+          "kind": "b",
+          "name": "export_slot"
+        },
+        {
+          "address": 536871892,
+          "bytes": 4,
+          "kind": "b",
+          "name": "first_adc_us"
+        },
+        {
+          "address": 536871888,
+          "bytes": 4,
+          "kind": "b",
+          "name": "first_imu_us"
+        },
+        {
+          "address": 536871896,
+          "bytes": 4,
+          "kind": "b",
+          "name": "first_pir_us"
+        },
+        {
+          "address": 536871040,
+          "bytes": 4,
+          "kind": "b",
+          "name": "first_rearm_error"
+        },
+        {
+          "address": 536871036,
+          "bytes": 4,
+          "kind": "b",
+          "name": "first_rearm_state"
+        },
+        {
+          "address": 536871032,
+          "bytes": 4,
+          "kind": "b",
+          "name": "first_rearm_status"
+        },
+        {
+          "address": 536870980,
+          "bytes": 4,
+          "kind": "b",
+          "name": "kg_bus_fault_flags"
+        },
+        {
+          "address": 536870976,
+          "bytes": 4,
+          "kind": "b",
+          "name": "kg_bus_fault_position"
+        },
+        {
+          "address": 536871792,
+          "bytes": 4,
+          "kind": "b",
+          "name": "load_permille"
+        },
+        {
+          "address": 536871808,
+          "bytes": 4,
+          "kind": "b",
+          "name": "load_start"
+        },
+        {
+          "address": 536871780,
+          "bytes": 4,
+          "kind": "b",
+          "name": "lock_timeouts"
+        },
+        {
+          "address": 536871520,
+          "bytes": 4,
+          "kind": "b",
+          "name": "loop_count"
+        },
+        {
+          "address": 536871504,
+          "bytes": 4,
+          "kind": "b",
+          "name": "loop_last"
+        },
+        {
+          "address": 536871528,
+          "bytes": 4,
+          "kind": "b",
+          "name": "loop_max"
+        },
+        {
+          "address": 536871524,
+          "bytes": 4,
+          "kind": "b",
+          "name": "loop_min"
+        },
+        {
+          "address": 536871532,
+          "bytes": 4,
+          "kind": "b",
+          "name": "next_rx_retry"
+        },
+        {
+          "address": 536870920,
+          "bytes": 4,
+          "kind": "d",
+          "name": "nominal_imu_period"
+        },
+        {
+          "address": 536871724,
+          "bytes": 4,
+          "kind": "b",
+          "name": "os_line"
+        },
+        {
+          "address": 536871076,
+          "bytes": 4,
+          "kind": "b",
+          "name": "previous_ms.1"
+        },
+        {
+          "address": 536871244,
+          "bytes": 4,
+          "kind": "B",
+          "name": "pxCurrentTCB"
+        },
+        {
+          "address": 536871088,
+          "bytes": 4,
+          "kind": "b",
+          "name": "pxDelayedTaskList"
+        },
+        {
+          "address": 536871428,
+          "bytes": 4,
+          "kind": "b",
+          "name": "pxEnd"
+        },
+        {
+          "address": 536871240,
+          "bytes": 4,
+          "kind": "b",
+          "name": "pxOverflowDelayedTaskList"
+        },
+        {
+          "address": 536871796,
+          "bytes": 4,
+          "kind": "b",
+          "name": "range_errors"
+        },
+        {
+          "address": 536871732,
+          "bytes": 4,
+          "kind": "b",
+          "name": "report_line"
+        },
+        {
+          "address": 536871044,
+          "bytes": 4,
+          "kind": "b",
+          "name": "rx_bytes"
+        },
+        {
+          "address": 536870972,
+          "bytes": 4,
+          "kind": "b",
+          "name": "rx_count"
+        },
+        {
+          "address": 536871060,
+          "bytes": 4,
+          "kind": "b",
+          "name": "rx_dropped"
+        },
+        {
+          "address": 536871064,
+          "bytes": 4,
+          "kind": "b",
+          "name": "rx_errors"
+        },
+        {
+          "address": 536871048,
+          "bytes": 4,
+          "kind": "b",
+          "name": "rx_head"
+        },
+        {
+          "address": 536870968,
+          "bytes": 4,
+          "kind": "b",
+          "name": "rx_index"
+        },
+        {
+          "address": 536871708,
+          "bytes": 4,
+          "kind": "b",
+          "name": "rx_last_dispatch"
+        },
+        {
+          "address": 536871068,
+          "bytes": 4,
+          "kind": "b",
+          "name": "rx_overruns"
+        },
+        {
+          "address": 536871024,
+          "bytes": 4,
+          "kind": "b",
+          "name": "rx_rearm_fail"
+        },
+        {
+          "address": 536871536,
+          "bytes": 4,
+          "kind": "b",
+          "name": "rx_retry_attempts"
+        },
+        {
+          "address": 536871052,
+          "bytes": 4,
+          "kind": "b",
+          "name": "rx_tail"
+        },
+        {
+          "address": 536870964,
+          "bytes": 4,
+          "kind": "b",
+          "name": "rx_target"
+        },
+        {
+          "address": 536871800,
+          "bytes": 4,
+          "kind": "b",
+          "name": "sample_time"
+        },
+        {
+          "address": 536871080,
+          "bytes": 4,
+          "kind": "b",
+          "name": "span_range_errors"
+        },
+        {
+          "address": 536871496,
+          "bytes": 4,
+          "kind": "b",
+          "name": "state_lock"
+        },
+        {
+          "address": 536871720,
+          "bytes": 4,
+          "kind": "b",
+          "name": "status_count"
+        },
+        {
+          "address": 536871072,
+          "bytes": 4,
+          "kind": "b",
+          "name": "switches"
+        },
+        {
+          "address": 536871376,
+          "bytes": 4,
+          "kind": "b",
+          "name": "tick_count"
+        },
+        {
+          "address": 536871772,
+          "bytes": 4,
+          "kind": "b",
+          "name": "tick_number"
+        },
+        {
+          "address": 536871716,
+          "bytes": 4,
+          "kind": "b",
+          "name": "total_counter"
+        },
+        {
+          "address": 536870924,
+          "bytes": 4,
+          "kind": "d",
+          "name": "ulCriticalNesting"
+        },
+        {
+          "address": 536871920,
+          "bytes": 4,
+          "kind": "b",
+          "name": "ulTaskSwitchedInTime"
+        },
+        {
+          "address": 536871916,
+          "bytes": 4,
+          "kind": "b",
+          "name": "ulTotalRunTime"
+        },
+        {
+          "address": 536870960,
+          "bytes": 4,
+          "kind": "b",
+          "name": "uwTick"
+        },
+        {
+          "address": 536870916,
+          "bytes": 4,
+          "kind": "d",
+          "name": "uwTickPrio"
+        },
+        {
+          "address": 536871416,
+          "bytes": 4,
+          "kind": "b",
+          "name": "uxCurrentNumberOfTasks"
+        },
+        {
+          "address": 536871084,
+          "bytes": 4,
+          "kind": "b",
+          "name": "uxSchedulerSuspended"
+        },
+        {
+          "address": 536871492,
+          "bytes": 4,
+          "kind": "b",
+          "name": "uxTaskNumber"
+        },
+        {
+          "address": 536871380,
+          "bytes": 4,
+          "kind": "b",
+          "name": "uxTopReadyPriority"
+        },
+        {
+          "address": 536871436,
+          "bytes": 4,
+          "kind": "b",
+          "name": "xFreeBytesRemaining"
+        },
+        {
+          "address": 536871912,
+          "bytes": 4,
+          "kind": "b",
+          "name": "xIdleTaskHandles"
+        },
+        {
+          "address": 536871432,
+          "bytes": 4,
+          "kind": "b",
+          "name": "xMinimumEverFreeBytesRemaining"
+        },
+        {
+          "address": 536871092,
+          "bytes": 4,
+          "kind": "b",
+          "name": "xNextTaskUnblockTime"
+        },
+        {
+          "address": 536871408,
+          "bytes": 4,
+          "kind": "b",
+          "name": "xNumOfOverflows"
+        },
+        {
+          "address": 536871440,
+          "bytes": 4,
+          "kind": "b",
+          "name": "xNumberOfSuccessfulAllocations"
+        },
+        {
+          "address": 536871444,
+          "bytes": 4,
+          "kind": "b",
+          "name": "xNumberOfSuccessfulFrees"
+        },
+        {
+          "address": 536871412,
+          "bytes": 4,
+          "kind": "b",
+          "name": "xPendedTicks"
+        },
+        {
+          "address": 536871488,
+          "bytes": 4,
+          "kind": "b",
+          "name": "xSchedulerRunning"
+        },
+        {
+          "address": 536871236,
+          "bytes": 4,
+          "kind": "b",
+          "name": "xTickCount"
+        },
+        {
+          "address": 536871404,
+          "bytes": 4,
+          "kind": "b",
+          "name": "xYieldPendings"
+        },
+        {
+          "address": 536871748,
+          "bytes": 8,
+          "kind": "b",
+          "name": "button"
+        },
+        {
+          "address": 536871512,
+          "bytes": 8,
+          "kind": "b",
+          "name": "loop_sum"
+        },
+        {
+          "address": 536871420,
+          "bytes": 8,
+          "kind": "b",
+          "name": "xStart"
+        },
+        {
+          "address": 536871900,
+          "bytes": 12,
+          "kind": "b",
+          "name": "roles"
+        },
+        {
+          "address": 536871120,
+          "bytes": 16,
+          "kind": "b",
+          "name": "imu"
+        },
+        {
+          "address": 536871448,
+          "bytes": 20,
+          "kind": "b",
+          "name": "xDelayedTaskList1"
+        },
+        {
+          "address": 536871468,
+          "bytes": 20,
+          "kind": "b",
+          "name": "xDelayedTaskList2"
+        },
+        {
+          "address": 536871384,
+          "bytes": 20,
+          "kind": "b",
+          "name": "xPendingReadyList"
+        },
+        {
+          "address": 536871248,
+          "bytes": 20,
+          "kind": "b",
+          "name": "xSuspendedTaskList"
+        },
+        {
+          "address": 536870932,
+          "bytes": 24,
+          "kind": "b",
+          "name": "object.0"
+        },
+        {
+          "address": 536871096,
+          "bytes": 24,
+          "kind": "b",
+          "name": "pFlash"
+        },
+        {
+          "address": 536870984,
+          "bytes": 32,
+          "kind": "b",
+          "name": "motion"
+        },
+        {
+          "address": 536871644,
+          "bytes": 64,
+          "kind": "b",
+          "name": "rx_last_line"
+        },
+        {
+          "address": 536871564,
+          "bytes": 72,
+          "kind": "b",
+          "name": "command_line"
+        },
+        {
+          "address": 536871812,
+          "bytes": 76,
+          "kind": "b",
+          "name": "hi2c1"
+        },
+        {
+          "address": 536871136,
+          "bytes": 100,
+          "kind": "b",
+          "name": "adc"
+        },
+        {
+          "address": 536871268,
+          "bytes": 100,
+          "kind": "b",
+          "name": "pxReadyTasksLists"
+        },
+        {
+          "address": 536877636,
+          "bytes": 128,
+          "kind": "b",
+          "name": "rx_ring"
+        },
+        {
+          "address": 536879732,
+          "bytes": 144,
+          "kind": "b",
+          "name": "huart2"
+        },
+        {
+          "address": 536876724,
+          "bytes": 144,
+          "kind": "b",
+          "name": "status"
+        },
+        {
+          "address": 536877764,
+          "bytes": 164,
+          "kind": "b",
+          "name": "audit"
+        },
+        {
+          "address": 536876868,
+          "bytes": 256,
+          "kind": "b",
+          "name": "tx"
+        },
+        {
+          "address": 536877124,
+          "bytes": 512,
+          "kind": "b",
+          "name": "rx_times"
+        },
+        {
+          "address": 536877928,
+          "bytes": 768,
+          "kind": "b",
+          "name": "clocks"
+        },
+        {
+          "address": 536878696,
+          "bytes": 1036,
+          "kind": "b",
+          "name": "kiosk"
+        },
+        {
+          "address": 536871924,
+          "bytes": 4800,
+          "kind": "b",
+          "name": "ucHeap"
+        }
+      ],
+      "linker_reserves_bytes": 2048,
+      "kernel_text_attributed_bytes": 3416,
+      "kernel_objects": {
+        "tasks": 1942,
+        "queue": 412,
+        "list": 76,
+        "timers": 0,
+        "port": 496,
+        "portasm": 158,
+        "heap_4": 332,
+        "timers_note": "disabled; source not linked"
+      },
+      "kernel_ram_by_source": {
+        "tasks": {
+          "bytes": 244,
+          "symbols": [
+            {
+              "address": 536871244,
+              "bytes": 4,
+              "kind": "B",
+              "name": "pxCurrentTCB"
+            },
+            {
+              "address": 536871088,
+              "bytes": 4,
+              "kind": "b",
+              "name": "pxDelayedTaskList"
+            },
+            {
+              "address": 536871240,
+              "bytes": 4,
+              "kind": "b",
+              "name": "pxOverflowDelayedTaskList"
+            },
+            {
+              "address": 536871920,
+              "bytes": 4,
+              "kind": "b",
+              "name": "ulTaskSwitchedInTime"
+            },
+            {
+              "address": 536871916,
+              "bytes": 4,
+              "kind": "b",
+              "name": "ulTotalRunTime"
+            },
+            {
+              "address": 536871416,
+              "bytes": 4,
+              "kind": "b",
+              "name": "uxCurrentNumberOfTasks"
+            },
+            {
+              "address": 536871084,
+              "bytes": 4,
+              "kind": "b",
+              "name": "uxSchedulerSuspended"
+            },
+            {
+              "address": 536871492,
+              "bytes": 4,
+              "kind": "b",
+              "name": "uxTaskNumber"
+            },
+            {
+              "address": 536871380,
+              "bytes": 4,
+              "kind": "b",
+              "name": "uxTopReadyPriority"
+            },
+            {
+              "address": 536871912,
+              "bytes": 4,
+              "kind": "b",
+              "name": "xIdleTaskHandles"
+            },
+            {
+              "address": 536871092,
+              "bytes": 4,
+              "kind": "b",
+              "name": "xNextTaskUnblockTime"
+            },
+            {
+              "address": 536871408,
+              "bytes": 4,
+              "kind": "b",
+              "name": "xNumOfOverflows"
+            },
+            {
+              "address": 536871412,
+              "bytes": 4,
+              "kind": "b",
+              "name": "xPendedTicks"
+            },
+            {
+              "address": 536871488,
+              "bytes": 4,
+              "kind": "b",
+              "name": "xSchedulerRunning"
+            },
+            {
+              "address": 536871236,
+              "bytes": 4,
+              "kind": "b",
+              "name": "xTickCount"
+            },
+            {
+              "address": 536871404,
+              "bytes": 4,
+              "kind": "b",
+              "name": "xYieldPendings"
+            },
+            {
+              "address": 536871448,
+              "bytes": 20,
+              "kind": "b",
+              "name": "xDelayedTaskList1"
+            },
+            {
+              "address": 536871468,
+              "bytes": 20,
+              "kind": "b",
+              "name": "xDelayedTaskList2"
+            },
+            {
+              "address": 536871384,
+              "bytes": 20,
+              "kind": "b",
+              "name": "xPendingReadyList"
+            },
+            {
+              "address": 536871248,
+              "bytes": 20,
+              "kind": "b",
+              "name": "xSuspendedTaskList"
+            },
+            {
+              "address": 536871268,
+              "bytes": 100,
+              "kind": "b",
+              "name": "pxReadyTasksLists"
+            }
+          ]
+        },
+        "queue": {
+          "bytes": 0,
+          "symbols": []
+        },
+        "list": {
+          "bytes": 0,
+          "symbols": []
+        },
+        "timers": {
+          "bytes": 0,
+          "symbols": []
+        },
+        "port": {
+          "bytes": 4,
+          "symbols": [
+            {
+              "address": 536870924,
+              "bytes": 4,
+              "kind": "d",
+              "name": "ulCriticalNesting"
+            }
+          ]
+        },
+        "heap_4": {
+          "bytes": 4828,
+          "symbols": [
+            {
+              "address": 536871428,
+              "bytes": 4,
+              "kind": "b",
+              "name": "pxEnd"
+            },
+            {
+              "address": 536871436,
+              "bytes": 4,
+              "kind": "b",
+              "name": "xFreeBytesRemaining"
+            },
+            {
+              "address": 536871432,
+              "bytes": 4,
+              "kind": "b",
+              "name": "xMinimumEverFreeBytesRemaining"
+            },
+            {
+              "address": 536871440,
+              "bytes": 4,
+              "kind": "b",
+              "name": "xNumberOfSuccessfulAllocations"
+            },
+            {
+              "address": 536871444,
+              "bytes": 4,
+              "kind": "b",
+              "name": "xNumberOfSuccessfulFrees"
+            },
+            {
+              "address": 536871420,
+              "bytes": 8,
+              "kind": "b",
+              "name": "xStart"
+            },
+            {
+              "address": 536871924,
+              "bytes": 4800,
+              "kind": "b",
+              "name": "ucHeap"
+            }
+          ]
+        }
+      },
+      "kernel_ram_attributed_bytes": 5076,
+      "other_static_ram_and_alignment_bytes": 3892,
+      "ram_attribution_method": "Final nm sizes grouped by named tasks/heap_4/port global declarations; includes ucHeap once. Remaining data+bss includes application/runtime/HAL and alignment. Not pre-LTO object sizes."
+    }
+  }
+}

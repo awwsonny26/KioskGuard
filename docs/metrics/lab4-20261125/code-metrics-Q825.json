@@ -1,0 +1,268 @@
+{
+  "method": "Same own App/Devices C+headers plus each active Platform execution layer. Excludes generated HAL/CMSIS/kernel, inactive historical runtime, tests and synthetic experiment firmware. Counts nonblank lines after comment removal; no renaming or aliasing counts as a distinct feature.",
+  "versions": {
+    "lab3": {
+      "files": [
+        {
+          "path": "firmware/App/audit.c",
+          "sha256": "49fd543605e8f80a7501c7a14ec866ebc179908df89af0dd5abb34b44d3d4c96",
+          "nonblank_noncomment_lines": 122,
+          "physical_lines": 123
+        },
+        {
+          "path": "firmware/App/audit.h",
+          "sha256": "89f66de86a62298c7e63e89ec10796be2f80e99806eef01a85b81d4840f4d9ca",
+          "nonblank_noncomment_lines": 30,
+          "physical_lines": 32
+        },
+        {
+          "path": "firmware/App/cadence.c",
+          "sha256": "2b297849522067bd33ac7bc68b9172759a5de506cc56b813dc7c314761e1997b",
+          "nonblank_noncomment_lines": 26,
+          "physical_lines": 27
+        },
+        {
+          "path": "firmware/App/cadence.h",
+          "sha256": "aa896240d1aeca40fd4edcdf0cf604e592fc75fc8226b566c10ee3b4d4e8b9c0",
+          "nonblank_noncomment_lines": 15,
+          "physical_lines": 15
+        },
+        {
+          "path": "firmware/App/kiosk.c",
+          "sha256": "512e854140c13dc88d43ce0921131d352211fd8899961655f7bbe46c0d5b1a53",
+          "nonblank_noncomment_lines": 217,
+          "physical_lines": 217
+        },
+        {
+          "path": "firmware/App/kiosk.h",
+          "sha256": "e9a9ca70e5b0ee5befa1e83c2b3c67518587e0a6dffaa4d84528eadcb6121d50",
+          "nonblank_noncomment_lines": 47,
+          "physical_lines": 47
+        },
+        {
+          "path": "firmware/App/line.c",
+          "sha256": "26a1d5f23cf5dc7568cb943d6bab82b7d8c032c72adfc017c3acce160a1d010d",
+          "nonblank_noncomment_lines": 32,
+          "physical_lines": 32
+        },
+        {
+          "path": "firmware/App/line.h",
+          "sha256": "1a8c0b6f83ec3f4cfb3c911f62db7b5c5c7e37a4d0f33e3545d456ab9ed1fe3b",
+          "nonblank_noncomment_lines": 9,
+          "physical_lines": 9
+        },
+        {
+          "path": "firmware/Devices/imu.c",
+          "sha256": "15a837f43ad69f4a98ea478482c3b943414ab0cb8200aff143b48e91ef4f0635",
+          "nonblank_noncomment_lines": 37,
+          "physical_lines": 38
+        },
+        {
+          "path": "firmware/Devices/imu.h",
+          "sha256": "c721e15b917121bdb512e75257e8dd08210b0b94ae804cb1fb8411b34f0c898c",
+          "nonblank_noncomment_lines": 20,
+          "physical_lines": 20
+        },
+        {
+          "path": "firmware/Platform/runtime_measured.c",
+          "sha256": "2b02fe502168f033d4f84956f07e4706282492ab9c5e84ec95593d692ad84004",
+          "nonblank_noncomment_lines": 439,
+          "physical_lines": 446
+        },
+        {
+          "path": "firmware/Platform/textfmt.c",
+          "sha256": "1e01012b3cda84b3784de95130cffa83d7c753408a9a8da024bce670b365b9ff",
+          "nonblank_noncomment_lines": 45,
+          "physical_lines": 47
+        },
+        {
+          "path": "firmware/Platform/textfmt.h",
+          "sha256": "0c08f5e4755f0e64652c6ab0f63c1cc5b6cba413d5490f01074a18642a386217",
+          "nonblank_noncomment_lines": 8,
+          "physical_lines": 8
+        },
+        {
+          "path": "firmware/Platform/boottext.c",
+          "sha256": "154db90283ac6410e1541819d38e5d55acef713772ad2a5a94157278c49aa590",
+          "nonblank_noncomment_lines": 9,
+          "physical_lines": 10
+        }
+      ],
+      "loc": 1056,
+      "isr_written_boolean_flags": [
+        "rx_overflow",
+        "rx_rearm_pending",
+        "first_rearm_recorded"
+      ],
+      "isr_flag_method": "Manually traced RxCplt/Error callbacks and reachable rx_arm; boolean flags only, excluding data buffers, indices, diagnostic integer counters, HAL/kernel internals and GPIO.",
+      "periodic_job_ids": 8,
+      "application_policy_states": "Same kiosk state machine, service bool/readiness and independent persistence machine; kernel task scheduler states counted separately, not equated to product states.",
+      "state_categories": {
+        "service_modes": [
+          "CONTROL",
+          "SERVICE"
+        ],
+        "baseline_phases": [
+          "waiting_for_valid_stable_input",
+          "stability_candidate",
+          "ready"
+        ],
+        "audit_phases": [
+          "idle_clean",
+          "queued_dirty",
+          "erase",
+          "program",
+          "failed"
+        ]
+      },
+      "state_count_method": "Same source guards in App/kiosk.c and audit.c for both versions: 2 independent service modes, 3 calibration phases and 5 journal phases. This is an explicitly defined categorical abstraction, not a count of enum constants or the Cartesian product of every boolean/filter/timer.",
+      "add_periodic_job_edit_sites": [
+        "cadence task enum in header",
+        "period/deadline initialization",
+        "task name/report table",
+        "product switch case"
+      ]
+    },
+    "rtos": {
+      "files": [
+        {
+          "path": "firmware/App/audit.c",
+          "sha256": "49fd543605e8f80a7501c7a14ec866ebc179908df89af0dd5abb34b44d3d4c96",
+          "nonblank_noncomment_lines": 122,
+          "physical_lines": 123
+        },
+        {
+          "path": "firmware/App/audit.h",
+          "sha256": "89f66de86a62298c7e63e89ec10796be2f80e99806eef01a85b81d4840f4d9ca",
+          "nonblank_noncomment_lines": 30,
+          "physical_lines": 32
+        },
+        {
+          "path": "firmware/App/cadence.c",
+          "sha256": "2b297849522067bd33ac7bc68b9172759a5de506cc56b813dc7c314761e1997b",
+          "nonblank_noncomment_lines": 26,
+          "physical_lines": 27
+        },
+        {
+          "path": "firmware/App/cadence.h",
+          "sha256": "aa896240d1aeca40fd4edcdf0cf604e592fc75fc8226b566c10ee3b4d4e8b9c0",
+          "nonblank_noncomment_lines": 15,
+          "physical_lines": 15
+        },
+        {
+          "path": "firmware/App/kiosk.c",
+          "sha256": "512e854140c13dc88d43ce0921131d352211fd8899961655f7bbe46c0d5b1a53",
+          "nonblank_noncomment_lines": 217,
+          "physical_lines": 217
+        },
+        {
+          "path": "firmware/App/kiosk.h",
+          "sha256": "e9a9ca70e5b0ee5befa1e83c2b3c67518587e0a6dffaa4d84528eadcb6121d50",
+          "nonblank_noncomment_lines": 47,
+          "physical_lines": 47
+        },
+        {
+          "path": "firmware/App/line.c",
+          "sha256": "26a1d5f23cf5dc7568cb943d6bab82b7d8c032c72adfc017c3acce160a1d010d",
+          "nonblank_noncomment_lines": 32,
+          "physical_lines": 32
+        },
+        {
+          "path": "firmware/App/line.h",
+          "sha256": "1a8c0b6f83ec3f4cfb3c911f62db7b5c5c7e37a4d0f33e3545d456ab9ed1fe3b",
+          "nonblank_noncomment_lines": 9,
+          "physical_lines": 9
+        },
+        {
+          "path": "firmware/Devices/imu.c",
+          "sha256": "15a837f43ad69f4a98ea478482c3b943414ab0cb8200aff143b48e91ef4f0635",
+          "nonblank_noncomment_lines": 37,
+          "physical_lines": 38
+        },
+        {
+          "path": "firmware/Devices/imu.h",
+          "sha256": "c721e15b917121bdb512e75257e8dd08210b0b94ae804cb1fb8411b34f0c898c",
+          "nonblank_noncomment_lines": 20,
+          "physical_lines": 20
+        },
+        {
+          "path": "firmware/Platform/rtos_runtime.c",
+          "sha256": "98df7b92505810dca365f3eb497d8be53edec1409069f808db6542956bf5511b",
+          "nonblank_noncomment_lines": 488,
+          "physical_lines": 499
+        },
+        {
+          "path": "firmware/Platform/rtos_support.c",
+          "sha256": "e0e4882f724b088129c26d4649487e971c0fa147eada1e72a8ee6274331553a3",
+          "nonblank_noncomment_lines": 137,
+          "physical_lines": 140
+        },
+        {
+          "path": "firmware/Platform/rtos_support.h",
+          "sha256": "620dc0b5b41bb845c98f25bf35bf7cdaaca77bec1f666d240b287508bf005366",
+          "nonblank_noncomment_lines": 12,
+          "physical_lines": 12
+        },
+        {
+          "path": "firmware/Platform/FreeRTOSConfig.h",
+          "sha256": "85b60aa20e4b8666962568945529782526d3de273e4bcb6e24f3f615e6ca4f9b",
+          "nonblank_noncomment_lines": 62,
+          "physical_lines": 64
+        },
+        {
+          "path": "firmware/Platform/textfmt.c",
+          "sha256": "1e01012b3cda84b3784de95130cffa83d7c753408a9a8da024bce670b365b9ff",
+          "nonblank_noncomment_lines": 45,
+          "physical_lines": 47
+        },
+        {
+          "path": "firmware/Platform/textfmt.h",
+          "sha256": "0c08f5e4755f0e64652c6ab0f63c1cc5b6cba413d5490f01074a18642a386217",
+          "nonblank_noncomment_lines": 8,
+          "physical_lines": 8
+        },
+        {
+          "path": "firmware/Platform/boottext.c",
+          "sha256": "154db90283ac6410e1541819d38e5d55acef713772ad2a5a94157278c49aa590",
+          "nonblank_noncomment_lines": 9,
+          "physical_lines": 10
+        }
+      ],
+      "loc": 1316,
+      "isr_written_boolean_flags": [
+        "rx_overflow",
+        "rx_rearm_pending",
+        "first_rearm_recorded"
+      ],
+      "isr_flag_method": "Manually traced RxCplt/Error callbacks and reachable rx_arm; boolean flags only, excluding data buffers, indices, diagnostic integer counters, HAL/kernel internals and GPIO.",
+      "periodic_job_ids": 8,
+      "application_policy_states": "Same kiosk state machine, service bool/readiness and independent persistence machine; kernel task scheduler states counted separately, not equated to product states.",
+      "state_categories": {
+        "service_modes": [
+          "CONTROL",
+          "SERVICE"
+        ],
+        "baseline_phases": [
+          "waiting_for_valid_stable_input",
+          "stability_candidate",
+          "ready"
+        ],
+        "audit_phases": [
+          "idle_clean",
+          "queued_dirty",
+          "erase",
+          "program",
+          "failed"
+        ]
+      },
+      "state_count_method": "Same source guards in App/kiosk.c and audit.c for both versions: 2 independent service modes, 3 calibration phases and 5 journal phases. This is an explicitly defined categorical abstraction, not a count of enum constants or the Cartesian product of every boolean/filter/timer.",
+      "add_periodic_job_edit_sites": [
+        "cadence task enum in header",
+        "period/deadline initialization",
+        "task name/report table",
+        "product switch case",
+        "role assignment in product_slice"
+      ]
+    }
+  }
+}

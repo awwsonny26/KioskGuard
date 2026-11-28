@@ -1,0 +1,476 @@
+{
+  "name": "FR-observed",
+  "duration_ms": 625000,
+  "absolute_mcu": true,
+  "actions": [
+    {
+      "at_mcu_ms": 3000,
+      "command": "service off"
+    },
+    {
+      "at_mcu_ms": 12000,
+      "command": "service on"
+    },
+    {
+      "at_mcu_ms": 19500,
+      "command": "baseline"
+    },
+    {
+      "at_mcu_ms": 23000,
+      "command": "service off"
+    },
+    {
+      "at_mcu_ms": 32000,
+      "command": "service on"
+    },
+    {
+      "at_mcu_ms": 39500,
+      "command": "baseline"
+    },
+    {
+      "at_mcu_ms": 43000,
+      "command": "service off"
+    },
+    {
+      "at_mcu_ms": 52000,
+      "command": "service on"
+    },
+    {
+      "at_mcu_ms": 59500,
+      "command": "baseline"
+    },
+    {
+      "at_mcu_ms": 60000,
+      "command": "health"
+    },
+    {
+      "at_mcu_ms": 60000,
+      "command": "tasks"
+    },
+    {
+      "at_mcu_ms": 63000,
+      "command": "service off"
+    },
+    {
+      "at_mcu_ms": 72000,
+      "command": "service on"
+    },
+    {
+      "at_mcu_ms": 79500,
+      "command": "baseline"
+    },
+    {
+      "at_mcu_ms": 83000,
+      "command": "service off"
+    },
+    {
+      "at_mcu_ms": 92000,
+      "command": "service on"
+    },
+    {
+      "at_mcu_ms": 99500,
+      "command": "baseline"
+    },
+    {
+      "at_mcu_ms": 103000,
+      "command": "service off"
+    },
+    {
+      "at_mcu_ms": 112000,
+      "command": "service on"
+    },
+    {
+      "at_mcu_ms": 119500,
+      "command": "baseline"
+    },
+    {
+      "at_mcu_ms": 120000,
+      "command": "health"
+    },
+    {
+      "at_mcu_ms": 120000,
+      "command": "tasks"
+    },
+    {
+      "at_mcu_ms": 123000,
+      "command": "service off"
+    },
+    {
+      "at_mcu_ms": 132000,
+      "command": "service on"
+    },
+    {
+      "at_mcu_ms": 139500,
+      "command": "baseline"
+    },
+    {
+      "at_mcu_ms": 143000,
+      "command": "service off"
+    },
+    {
+      "at_mcu_ms": 152000,
+      "command": "service on"
+    },
+    {
+      "at_mcu_ms": 159500,
+      "command": "baseline"
+    },
+    {
+      "at_mcu_ms": 163000,
+      "command": "service off"
+    },
+    {
+      "at_mcu_ms": 172000,
+      "command": "service on"
+    },
+    {
+      "at_mcu_ms": 179500,
+      "command": "baseline"
+    },
+    {
+      "at_mcu_ms": 180000,
+      "command": "health"
+    },
+    {
+      "at_mcu_ms": 180000,
+      "command": "tasks"
+    },
+    {
+      "at_mcu_ms": 183000,
+      "command": "service off"
+    },
+    {
+      "at_mcu_ms": 192000,
+      "command": "service on"
+    },
+    {
+      "at_mcu_ms": 199500,
+      "command": "baseline"
+    },
+    {
+      "at_mcu_ms": 203000,
+      "command": "service off"
+    },
+    {
+      "at_mcu_ms": 212000,
+      "command": "service on"
+    },
+    {
+      "at_mcu_ms": 219500,
+      "command": "baseline"
+    },
+    {
+      "at_mcu_ms": 223000,
+      "command": "service off"
+    },
+    {
+      "at_mcu_ms": 232000,
+      "command": "service on"
+    },
+    {
+      "at_mcu_ms": 239500,
+      "command": "baseline"
+    },
+    {
+      "at_mcu_ms": 240000,
+      "command": "health"
+    },
+    {
+      "at_mcu_ms": 240000,
+      "command": "tasks"
+    },
+    {
+      "at_mcu_ms": 243000,
+      "command": "service off"
+    },
+    {
+      "at_mcu_ms": 252000,
+      "command": "service on"
+    },
+    {
+      "at_mcu_ms": 259500,
+      "command": "baseline"
+    },
+    {
+      "at_mcu_ms": 263000,
+      "command": "service off"
+    },
+    {
+      "at_mcu_ms": 272000,
+      "command": "service on"
+    },
+    {
+      "at_mcu_ms": 279500,
+      "command": "baseline"
+    },
+    {
+      "at_mcu_ms": 283000,
+      "command": "service off"
+    },
+    {
+      "at_mcu_ms": 292000,
+      "command": "service on"
+    },
+    {
+      "at_mcu_ms": 299500,
+      "command": "baseline"
+    },
+    {
+      "at_mcu_ms": 300000,
+      "command": "health"
+    },
+    {
+      "at_mcu_ms": 300000,
+      "command": "tasks"
+    },
+    {
+      "at_mcu_ms": 303000,
+      "command": "service off"
+    },
+    {
+      "at_mcu_ms": 312000,
+      "command": "service on"
+    },
+    {
+      "at_mcu_ms": 319500,
+      "command": "baseline"
+    },
+    {
+      "at_mcu_ms": 323000,
+      "command": "service off"
+    },
+    {
+      "at_mcu_ms": 332000,
+      "command": "service on"
+    },
+    {
+      "at_mcu_ms": 339500,
+      "command": "baseline"
+    },
+    {
+      "at_mcu_ms": 343000,
+      "command": "service off"
+    },
+    {
+      "at_mcu_ms": 352000,
+      "command": "service on"
+    },
+    {
+      "at_mcu_ms": 359500,
+      "command": "baseline"
+    },
+    {
+      "at_mcu_ms": 360000,
+      "command": "health"
+    },
+    {
+      "at_mcu_ms": 360000,
+      "command": "tasks"
+    },
+    {
+      "at_mcu_ms": 363000,
+      "command": "service off"
+    },
+    {
+      "at_mcu_ms": 372000,
+      "command": "service on"
+    },
+    {
+      "at_mcu_ms": 379500,
+      "command": "baseline"
+    },
+    {
+      "at_mcu_ms": 383000,
+      "command": "service off"
+    },
+    {
+      "at_mcu_ms": 392000,
+      "command": "service on"
+    },
+    {
+      "at_mcu_ms": 399500,
+      "command": "baseline"
+    },
+    {
+      "at_mcu_ms": 403000,
+      "command": "service off"
+    },
+    {
+      "at_mcu_ms": 412000,
+      "command": "service on"
+    },
+    {
+      "at_mcu_ms": 419500,
+      "command": "baseline"
+    },
+    {
+      "at_mcu_ms": 420000,
+      "command": "health"
+    },
+    {
+      "at_mcu_ms": 420000,
+      "command": "tasks"
+    },
+    {
+      "at_mcu_ms": 423000,
+      "command": "service off"
+    },
+    {
+      "at_mcu_ms": 432000,
+      "command": "service on"
+    },
+    {
+      "at_mcu_ms": 439500,
+      "command": "baseline"
+    },
+    {
+      "at_mcu_ms": 443000,
+      "command": "service off"
+    },
+    {
+      "at_mcu_ms": 452000,
+      "command": "service on"
+    },
+    {
+      "at_mcu_ms": 459500,
+      "command": "baseline"
+    },
+    {
+      "at_mcu_ms": 463000,
+      "command": "service off"
+    },
+    {
+      "at_mcu_ms": 472000,
+      "command": "service on"
+    },
+    {
+      "at_mcu_ms": 479500,
+      "command": "baseline"
+    },
+    {
+      "at_mcu_ms": 480000,
+      "command": "health"
+    },
+    {
+      "at_mcu_ms": 480000,
+      "command": "tasks"
+    },
+    {
+      "at_mcu_ms": 483000,
+      "command": "service off"
+    },
+    {
+      "at_mcu_ms": 492000,
+      "command": "service on"
+    },
+    {
+      "at_mcu_ms": 499500,
+      "command": "baseline"
+    },
+    {
+      "at_mcu_ms": 503000,
+      "command": "service off"
+    },
+    {
+      "at_mcu_ms": 512000,
+      "command": "service on"
+    },
+    {
+      "at_mcu_ms": 519500,
+      "command": "baseline"
+    },
+    {
+      "at_mcu_ms": 523000,
+      "command": "service off"
+    },
+    {
+      "at_mcu_ms": 532000,
+      "command": "service on"
+    },
+    {
+      "at_mcu_ms": 539500,
+      "command": "baseline"
+    },
+    {
+      "at_mcu_ms": 540000,
+      "command": "health"
+    },
+    {
+      "at_mcu_ms": 540000,
+      "command": "tasks"
+    },
+    {
+      "at_mcu_ms": 543000,
+      "command": "service off"
+    },
+    {
+      "at_mcu_ms": 552000,
+      "command": "service on"
+    },
+    {
+      "at_mcu_ms": 559500,
+      "command": "baseline"
+    },
+    {
+      "at_mcu_ms": 563000,
+      "command": "service off"
+    },
+    {
+      "at_mcu_ms": 572000,
+      "command": "service on"
+    },
+    {
+      "at_mcu_ms": 579500,
+      "command": "baseline"
+    },
+    {
+      "at_mcu_ms": 583000,
+      "command": "service off"
+    },
+    {
+      "at_mcu_ms": 592000,
+      "command": "service on"
+    },
+    {
+      "at_mcu_ms": 599500,
+      "command": "baseline"
+    },
+    {
+      "at_mcu_ms": 600000,
+      "command": "health"
+    },
+    {
+      "at_mcu_ms": 600000,
+      "command": "tasks"
+    },
+    {
+      "at_mcu_ms": 605000,
+      "command": "stats"
+    },
+    {
+      "at_mcu_ms": 607000,
+      "command": "health"
+    },
+    {
+      "at_mcu_ms": 608000,
+      "command": "not-a-command"
+    },
+    {
+      "at_mcu_ms": 616000,
+      "command": "tasks"
+    },
+    {
+      "at_mcu_ms": 617000,
+      "command": "rxdiag"
+    },
+    {
+      "at_mcu_ms": 618000,
+      "command": "audit status"
+    },
+    {
+      "at_mcu_ms": 620000,
+      "command": "export"
+    }
+  ],
+  "expected": "30 CONTROL and30 SERVICE joint PIR+shock, sustained45deg, sustainedADC, short50ms ADC rejected; baselinecommand+B1 eachcycle; actualSDA low610–614s"
+}

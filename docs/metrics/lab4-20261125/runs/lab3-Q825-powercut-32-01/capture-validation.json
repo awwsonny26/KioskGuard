@@ -1,0 +1,18 @@
+{
+  "utc": "2026-11-25T00:26:48.638349+00:00",
+  "source_stand": "lab3-Q825-powercut-32",
+  "collector_state": "captured_pending_native_vcd",
+  "collector_valid": true,
+  "MCUms": 30308,
+  "UART_crosscheck": {
+    "raw_lines": 188,
+    "native_decoded_lines": 198,
+    "missing_raw_lines_in_vcd": [],
+    "missing_count": 0,
+    "exact_line_missing_count": 0,
+    "initial_RFC_suffix": null
+  },
+  "ELF_SHA256": "f590fce01599ede617ef5132aa32283ace665a380d6b937c8135ce19d3eff636",
+  "VCD_SHA256": "57b8ea730da6e6f3bf391ae1df35e62e96e67aeb696abd6af43568562434742b",
+  "ownedStop_export_verified": true
+}

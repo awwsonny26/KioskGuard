@@ -1,0 +1,122 @@
+{
+  "verified": true,
+  "checks": {
+    "raw_hash": true,
+    "native_all_raw": true,
+    "two_native_boots": true,
+    "no_fatal": true,
+    "time_restarted": true,
+    "sequence_restarted": true,
+    "control_mode": true,
+    "baseline_restarted": true,
+    "storage_retained": true,
+    "progress_after_reset": true
+  },
+  "segments": [
+    {
+      "samples": 31,
+      "first_mcu_ms": 500,
+      "last_mcu_ms": 15500,
+      "monotonic": true,
+      "max_gap_ms": 500,
+      "first_events": [
+        {
+          "seq": "1",
+          "t": "55",
+          "type": "BASELINE_PENDING",
+          "mode": "CONTROL",
+          "severity": "INFO",
+          "ax": "0",
+          "ay": "0",
+          "az": "1000",
+          "adc": "1001",
+          "metric": "0"
+        },
+        {
+          "seq": "2",
+          "t": "2078",
+          "type": "BASELINE_READY",
+          "mode": "CONTROL",
+          "severity": "INFO",
+          "ax": "0",
+          "ay": "0",
+          "az": "1000",
+          "adc": "1001",
+          "metric": "1001"
+        },
+        {
+          "seq": "3",
+          "t": "6548",
+          "type": "SERVICE_ON",
+          "mode": "SERVICE",
+          "severity": "INFO",
+          "ax": "0",
+          "ay": "0",
+          "az": "1000",
+          "adc": "1001",
+          "metric": "0"
+        }
+      ],
+      "audit_boot": [
+        {
+          "valid": "0",
+          "gen": "0",
+          "invalid": "0",
+          "failed": "0",
+          "imu_us": "9000",
+          "adc_us": "9000",
+          "pir_us": "9000"
+        }
+      ]
+    },
+    {
+      "samples": 142,
+      "first_mcu_ms": 500,
+      "last_mcu_ms": 71000,
+      "monotonic": true,
+      "max_gap_ms": 500,
+      "first_events": [
+        {
+          "seq": "1",
+          "t": "57",
+          "type": "BASELINE_PENDING",
+          "mode": "CONTROL",
+          "severity": "INFO",
+          "ax": "0",
+          "ay": "0",
+          "az": "1000",
+          "adc": "1001",
+          "metric": "0"
+        },
+        {
+          "seq": "2",
+          "t": "2078",
+          "type": "BASELINE_READY",
+          "mode": "CONTROL",
+          "severity": "INFO",
+          "ax": "0",
+          "ay": "0",
+          "az": "1000",
+          "adc": "1001",
+          "metric": "1001"
+        }
+      ],
+      "audit_boot": [
+        {
+          "valid": "1",
+          "gen": "2",
+          "invalid": "0",
+          "failed": "0",
+          "imu_us": "9000",
+          "adc_us": "9000",
+          "pir_us": "9000"
+        }
+      ]
+    }
+  ],
+  "raw_observed_boots": 1,
+  "native_observed_boots": 2,
+  "reason": null,
+  "elf_sha256": "f590fce01599ede617ef5132aa32283ace665a380d6b937c8135ce19d3eff636",
+  "scope": "One own NVIC SYSRESETREQ run; primary full native UART and unchanged hash-checked RFC subset. Not a continuous S2. Model-specific recovery only."
+}

@@ -1,0 +1,46 @@
+{
+  "state": "incomplete",
+  "valid": false,
+  "scenario": "os-queue",
+  "identity": {
+    "name": "os-queue",
+    "scenario": "queue",
+    "rtos": true,
+    "created_utc": "2026-11-15T16:07:23.573177+00:00",
+    "sha256": {
+      "diagram.json": "50c779d10a8ca884f67ed33a4e18c8158939ad5306ad39b74f1f0839c3624f5a",
+      "firmware.elf": "c9267e3e7d639fcfa3875fb8fc17d5bd95938008acfe20803cbf7826325082c2",
+      "firmware.hex": "f7b3d918c800b7cef0719528d8db92b6e4d68fb809f4ef705d814596e465af1b",
+      "wokwi.toml": "dc017fe8abc2b1457bfedb24081e4c8b369f0cf0bcbb7bcc74a8d4f1362c4f6b",
+      "chips/pirfixture.chip.wasm": "06f8ebc42bb962d42a0a7a789afde0fb3492742ab28727c8f7078cf2968d3058",
+      "chips/pirfixture.chip.c": "c83cad41e3dea79d7d6263a3a51bfcc175cde1b7c36d4929e260549fc881f63a",
+      "chips/pirfixture.chip.json": "618ca4e61bbbd32da6757cc6e34a47de2d48a9c921ee9a6a174fd45fdfbcf3a4",
+      ".vscode/settings.json": "e0ebb0fd046633b54d09769134525ef002f6fc18e544699b47059b560c14443a",
+      "os_diagnostic.c": "018d3ea488a80193840d499d2e5265382aee4fd13016c62928d1c9b7d4c354a5"
+    },
+    "analyzer_method": "singleprimary; newunrunconfig; secondaryexportlimit reusedfromENV15Nov",
+    "queue_method": "high produces100 immediately, low consumer waits50ms beforedraining; fullsend has10ms timeout"
+  },
+  "started_utc": "2026-11-17T13:52:03.705458+00:00",
+  "collector_sha256": "c212569759ab1c2e64177f1c97e50444e119466f30b0cd600276a65908aa4a5f",
+  "scenario_sha256": "dbd636af22a5724dfaf657d56dfaa23baed0676776c2727a9b2906bdacaf3dad",
+  "reason": "No UART progress for30hostseconds",
+  "prior_segments": [],
+  "first_mcu_ms": null,
+  "last_mcu_ms": null,
+  "elapsed_mcu_ms": 0,
+  "samples": 0,
+  "boots": 0,
+  "max_sample_gap_ms": 0,
+  "sent_actions": 0,
+  "finished_utc": "2026-11-17T13:53:15.710644+00:00",
+  "scope": "simulator UART; native VCD and FR analysis remain separate",
+  "uart.raw_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "events.jsonl_sha256": "9ce05d07442773cafeb5baa5bae6f8250a932f49fb012cd20657ed6bbe0009d2",
+  "native_vcd": {
+    "path": "native.vcd",
+    "sha256": "41416f001730ef1fd7773bf37cdd147a7d16742f885063e0f5fe2b432c45f168",
+    "bytes": 2745006
+  },
+  "native_stop_saved_utc": "2026-11-17T13:53:37.219894+00:00"
+}

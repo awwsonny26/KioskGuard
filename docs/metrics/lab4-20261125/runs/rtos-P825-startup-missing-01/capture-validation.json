@@ -1,0 +1,16 @@
+{
+  "utc": "2026-11-25T00:04:28.369667+00:00",
+  "source_stand": "rtos-P825-startup-missing",
+  "collector_state": "captured_pending_native_vcd",
+  "collector_valid": true,
+  "MCUms": 25000,
+  "UART_crosscheck": {
+    "raw_lines": 116,
+    "native_decoded_lines": 118,
+    "missing_raw_lines_in_vcd": [],
+    "missing_count": 0
+  },
+  "ELF_SHA256": "8dadadbfd5404180b5669ceb791800b136b16ed417cb67d7bd764c81d5a5d50a",
+  "VCD_SHA256": "ddff75b11fb4b9f581685bcaf270017a11084f266c8e1725a7c28d0cd2fe9a9c",
+  "ownedStop_export_verified": true
+}

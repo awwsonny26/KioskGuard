@@ -1,0 +1,62 @@
+{
+  "state": "captured_pending_native_vcd",
+  "valid": true,
+  "scenario": "powercut-recovery",
+  "identity": {
+    "name": "rtos-P825-powercut-64",
+    "scenario": "powercut",
+    "rtos": true,
+    "created_utc": "2026-11-25T00:27:26.748567+00:00",
+    "sha256": {
+      "diagram.json": "b3f295c71bb2ed1015c0e0b789018f2f168345c6b06d99568bd5ceda8cf61bc1",
+      "firmware.elf": "8dadadbfd5404180b5669ceb791800b136b16ed417cb67d7bd764c81d5a5d50a",
+      "firmware.hex": "cf3b55d02cf7a77283ae61ec54053b27bfe88094c830c501dab3a6f7028a3cba",
+      "wokwi.toml": "02fca82977fa088a7417431ff4a73eaef1ed1d0cef68d8bde50ef52b364826df",
+      "chips/kginputs.chip.wasm": "6c6489e68c96363f6e2a0aeb8f6f10a20bd68fe85cd9796b76a72567994667dd",
+      "chips/kginputs.chip.c": "5eb16f6d6680ffbf6aa6b6329dc2bf50db1a08f94a52f265f7a7e559d4869eb2",
+      "chips/kginputs.chip.json": "d6172ba95a98085a0544458e8e34ac18309cc8848bde3659d07ceed3bf2ae9c7",
+      ".vscode/settings.json": "3e24e6a1e89dfc963042cf1b0b6c52887fc024e5f4fcca8de74fbde99ff79515",
+      "storage-image.bin": "4a4760dafdce5a9c9ece5698189557ddeb2eb04c6a841677b5823aee3d317987"
+    },
+    "analyzer_method": "singleprimary; newunrunconfig; secondaryexportlimit reusedfromENV15Nov",
+    "derived_from": "rtos-ore24-startup-missing",
+    "instrumentation": "SeparateOREcounteraddedidenticallybothversions; originalinterfacesprefixpreserved; newELFidentitiesrequireownchecks",
+    "comparison_day": "2026-11-25",
+    "comparison_timezone": "Europe/Kyiv",
+    "candidate": "P7H1UART1tickpoll andP8RXNEIRQ, pendingrequiredloadchecks; notfrozen",
+    "powercut": {
+      "source_run": "runs/rtos-P825-FR-01",
+      "raw_sha256": "2ef7051d26199539988b453596945b2335caa03ebf0611c01a73c68f6c0f6e4c",
+      "exported_image_sha256": "e293cf68dc09dfaba76c478f1a66e504420ea9786a7d1f4a8f948b6e12dda9b9",
+      "latest_committed_generation": 64,
+      "latest_slot": 63,
+      "next_generation": 65,
+      "present_bytes": 64,
+      "expected_generation": 65,
+      "scope": "Preserved own model flash restarted after host-controlled page rotation and torn next audit-save image; not live physical brownout."
+    },
+    "source_stand": "rtos-P825-powercut-64",
+    "copied_for_run": "rtos-P825-powercut-64-01"
+  },
+  "started_utc": "2026-11-25T00:28:05.063589+00:00",
+  "collector_sha256": "8131f3a5d8f4f5cca62db3be8ab77e878bfe1f07f32a332e2395d7f04343656c",
+  "scenario_sha256": "c922c244d14610631bddb7045a93b6ca26ae9945bf33ff5ef73a4bed4769d51b",
+  "prior_segments": [],
+  "large_sample_gap_failures": [],
+  "bounded_sample_continuity": true,
+  "first_mcu_ms": 500,
+  "last_mcu_ms": 30837,
+  "elapsed_mcu_ms": 30337,
+  "samples": 60,
+  "boots": 1,
+  "max_sample_gap_ms": 1337,
+  "sent_actions": 14,
+  "finished_utc": "2026-11-25T00:28:38.342913+00:00",
+  "scope": "simulator UART; native VCD and FR analysis remain separate",
+  "uart.raw_sha256": "6e5117333ee3aefebf4d5494df89e44b0f82a43a17412677a6dd57d575c18d51",
+  "events.jsonl_sha256": "b22407ca9d05b802eea0be451a6edee754ed4d5e45ffaf448f5475387f0aacd4",
+  "native_vcd": {
+    "sha256": "edff9ad1c1b9ad04ac5e547774546a7426d18408621e80c4a2c52c5d4f35bcf4",
+    "bytes": 8066090
+  }
+}

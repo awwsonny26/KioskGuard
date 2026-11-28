@@ -1,0 +1,20 @@
+{
+  "name": "os-stack-off",
+  "scenario": "stack-off",
+  "rtos": true,
+  "created_utc": "2026-11-15T13:38:41.285742+00:00",
+  "sha256": {
+    "diagram.json": "50c779d10a8ca884f67ed33a4e18c8158939ad5306ad39b74f1f0839c3624f5a",
+    "firmware.elf": "dad49a9d01b7b87acf76d8ca9d45c58933a1a685be43da4a3d4198ee9ead5696",
+    "firmware.hex": "5134da66a1a333b9d58adc6c754531a6b4df52af2d44cdbcf40ebca8c2293502",
+    "wokwi.toml": "dc017fe8abc2b1457bfedb24081e4c8b369f0cf0bcbb7bcc74a8d4f1362c4f6b",
+    "chips/pirfixture.chip.wasm": "06f8ebc42bb962d42a0a7a789afde0fb3492742ab28727c8f7078cf2968d3058",
+    "chips/pirfixture.chip.c": "c83cad41e3dea79d7d6263a3a51bfcc175cde1b7c36d4929e260549fc881f63a",
+    "chips/pirfixture.chip.json": "618ca4e61bbbd32da6757cc6e34a47de2d48a9c921ee9a6a174fd45fdfbcf3a4",
+    ".vscode/settings.json": "e0ebb0fd046633b54d09769134525ef002f6fc18e544699b47059b560c14443a"
+  },
+  "analyzer_method": "singleprimary; newunrunconfig; secondaryexportlimit reusedfromENV15Nov",
+  "source_stand": "os-stack-off",
+  "copied_for_run": "os-stack-off24-01",
+  "comparison_day": "2026-11-24"
+}

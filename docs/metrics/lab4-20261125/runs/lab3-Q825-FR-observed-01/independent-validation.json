@@ -1,0 +1,16 @@
+{
+  "valid": true,
+  "checks": {
+    "raw_hash": true,
+    "monotonic": true,
+    "sample_gaps_bounded": true,
+    "no_reset_after_sample": true,
+    "no_fatal": true,
+    "reported_interval": true
+  },
+  "samples": 1270,
+  "elapsed_mcu_ms": 635321,
+  "max_gap_ms": 1321,
+  "ELF": "f590fce01599ede617ef5132aa32283ace665a380d6b937c8135ce19d3eff636",
+  "scope": "UART continuity only; pair with native VCD, metrics and FR results"
+}

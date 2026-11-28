@@ -1,0 +1,18 @@
+{
+  "utc": "2026-11-25T02:23:29.006712+00:00",
+  "source_stand": "rtos-P825-tasks-stress25",
+  "collector_state": "captured_pending_native_vcd",
+  "collector_valid": true,
+  "MCUms": 190000,
+  "UART_crosscheck": {
+    "raw_lines": 1473,
+    "native_decoded_lines": 1475,
+    "missing_raw_lines_in_vcd": [],
+    "missing_count": 0,
+    "exact_line_missing_count": 0,
+    "initial_RFC_suffix": null
+  },
+  "ELF_SHA256": "8dadadbfd5404180b5669ceb791800b136b16ed417cb67d7bd764c81d5a5d50a",
+  "VCD_SHA256": "bb1e638c9b6d75810083f0ee7b49dc9f3873283ca320e1d0e5f66626ec90b718",
+  "ownedStop_export_verified": true
+}

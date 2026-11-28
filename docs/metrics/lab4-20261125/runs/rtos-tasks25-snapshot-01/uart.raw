@@ -1,0 +1,1473 @@
+BOOT project=KioskGuard lab=4 source=candidate-spans-20261101 timer=HALms_TIM3 FreeRTOS=11.1.0
+SELFTEST device=MPU6050 status=OK id_expected=0x68 range_g=4
+SELFTEST device=LDR status=READABLE adc=1001
+SELFTEST device=PIR status=READABLE out=0
+STM32C031C6 ready
+AUDIT_BOOT valid=0 gen=0 invalid=0 failed=0 imu_us=9000 adc_us=9000 pir_us=9000
+EVENT seq=1 t=55 type=BASELINE_PENDING mode=CONTROL severity=INFO ax=0 ay=0 az=1000 adc=1001 metric=0
+CLOCK_CHECK coarse_us=100000 hal_ms=100 supported=1
+SAMPLE t=500 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=0 base_adc=0 mode=CONTROL
+SAMPLE t=1000 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=0 base_adc=0 mode=CONTROL
+tick 1 t=1038
+SAMPLE t=1500 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=0 base_adc=0 mode=CONTROL
+STAT name=command n=1285 min_us=17 avg_us=19 max_us=259 jitter_min_ms=0 jitter_max_ms=3 skipped=202 late=103
+STAT name=pir n=75 min_us=17 avg_us=17 max_us=18 jitter_min_ms=-1 jitter_max_ms=0 skipped=0 late=0
+STAT name=adc n=30 min_us=75 avg_us=79 max_us=80 jitter_min_ms=0 jitter_max_ms=0 skipped=0 late=0
+STAT name=imu n=76 min_us=1754 avg_us=1755 max_us=1793 jitter_min_ms=-1 jitter_max_ms=0 skipped=0 late=0
+STAT name=policy n=304 min_us=88 avg_us=104 max_us=150 jitter_min_ms=-2 jitter_max_ms=2 skipped=3 late=1
+STAT name=audit n=1250 min_us=17 avg_us=22 max_us=308 jitter_min_ms=0 jitter_max_ms=5 skipped=299 late=115
+STAT name=heartbeat n=1 min_us=21 avg_us=21 max_us=21 jitter_min_ms=0 jitter_max_ms=0 skipped=0 late=0
+STAT name=output n=1342 min_us=18 avg_us=48 max_us=1334 jitter_min_ms=0 jitter_max_ms=4 skipped=232 late=123
+SYSTEM foreground_permille=147 stack_used=640 heap_peak=0 range_errors=0 cpu=freertos
+SAMPLE t=2000 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=0 base_adc=0 mode=CONTROL
+tick 2 t=2038
+EVENT seq=2 t=2057 type=BASELINE_READY mode=CONTROL severity=INFO ax=0 ay=0 az=1000 adc=1001 metric=1001
+SAMPLE t=2500 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+RXDIAG bytes=13 errors=0 drop=0 armfail=0 retry=0 pending=0 recorded=0 first=0 state=0 err=0 dispatch=1 line=stats ore=0
+SAMPLE t=3000 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+tick 3 t=3038
+SAMPLE t=3500 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+SAMPLE t=4000 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+tick 4 t=4038
+SAMPLE t=4500 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+SAMPLE t=5000 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+tick 5 t=5038
+SAMPLE t=5500 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+TASK name=service priority=2 runtime_ms=250 stack_free_words=239 state=0
+TASK name=journal priority=1 runtime_ms=1906 stack_free_words=31 state=1
+TASK name=IDLE priority=0 runtime_ms=2708 stack_free_words=59 state=1
+TASK name=sensors priority=3 runtime_ms=658 stack_free_words=80 state=2
+OS t=5559 total_ms=5524 tick_hz=1000 ticks=5503 switches=22294 heap_total=4800 free=856 min_free=856 msp_used=640 lock_timeout=0 range_errors=0
+SAMPLE t=6000 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+tick 6 t=6038
+SAMPLE t=6500 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+TASK name=service priority=3 runtime_ms=315 stack_free_words=239 state=0
+TASK name=journal priority=1 runtime_ms=2326 stack_free_words=31 state=1
+TASK name=IDLE priority=0 runtime_ms=3098 stack_free_words=59 state=1
+TASK name=sensors priority=3 runtime_ms=774 stack_free_words=74 state=2
+OS t=6549 total_ms=6515 tick_hz=1000 ticks=6493 switches=26399 heap_total=4800 free=856 min_free=856 msp_used=640 lock_timeout=0 range_errors=0
+SAMPLE t=7000 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+tick 7 t=7038
+SAMPLE t=7500 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+TASK name=service priority=3 runtime_ms=380 stack_free_words=239 state=0
+TASK name=journal priority=1 runtime_ms=2775 stack_free_words=31 state=1
+TASK name=IDLE priority=0 runtime_ms=3465 stack_free_words=59 state=1
+TASK name=sensors priority=3 runtime_ms=893 stack_free_words=74 state=2
+OS t=7549 total_ms=7515 tick_hz=1000 ticks=7493 switches=30577 heap_total=4800 free=856 min_free=856 msp_used=640 lock_timeout=0 range_errors=0
+SAMPLE t=8000 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+tick 8 t=8038
+SAMPLE t=8500 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+TASK name=service priority=3 runtime_ms=443 stack_free_words=239 state=0
+TASK name=journal priority=1 runtime_ms=3255 stack_free_words=31 state=1
+TASK name=IDLE priority=0 runtime_ms=3800 stack_free_words=59 state=1
+TASK name=sensors priority=3 runtime_ms=1015 stack_free_words=74 state=2
+OS t=8550 total_ms=8515 tick_hz=1000 ticks=8494 switches=34803 heap_total=4800 free=856 min_free=856 msp_used=640 lock_timeout=0 range_errors=0
+SAMPLE t=9000 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+tick 9 t=9038
+SAMPLE t=9500 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+TASK name=service priority=2 runtime_ms=510 stack_free_words=239 state=0
+TASK name=journal priority=1 runtime_ms=3714 stack_free_words=31 state=1
+TASK name=IDLE priority=0 runtime_ms=4170 stack_free_words=59 state=1
+TASK name=sensors priority=3 runtime_ms=1135 stack_free_words=74 state=2
+OS t=9567 total_ms=9531 tick_hz=1000 ticks=9511 switches=39064 heap_total=4800 free=856 min_free=856 msp_used=640 lock_timeout=0 range_errors=0
+SAMPLE t=10000 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+tick 10 t=10038
+SAMPLE t=10500 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+TASK name=service priority=2 runtime_ms=575 stack_free_words=239 state=0
+TASK name=journal priority=1 runtime_ms=4168 stack_free_words=31 state=1
+TASK name=IDLE priority=0 runtime_ms=4538 stack_free_words=59 state=1
+TASK name=sensors priority=3 runtime_ms=1257 stack_free_words=74 state=2
+OS t=10578 total_ms=10540 tick_hz=1000 ticks=10522 switches=43285 heap_total=4800 free=856 min_free=856 msp_used=640 lock_timeout=0 range_errors=0
+SAMPLE t=11000 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+tick 11 t=11038
+SAMPLE t=11500 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+TASK name=service priority=2 runtime_ms=640 stack_free_words=239 state=0
+TASK name=journal priority=1 runtime_ms=4611 stack_free_words=31 state=1
+TASK name=IDLE priority=0 runtime_ms=4911 stack_free_words=59 state=1
+TASK name=sensors priority=3 runtime_ms=1376 stack_free_words=74 state=2
+OS t=11578 total_ms=11541 tick_hz=1000 ticks=11522 switches=47453 heap_total=4800 free=856 min_free=856 msp_used=640 lock_timeout=0 range_errors=0
+SAMPLE t=12000 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+tick 12 t=12038
+SAMPLE t=12500 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+TASK name=service priority=2 runtime_ms=700 stack_free_words=239 state=0
+TASK name=journal priority=1 runtime_ms=5039 stack_free_words=31 state=1
+TASK name=IDLE priority=0 runtime_ms=5298 stack_free_words=59 state=1
+TASK name=sensors priority=3 runtime_ms=1491 stack_free_words=74 state=2
+OS t=12567 total_ms=12530 tick_hz=1000 ticks=12511 switches=51551 heap_total=4800 free=856 min_free=856 msp_used=640 lock_timeout=0 range_errors=0
+SAMPLE t=13000 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+tick 13 t=13038
+SAMPLE t=13500 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+TASK name=service priority=2 runtime_ms=764 stack_free_words=239 state=0
+TASK name=journal priority=1 runtime_ms=5489 stack_free_words=31 state=1
+TASK name=IDLE priority=0 runtime_ms=5664 stack_free_words=59 state=1
+TASK name=sensors priority=3 runtime_ms=1612 stack_free_words=74 state=2
+OS t=13567 total_ms=13532 tick_hz=1000 ticks=13511 switches=55737 heap_total=4800 free=856 min_free=856 msp_used=640 lock_timeout=0 range_errors=0
+SAMPLE t=14000 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+tick 14 t=14038
+SAMPLE t=14500 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+TASK name=service priority=2 runtime_ms=826 stack_free_words=239 state=0
+TASK name=journal priority=1 runtime_ms=5953 stack_free_words=31 state=1
+TASK name=IDLE priority=0 runtime_ms=6005 stack_free_words=59 state=1
+TASK name=sensors priority=3 runtime_ms=1729 stack_free_words=74 state=2
+OS t=14551 total_ms=14516 tick_hz=1000 ticks=14495 switches=59873 heap_total=4800 free=856 min_free=856 msp_used=640 lock_timeout=0 range_errors=0
+SAMPLE t=15000 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+tick 15 t=15038
+SAMPLE t=15500 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+TASK name=service priority=2 runtime_ms=890 stack_free_words=239 state=0
+TASK name=journal priority=1 runtime_ms=6371 stack_free_words=31 state=1
+TASK name=IDLE priority=0 runtime_ms=6420 stack_free_words=59 state=1
+TASK name=sensors priority=3 runtime_ms=1848 stack_free_words=74 state=2
+OS t=15567 total_ms=15532 tick_hz=1000 ticks=15511 switches=64054 heap_total=4800 free=856 min_free=856 msp_used=640 lock_timeout=0 range_errors=0
+SAMPLE t=16000 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+tick 16 t=16038
+SAMPLE t=16500 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+TASK name=service priority=2 runtime_ms=950 stack_free_words=239 state=0
+TASK name=journal priority=1 runtime_ms=6823 stack_free_words=31 state=1
+TASK name=IDLE priority=0 runtime_ms=6789 stack_free_words=59 state=1
+TASK name=sensors priority=3 runtime_ms=1968 stack_free_words=74 state=2
+OS t=16567 total_ms=16533 tick_hz=1000 ticks=16511 switches=68230 heap_total=4800 free=856 min_free=856 msp_used=640 lock_timeout=0 range_errors=0
+SAMPLE t=17000 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+tick 17 t=17038
+SAMPLE t=17500 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+TASK name=service priority=2 runtime_ms=1014 stack_free_words=239 state=0
+TASK name=journal priority=1 runtime_ms=7301 stack_free_words=31 state=1
+TASK name=IDLE priority=0 runtime_ms=7131 stack_free_words=59 state=1
+TASK name=sensors priority=3 runtime_ms=2092 stack_free_words=74 state=2
+OS t=17578 total_ms=17541 tick_hz=1000 ticks=17522 switches=72487 heap_total=4800 free=856 min_free=856 msp_used=640 lock_timeout=0 range_errors=0
+SAMPLE t=18000 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+tick 18 t=18038
+SAMPLE t=18500 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+TASK name=service priority=2 runtime_ms=1076 stack_free_words=239 state=0
+TASK name=journal priority=1 runtime_ms=7760 stack_free_words=31 state=1
+TASK name=IDLE priority=0 runtime_ms=7489 stack_free_words=59 state=1
+TASK name=sensors priority=3 runtime_ms=2213 stack_free_words=74 state=2
+OS t=18578 total_ms=18541 tick_hz=1000 ticks=18522 switches=76674 heap_total=4800 free=856 min_free=856 msp_used=640 lock_timeout=0 range_errors=0
+SAMPLE t=19000 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+tick 19 t=19038
+SAMPLE t=19500 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+TASK name=service priority=3 runtime_ms=1139 stack_free_words=239 state=0
+TASK name=journal priority=1 runtime_ms=8201 stack_free_words=31 state=1
+TASK name=IDLE priority=0 runtime_ms=7852 stack_free_words=59 state=1
+TASK name=sensors priority=3 runtime_ms=2330 stack_free_words=74 state=2
+OS t=19560 total_ms=19524 tick_hz=1000 ticks=19504 switches=80762 heap_total=4800 free=856 min_free=856 msp_used=640 lock_timeout=0 range_errors=0
+SAMPLE t=20000 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+tick 20 t=20038
+SAMPLE t=20500 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+TASK name=service priority=2 runtime_ms=1201 stack_free_words=239 state=0
+TASK name=journal priority=1 runtime_ms=8628 stack_free_words=31 state=1
+TASK name=IDLE priority=0 runtime_ms=8259 stack_free_words=59 state=1
+TASK name=sensors priority=3 runtime_ms=2450 stack_free_words=74 state=2
+OS t=20578 total_ms=20541 tick_hz=1000 ticks=20522 switches=84958 heap_total=4800 free=856 min_free=856 msp_used=640 lock_timeout=0 range_errors=0
+SAMPLE t=21000 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+tick 21 t=21038
+SAMPLE t=21500 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+TASK name=service priority=2 runtime_ms=1264 stack_free_words=239 state=0
+TASK name=journal priority=1 runtime_ms=9092 stack_free_words=31 state=1
+TASK name=IDLE priority=0 runtime_ms=8606 stack_free_words=59 state=1
+TASK name=sensors priority=3 runtime_ms=2567 stack_free_words=74 state=2
+OS t=21567 total_ms=21531 tick_hz=1000 ticks=21511 switches=89104 heap_total=4800 free=856 min_free=856 msp_used=640 lock_timeout=0 range_errors=0
+SAMPLE t=22000 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+tick 22 t=22038
+SAMPLE t=22500 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+TASK name=service priority=2 runtime_ms=1329 stack_free_words=239 state=0
+TASK name=journal priority=1 runtime_ms=9534 stack_free_words=31 state=1
+TASK name=IDLE priority=0 runtime_ms=8982 stack_free_words=59 state=1
+TASK name=sensors priority=3 runtime_ms=2685 stack_free_words=74 state=2
+OS t=22567 total_ms=22533 tick_hz=1000 ticks=22511 switches=93254 heap_total=4800 free=856 min_free=856 msp_used=640 lock_timeout=0 range_errors=0
+SAMPLE t=23000 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+tick 23 t=23038
+SAMPLE t=23500 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+TASK name=service priority=2 runtime_ms=1390 stack_free_words=239 state=0
+TASK name=journal priority=1 runtime_ms=9989 stack_free_words=31 state=1
+TASK name=IDLE priority=0 runtime_ms=9348 stack_free_words=59 state=1
+TASK name=sensors priority=3 runtime_ms=2811 stack_free_words=74 state=2
+OS t=23578 total_ms=23541 tick_hz=1000 ticks=23522 switches=97470 heap_total=4800 free=856 min_free=856 msp_used=640 lock_timeout=0 range_errors=0
+SAMPLE t=24000 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+tick 24 t=24038
+SAMPLE t=24500 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+TASK name=service priority=3 runtime_ms=1454 stack_free_words=239 state=0
+TASK name=journal priority=1 runtime_ms=10439 stack_free_words=31 state=1
+TASK name=IDLE priority=0 runtime_ms=9702 stack_free_words=59 state=1
+TASK name=sensors priority=3 runtime_ms=2927 stack_free_words=74 state=2
+OS t=24560 total_ms=24524 tick_hz=1000 ticks=24504 switches=101567 heap_total=4800 free=856 min_free=856 msp_used=640 lock_timeout=0 range_errors=0
+SAMPLE t=25000 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+tick 25 t=25038
+SAMPLE t=25500 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+TASK name=service priority=3 runtime_ms=1517 stack_free_words=239 state=0
+TASK name=journal priority=1 runtime_ms=10864 stack_free_words=31 state=1
+TASK name=IDLE priority=0 runtime_ms=10096 stack_free_words=59 state=1
+TASK name=sensors priority=3 runtime_ms=3045 stack_free_words=74 state=2
+OS t=25559 total_ms=25524 tick_hz=1000 ticks=25503 switches=105692 heap_total=4800 free=856 min_free=856 msp_used=640 lock_timeout=0 range_errors=0
+SAMPLE t=26000 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+tick 26 t=26038
+SAMPLE t=26500 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+TASK name=service priority=2 runtime_ms=1580 stack_free_words=239 state=0
+TASK name=journal priority=1 runtime_ms=11327 stack_free_words=31 state=1
+TASK name=IDLE priority=0 runtime_ms=10462 stack_free_words=59 state=1
+TASK name=sensors priority=3 runtime_ms=3169 stack_free_words=74 state=2
+OS t=26578 total_ms=26541 tick_hz=1000 ticks=26522 switches=109962 heap_total=4800 free=856 min_free=856 msp_used=640 lock_timeout=0 range_errors=0
+SAMPLE t=27000 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+tick 27 t=27038
+SAMPLE t=27500 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+TASK name=service priority=2 runtime_ms=1647 stack_free_words=239 state=0
+TASK name=journal priority=1 runtime_ms=11797 stack_free_words=31 state=1
+TASK name=IDLE priority=0 runtime_ms=10801 stack_free_words=59 state=1
+TASK name=sensors priority=3 runtime_ms=3285 stack_free_words=74 state=2
+OS t=27567 total_ms=27532 tick_hz=1000 ticks=27511 switches=114130 heap_total=4800 free=856 min_free=856 msp_used=640 lock_timeout=0 range_errors=0
+SAMPLE t=28000 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+tick 28 t=28038
+SAMPLE t=28500 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+TASK name=service priority=2 runtime_ms=1712 stack_free_words=239 state=0
+TASK name=journal priority=1 runtime_ms=12238 stack_free_words=31 state=1
+TASK name=IDLE priority=0 runtime_ms=11177 stack_free_words=59 state=1
+TASK name=sensors priority=3 runtime_ms=3403 stack_free_words=74 state=2
+OS t=28568 total_ms=28533 tick_hz=1000 ticks=28512 switches=118292 heap_total=4800 free=856 min_free=856 msp_used=640 lock_timeout=0 range_errors=0
+SAMPLE t=29000 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+tick 29 t=29038
+SAMPLE t=29500 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+TASK name=service priority=2 runtime_ms=1776 stack_free_words=239 state=0
+TASK name=journal priority=1 runtime_ms=12693 stack_free_words=31 state=1
+TASK name=IDLE priority=0 runtime_ms=11545 stack_free_words=59 state=1
+TASK name=sensors priority=3 runtime_ms=3524 stack_free_words=74 state=2
+OS t=29578 total_ms=29541 tick_hz=1000 ticks=29522 switches=122501 heap_total=4800 free=856 min_free=856 msp_used=640 lock_timeout=0 range_errors=0
+SAMPLE t=30000 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+tick 30 t=30038
+SAMPLE t=30500 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+TASK name=service priority=2 runtime_ms=1844 stack_free_words=239 state=0
+TASK name=journal priority=1 runtime_ms=13133 stack_free_words=31 state=1
+TASK name=IDLE priority=0 runtime_ms=11914 stack_free_words=59 state=1
+TASK name=sensors priority=3 runtime_ms=3639 stack_free_words=74 state=2
+OS t=30567 total_ms=30533 tick_hz=1000 ticks=30511 switches=126627 heap_total=4800 free=856 min_free=856 msp_used=640 lock_timeout=0 range_errors=0
+SAMPLE t=31000 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+tick 31 t=31038
+SAMPLE t=31500 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+TASK name=service priority=2 runtime_ms=1907 stack_free_words=239 state=0
+TASK name=journal priority=1 runtime_ms=13604 stack_free_words=31 state=1
+TASK name=IDLE priority=0 runtime_ms=12263 stack_free_words=59 state=1
+TASK name=sensors priority=3 runtime_ms=3764 stack_free_words=74 state=2
+OS t=31578 total_ms=31541 tick_hz=1000 ticks=31522 switches=130868 heap_total=4800 free=856 min_free=856 msp_used=640 lock_timeout=0 range_errors=0
+SAMPLE t=32000 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+tick 32 t=32038
+SAMPLE t=32500 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+TASK name=service priority=2 runtime_ms=1971 stack_free_words=239 state=0
+TASK name=journal priority=1 runtime_ms=14058 stack_free_words=31 state=1
+TASK name=IDLE priority=0 runtime_ms=12619 stack_free_words=59 state=1
+TASK name=sensors priority=3 runtime_ms=3882 stack_free_words=74 state=2
+OS t=32568 total_ms=32533 tick_hz=1000 ticks=32512 switches=135005 heap_total=4800 free=856 min_free=856 msp_used=640 lock_timeout=0 range_errors=0
+SAMPLE t=33000 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+tick 33 t=33038
+SAMPLE t=33500 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+TASK name=service priority=2 runtime_ms=2037 stack_free_words=239 state=0
+TASK name=journal priority=1 runtime_ms=14512 stack_free_words=31 state=1
+TASK name=IDLE priority=0 runtime_ms=12994 stack_free_words=59 state=1
+TASK name=sensors priority=3 runtime_ms=4004 stack_free_words=74 state=2
+OS t=33587 total_ms=33550 tick_hz=1000 ticks=33531 switches=139256 heap_total=4800 free=856 min_free=856 msp_used=640 lock_timeout=0 range_errors=0
+SAMPLE t=34000 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+tick 34 t=34038
+SAMPLE t=34500 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+TASK name=service priority=2 runtime_ms=2103 stack_free_words=239 state=0
+TASK name=journal priority=1 runtime_ms=14963 stack_free_words=31 state=1
+TASK name=IDLE priority=0 runtime_ms=13349 stack_free_words=59 state=1
+TASK name=sensors priority=3 runtime_ms=4123 stack_free_words=74 state=2
+OS t=34578 total_ms=34541 tick_hz=1000 ticks=34522 switches=143402 heap_total=4800 free=856 min_free=856 msp_used=640 lock_timeout=0 range_errors=0
+SAMPLE t=35000 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+tick 35 t=35038
+SAMPLE t=35500 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+TASK name=service priority=2 runtime_ms=2169 stack_free_words=239 state=0
+TASK name=journal priority=1 runtime_ms=15383 stack_free_words=31 state=1
+TASK name=IDLE priority=0 runtime_ms=13736 stack_free_words=59 state=1
+TASK name=sensors priority=3 runtime_ms=4242 stack_free_words=74 state=2
+OS t=35568 total_ms=35533 tick_hz=1000 ticks=35512 switches=147513 heap_total=4800 free=856 min_free=856 msp_used=640 lock_timeout=0 range_errors=0
+SAMPLE t=36000 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+tick 36 t=36038
+SAMPLE t=36500 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+TASK name=service priority=2 runtime_ms=2236 stack_free_words=239 state=0
+TASK name=journal priority=1 runtime_ms=15836 stack_free_words=31 state=1
+TASK name=IDLE priority=0 runtime_ms=14103 stack_free_words=59 state=1
+TASK name=sensors priority=3 runtime_ms=4363 stack_free_words=74 state=2
+OS t=36578 total_ms=36541 tick_hz=1000 ticks=36522 switches=151729 heap_total=4800 free=856 min_free=856 msp_used=640 lock_timeout=0 range_errors=0
+SAMPLE t=37000 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+tick 37 t=37038
+SAMPLE t=37500 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+TASK name=service priority=2 runtime_ms=2305 stack_free_words=239 state=0
+TASK name=journal priority=1 runtime_ms=16280 stack_free_words=31 state=1
+TASK name=IDLE priority=0 runtime_ms=14464 stack_free_words=59 state=1
+TASK name=sensors priority=3 runtime_ms=4480 stack_free_words=74 state=2
+OS t=37567 total_ms=37532 tick_hz=1000 ticks=37511 switches=155863 heap_total=4800 free=856 min_free=856 msp_used=640 lock_timeout=0 range_errors=0
+SAMPLE t=38000 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+tick 38 t=38038
+SAMPLE t=38500 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+TASK name=service priority=2 runtime_ms=2369 stack_free_words=239 state=0
+TASK name=journal priority=1 runtime_ms=16684 stack_free_words=31 state=1
+TASK name=IDLE priority=0 runtime_ms=14872 stack_free_words=59 state=1
+TASK name=sensors priority=3 runtime_ms=4597 stack_free_words=74 state=2
+OS t=38560 total_ms=38524 tick_hz=1000 ticks=38504 switches=159945 heap_total=4800 free=856 min_free=856 msp_used=640 lock_timeout=0 range_errors=0
+SAMPLE t=39000 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+tick 39 t=39038
+SAMPLE t=39500 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+TASK name=service priority=2 runtime_ms=2433 stack_free_words=239 state=0
+TASK name=journal priority=1 runtime_ms=17130 stack_free_words=31 state=1
+TASK name=IDLE priority=0 runtime_ms=15248 stack_free_words=59 state=1
+TASK name=sensors priority=3 runtime_ms=4719 stack_free_words=74 state=2
+OS t=39570 total_ms=39532 tick_hz=1000 ticks=39514 switches=164170 heap_total=4800 free=856 min_free=856 msp_used=640 lock_timeout=0 range_errors=0
+SAMPLE t=40000 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+tick 40 t=40038
+SAMPLE t=40500 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+TASK name=service priority=3 runtime_ms=2504 stack_free_words=239 state=0
+TASK name=journal priority=1 runtime_ms=17572 stack_free_words=31 state=1
+TASK name=IDLE priority=0 runtime_ms=15603 stack_free_words=59 state=1
+TASK name=sensors priority=3 runtime_ms=4834 stack_free_words=74 state=2
+OS t=40551 total_ms=40515 tick_hz=1000 ticks=40495 switches=168277 heap_total=4800 free=856 min_free=856 msp_used=640 lock_timeout=0 range_errors=0
+SAMPLE t=41000 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+tick 41 t=41038
+SAMPLE t=41500 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+TASK name=service priority=2 runtime_ms=2568 stack_free_words=239 state=0
+TASK name=journal priority=1 runtime_ms=18003 stack_free_words=31 state=1
+TASK name=IDLE priority=0 runtime_ms=16009 stack_free_words=59 state=1
+TASK name=sensors priority=3 runtime_ms=4958 stack_free_words=74 state=2
+OS t=41578 total_ms=41541 tick_hz=1000 ticks=41522 switches=172516 heap_total=4800 free=856 min_free=856 msp_used=640 lock_timeout=0 range_errors=0
+SAMPLE t=42000 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+tick 42 t=42038
+SAMPLE t=42500 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+TASK name=service priority=2 runtime_ms=2636 stack_free_words=239 state=0
+TASK name=journal priority=1 runtime_ms=18454 stack_free_words=31 state=1
+TASK name=IDLE priority=0 runtime_ms=16367 stack_free_words=59 state=1
+TASK name=sensors priority=3 runtime_ms=5073 stack_free_words=74 state=2
+OS t=42569 total_ms=42532 tick_hz=1000 ticks=42513 switches=176671 heap_total=4800 free=856 min_free=856 msp_used=640 lock_timeout=0 range_errors=0
+SAMPLE t=43000 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+tick 43 t=43038
+SAMPLE t=43500 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+TASK name=service priority=2 runtime_ms=2705 stack_free_words=239 state=0
+TASK name=journal priority=1 runtime_ms=18906 stack_free_words=31 state=1
+TASK name=IDLE priority=0 runtime_ms=16730 stack_free_words=59 state=1
+TASK name=sensors priority=3 runtime_ms=5197 stack_free_words=74 state=2
+OS t=43578 total_ms=43541 tick_hz=1000 ticks=43522 switches=180887 heap_total=4800 free=856 min_free=856 msp_used=640 lock_timeout=0 range_errors=0
+SAMPLE t=44000 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+tick 44 t=44038
+SAMPLE t=44500 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+TASK name=service priority=2 runtime_ms=2767 stack_free_words=239 state=0
+TASK name=journal priority=1 runtime_ms=19337 stack_free_words=31 state=1
+TASK name=IDLE priority=0 runtime_ms=17113 stack_free_words=59 state=1
+TASK name=sensors priority=3 runtime_ms=5313 stack_free_words=74 state=2
+OS t=44567 total_ms=44532 tick_hz=1000 ticks=44511 switches=184988 heap_total=4800 free=856 min_free=856 msp_used=640 lock_timeout=0 range_errors=0
+SAMPLE t=45000 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+tick 45 t=45038
+SAMPLE t=45500 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+TASK name=service priority=2 runtime_ms=2836 stack_free_words=239 state=0
+TASK name=journal priority=1 runtime_ms=19778 stack_free_words=31 state=1
+TASK name=IDLE priority=0 runtime_ms=17491 stack_free_words=59 state=1
+TASK name=sensors priority=3 runtime_ms=5434 stack_free_words=74 state=2
+OS t=45578 total_ms=45541 tick_hz=1000 ticks=45522 switches=189196 heap_total=4800 free=856 min_free=856 msp_used=640 lock_timeout=0 range_errors=0
+SAMPLE t=46000 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+tick 46 t=46038
+SAMPLE t=46500 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+TASK name=service priority=2 runtime_ms=2897 stack_free_words=239 state=0
+TASK name=journal priority=1 runtime_ms=20274 stack_free_words=31 state=1
+TASK name=IDLE priority=0 runtime_ms=17792 stack_free_words=59 state=1
+TASK name=sensors priority=3 runtime_ms=5551 stack_free_words=74 state=2
+OS t=46558 total_ms=46517 tick_hz=1000 ticks=46502 switches=193357 heap_total=4800 free=856 min_free=856 msp_used=640 lock_timeout=0 range_errors=0
+SAMPLE t=47000 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+tick 47 t=47038
+SAMPLE t=47500 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+TASK name=service priority=2 runtime_ms=2961 stack_free_words=239 state=0
+TASK name=journal priority=1 runtime_ms=20719 stack_free_words=31 state=1
+TASK name=IDLE priority=0 runtime_ms=18165 stack_free_words=59 state=1
+TASK name=sensors priority=3 runtime_ms=5668 stack_free_words=74 state=2
+OS t=47551 total_ms=47516 tick_hz=1000 ticks=47495 switches=197500 heap_total=4800 free=856 min_free=856 msp_used=640 lock_timeout=0 range_errors=0
+SAMPLE t=48000 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+tick 48 t=48038
+SAMPLE t=48500 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+TASK name=service priority=2 runtime_ms=3026 stack_free_words=239 state=0
+TASK name=journal priority=1 runtime_ms=21122 stack_free_words=31 state=1
+TASK name=IDLE priority=0 runtime_ms=18593 stack_free_words=59 state=1
+TASK name=sensors priority=3 runtime_ms=5789 stack_free_words=74 state=2
+OS t=48569 total_ms=48533 tick_hz=1000 ticks=48513 switches=201678 heap_total=4800 free=856 min_free=856 msp_used=640 lock_timeout=0 range_errors=0
+SAMPLE t=49000 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+tick 49 t=49038
+SAMPLE t=49500 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+TASK name=service priority=2 runtime_ms=3092 stack_free_words=239 state=0
+TASK name=journal priority=1 runtime_ms=21558 stack_free_words=31 state=1
+TASK name=IDLE priority=0 runtime_ms=18973 stack_free_words=59 state=1
+TASK name=sensors priority=3 runtime_ms=5907 stack_free_words=74 state=2
+OS t=49569 total_ms=49533 tick_hz=1000 ticks=49513 switches=205836 heap_total=4800 free=856 min_free=856 msp_used=640 lock_timeout=0 range_errors=0
+SAMPLE t=50000 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+tick 50 t=50038
+SAMPLE t=50500 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+TASK name=service priority=2 runtime_ms=3164 stack_free_words=239 state=0
+TASK name=journal priority=1 runtime_ms=21991 stack_free_words=31 state=1
+TASK name=IDLE priority=0 runtime_ms=19350 stack_free_words=59 state=1
+TASK name=sensors priority=3 runtime_ms=6025 stack_free_words=74 state=2
+OS t=50569 total_ms=50532 tick_hz=1000 ticks=50513 switches=210009 heap_total=4800 free=856 min_free=856 msp_used=640 lock_timeout=0 range_errors=0
+SAMPLE t=51000 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+tick 51 t=51038
+SAMPLE t=51500 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+TASK name=service priority=2 runtime_ms=3229 stack_free_words=239 state=0
+TASK name=journal priority=1 runtime_ms=22498 stack_free_words=31 state=1
+TASK name=IDLE priority=0 runtime_ms=19641 stack_free_words=59 state=1
+TASK name=sensors priority=3 runtime_ms=6146 stack_free_words=74 state=2
+OS t=51552 total_ms=51516 tick_hz=1000 ticks=51496 switches=214209 heap_total=4800 free=856 min_free=856 msp_used=640 lock_timeout=0 range_errors=0
+SAMPLE t=52000 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+tick 52 t=52038
+SAMPLE t=52500 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+TASK name=service priority=2 runtime_ms=3296 stack_free_words=239 state=0
+TASK name=journal priority=1 runtime_ms=22962 stack_free_words=31 state=1
+TASK name=IDLE priority=0 runtime_ms=20009 stack_free_words=59 state=1
+TASK name=sensors priority=3 runtime_ms=6271 stack_free_words=74 state=2
+OS t=52578 total_ms=52541 tick_hz=1000 ticks=52522 switches=218499 heap_total=4800 free=856 min_free=856 msp_used=640 lock_timeout=0 range_errors=0
+SAMPLE t=53000 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+tick 53 t=53038
+SAMPLE t=53500 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+TASK name=service priority=2 runtime_ms=3360 stack_free_words=239 state=0
+TASK name=journal priority=1 runtime_ms=23395 stack_free_words=31 state=1
+TASK name=IDLE priority=0 runtime_ms=20387 stack_free_words=59 state=1
+TASK name=sensors priority=3 runtime_ms=6388 stack_free_words=74 state=2
+OS t=53569 total_ms=53533 tick_hz=1000 ticks=53513 switches=222618 heap_total=4800 free=856 min_free=856 msp_used=640 lock_timeout=0 range_errors=0
+SAMPLE t=54000 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+tick 54 t=54038
+SAMPLE t=54500 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+TASK name=service priority=2 runtime_ms=3426 stack_free_words=239 state=0
+TASK name=journal priority=1 runtime_ms=23836 stack_free_words=31 state=1
+TASK name=IDLE priority=0 runtime_ms=20768 stack_free_words=59 state=1
+TASK name=sensors priority=3 runtime_ms=6509 stack_free_words=74 state=2
+OS t=54578 total_ms=54542 tick_hz=1000 ticks=54522 switches=226803 heap_total=4800 free=856 min_free=856 msp_used=640 lock_timeout=0 range_errors=0
+SAMPLE t=55000 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+tick 55 t=55038
+SAMPLE t=55500 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+TASK name=service priority=2 runtime_ms=3491 stack_free_words=239 state=0
+TASK name=journal priority=1 runtime_ms=24315 stack_free_words=31 state=1
+TASK name=IDLE priority=0 runtime_ms=21098 stack_free_words=59 state=1
+TASK name=sensors priority=3 runtime_ms=6634 stack_free_words=74 state=2
+OS t=55578 total_ms=55541 tick_hz=1000 ticks=55522 switches=231032 heap_total=4800 free=856 min_free=856 msp_used=640 lock_timeout=0 range_errors=0
+SAMPLE t=56000 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+tick 56 t=56038
+SAMPLE t=56500 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+TASK name=service priority=2 runtime_ms=3558 stack_free_words=239 state=0
+TASK name=journal priority=1 runtime_ms=24771 stack_free_words=31 state=1
+TASK name=IDLE priority=0 runtime_ms=21463 stack_free_words=59 state=1
+TASK name=sensors priority=3 runtime_ms=6755 stack_free_words=74 state=2
+OS t=56587 total_ms=56550 tick_hz=1000 ticks=56531 switches=235266 heap_total=4800 free=856 min_free=856 msp_used=640 lock_timeout=0 range_errors=0
+SAMPLE t=57000 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+tick 57 t=57038
+SAMPLE t=57500 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+TASK name=service priority=2 runtime_ms=3623 stack_free_words=239 state=0
+TASK name=journal priority=1 runtime_ms=25205 stack_free_words=31 state=1
+TASK name=IDLE priority=0 runtime_ms=21835 stack_free_words=59 state=1
+TASK name=sensors priority=3 runtime_ms=6875 stack_free_words=74 state=2
+OS t=57578 total_ms=57541 tick_hz=1000 ticks=57522 switches=239380 heap_total=4800 free=856 min_free=856 msp_used=640 lock_timeout=0 range_errors=0
+SAMPLE t=58000 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+tick 58 t=58038
+SAMPLE t=58500 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+TASK name=service priority=2 runtime_ms=3692 stack_free_words=239 state=0
+TASK name=journal priority=1 runtime_ms=25633 stack_free_words=31 state=1
+TASK name=IDLE priority=0 runtime_ms=22214 stack_free_words=59 state=1
+TASK name=sensors priority=3 runtime_ms=6991 stack_free_words=74 state=2
+OS t=58569 total_ms=58533 tick_hz=1000 ticks=58513 switches=243502 heap_total=4800 free=856 min_free=856 msp_used=640 lock_timeout=0 range_errors=0
+SAMPLE t=59000 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+tick 59 t=59038
+SAMPLE t=59500 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+TASK name=service priority=2 runtime_ms=3759 stack_free_words=239 state=0
+TASK name=journal priority=1 runtime_ms=26068 stack_free_words=31 state=1
+TASK name=IDLE priority=0 runtime_ms=22593 stack_free_words=59 state=1
+TASK name=sensors priority=3 runtime_ms=7110 stack_free_words=74 state=2
+OS t=59567 total_ms=59533 tick_hz=1000 ticks=59511 switches=247657 heap_total=4800 free=856 min_free=856 msp_used=640 lock_timeout=0 range_errors=0
+SAMPLE t=60000 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+tick 60 t=60038
+SAMPLE t=60500 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+TASK name=service priority=2 runtime_ms=3826 stack_free_words=239 state=0
+TASK name=journal priority=1 runtime_ms=26501 stack_free_words=31 state=1
+TASK name=IDLE priority=0 runtime_ms=22976 stack_free_words=59 state=1
+TASK name=sensors priority=3 runtime_ms=7235 stack_free_words=74 state=2
+OS t=60578 total_ms=60541 tick_hz=1000 ticks=60522 switches=251858 heap_total=4800 free=856 min_free=856 msp_used=640 lock_timeout=0 range_errors=0
+SAMPLE t=61000 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+tick 61 t=61038
+SAMPLE t=61500 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+TASK name=service priority=2 runtime_ms=3899 stack_free_words=239 state=0
+TASK name=journal priority=1 runtime_ms=26949 stack_free_words=31 state=1
+TASK name=IDLE priority=0 runtime_ms=23332 stack_free_words=59 state=1
+TASK name=sensors priority=3 runtime_ms=7351 stack_free_words=74 state=2
+OS t=61569 total_ms=61533 tick_hz=1000 ticks=61513 switches=256011 heap_total=4800 free=856 min_free=856 msp_used=640 lock_timeout=0 range_errors=0
+SAMPLE t=62000 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+tick 62 t=62038
+SAMPLE t=62500 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+TASK name=service priority=2 runtime_ms=3964 stack_free_words=239 state=0
+TASK name=journal priority=1 runtime_ms=27404 stack_free_words=31 state=1
+TASK name=IDLE priority=0 runtime_ms=23678 stack_free_words=59 state=1
+TASK name=sensors priority=3 runtime_ms=7468 stack_free_words=74 state=2
+OS t=62552 total_ms=62516 tick_hz=1000 ticks=62496 switches=260133 heap_total=4800 free=856 min_free=856 msp_used=640 lock_timeout=0 range_errors=0
+SAMPLE t=63000 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+tick 63 t=63038
+SAMPLE t=63500 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+TASK name=service priority=2 runtime_ms=4031 stack_free_words=239 state=0
+TASK name=journal priority=1 runtime_ms=27823 stack_free_words=31 state=1
+TASK name=IDLE priority=0 runtime_ms=24077 stack_free_words=59 state=1
+TASK name=sensors priority=3 runtime_ms=7590 stack_free_words=74 state=2
+OS t=63559 total_ms=63523 tick_hz=1000 ticks=63503 switches=264296 heap_total=4800 free=856 min_free=856 msp_used=640 lock_timeout=0 range_errors=0
+SAMPLE t=64000 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+tick 64 t=64038
+SAMPLE t=64500 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+TASK name=service priority=2 runtime_ms=4098 stack_free_words=239 state=0
+TASK name=journal priority=1 runtime_ms=28265 stack_free_words=31 state=1
+TASK name=IDLE priority=0 runtime_ms=24460 stack_free_words=59 state=1
+TASK name=sensors priority=3 runtime_ms=7708 stack_free_words=74 state=2
+OS t=64569 total_ms=64533 tick_hz=1000 ticks=64513 switches=268502 heap_total=4800 free=856 min_free=856 msp_used=640 lock_timeout=0 range_errors=0
+SAMPLE t=65000 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+tick 65 t=65038
+SAMPLE t=65500 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+TASK name=service priority=2 runtime_ms=4165 stack_free_words=239 state=0
+TASK name=journal priority=1 runtime_ms=28744 stack_free_words=31 state=1
+TASK name=IDLE priority=0 runtime_ms=24784 stack_free_words=59 state=1
+TASK name=sensors priority=3 runtime_ms=7829 stack_free_words=74 state=2
+OS t=65559 total_ms=65525 tick_hz=1000 ticks=65503 switches=272685 heap_total=4800 free=856 min_free=856 msp_used=640 lock_timeout=0 range_errors=0
+SAMPLE t=66000 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+tick 66 t=66038
+SAMPLE t=66500 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+TASK name=service priority=2 runtime_ms=4228 stack_free_words=239 state=0
+TASK name=journal priority=1 runtime_ms=29185 stack_free_words=31 state=1
+TASK name=IDLE priority=0 runtime_ms=25164 stack_free_words=59 state=1
+TASK name=sensors priority=3 runtime_ms=7952 stack_free_words=74 state=2
+OS t=66567 total_ms=66532 tick_hz=1000 ticks=66511 switches=276885 heap_total=4800 free=856 min_free=856 msp_used=640 lock_timeout=0 range_errors=0
+SAMPLE t=67000 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+tick 67 t=67038
+SAMPLE t=67500 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+TASK name=service priority=2 runtime_ms=4296 stack_free_words=239 state=0
+TASK name=journal priority=1 runtime_ms=29604 stack_free_words=31 state=1
+TASK name=IDLE priority=0 runtime_ms=25570 stack_free_words=59 state=1
+TASK name=sensors priority=3 runtime_ms=8076 stack_free_words=74 state=2
+OS t=67587 total_ms=67548 tick_hz=1000 ticks=67531 switches=281103 heap_total=4800 free=856 min_free=856 msp_used=640 lock_timeout=0 range_errors=0
+SAMPLE t=68000 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+tick 68 t=68038
+SAMPLE t=68500 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+TASK name=service priority=2 runtime_ms=4367 stack_free_words=239 state=0
+TASK name=journal priority=1 runtime_ms=30045 stack_free_words=31 state=1
+TASK name=IDLE priority=0 runtime_ms=25911 stack_free_words=59 state=1
+TASK name=sensors priority=3 runtime_ms=8195 stack_free_words=74 state=2
+OS t=68558 total_ms=68520 tick_hz=1000 ticks=68502 switches=285176 heap_total=4800 free=856 min_free=856 msp_used=640 lock_timeout=0 range_errors=0
+SAMPLE t=69000 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+tick 69 t=69038
+SAMPLE t=69500 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+TASK name=service priority=2 runtime_ms=4433 stack_free_words=239 state=0
+TASK name=journal priority=1 runtime_ms=30505 stack_free_words=31 state=1
+TASK name=IDLE priority=0 runtime_ms=26281 stack_free_words=59 state=1
+TASK name=sensors priority=3 runtime_ms=8319 stack_free_words=74 state=2
+OS t=69578 total_ms=69541 tick_hz=1000 ticks=69522 switches=289444 heap_total=4800 free=856 min_free=856 msp_used=640 lock_timeout=0 range_errors=0
+SAMPLE t=70000 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+tick 70 t=70038
+SAMPLE t=70500 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+TASK name=service priority=2 runtime_ms=4504 stack_free_words=239 state=0
+TASK name=journal priority=1 runtime_ms=30994 stack_free_words=31 state=1
+TASK name=IDLE priority=0 runtime_ms=26587 stack_free_words=59 state=1
+TASK name=sensors priority=3 runtime_ms=8437 stack_free_words=74 state=2
+OS t=70559 total_ms=70525 tick_hz=1000 ticks=70503 switches=293612 heap_total=4800 free=856 min_free=856 msp_used=640 lock_timeout=0 range_errors=0
+SAMPLE t=71000 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+tick 71 t=71038
+SAMPLE t=71500 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+TASK name=service priority=2 runtime_ms=4571 stack_free_words=239 state=0
+TASK name=journal priority=1 runtime_ms=31430 stack_free_words=31 state=1
+TASK name=IDLE priority=0 runtime_ms=26959 stack_free_words=59 state=1
+TASK name=sensors priority=3 runtime_ms=8558 stack_free_words=74 state=2
+OS t=71558 total_ms=71520 tick_hz=1000 ticks=71502 switches=297775 heap_total=4800 free=856 min_free=856 msp_used=640 lock_timeout=0 range_errors=0
+SAMPLE t=72000 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+tick 72 t=72038
+SAMPLE t=72500 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+TASK name=service priority=2 runtime_ms=4635 stack_free_words=239 state=0
+TASK name=journal priority=1 runtime_ms=31893 stack_free_words=31 state=1
+TASK name=IDLE priority=0 runtime_ms=27317 stack_free_words=59 state=1
+TASK name=sensors priority=3 runtime_ms=8678 stack_free_words=74 state=2
+OS t=72567 total_ms=72526 tick_hz=1000 ticks=72511 switches=302003 heap_total=4800 free=856 min_free=856 msp_used=640 lock_timeout=0 range_errors=0
+SAMPLE t=73000 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+tick 73 t=73038
+SAMPLE t=73500 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+TASK name=service priority=2 runtime_ms=4707 stack_free_words=239 state=0
+TASK name=journal priority=1 runtime_ms=32386 stack_free_words=31 state=1
+TASK name=IDLE priority=0 runtime_ms=27640 stack_free_words=59 state=1
+TASK name=sensors priority=3 runtime_ms=8798 stack_free_words=74 state=2
+OS t=73570 total_ms=73534 tick_hz=1000 ticks=73514 switches=306259 heap_total=4800 free=856 min_free=856 msp_used=640 lock_timeout=0 range_errors=0
+SAMPLE t=74000 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+tick 74 t=74038
+SAMPLE t=74500 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+TASK name=service priority=2 runtime_ms=4773 stack_free_words=239 state=0
+TASK name=journal priority=1 runtime_ms=32831 stack_free_words=31 state=1
+TASK name=IDLE priority=0 runtime_ms=28014 stack_free_words=59 state=1
+TASK name=sensors priority=3 runtime_ms=8921 stack_free_words=74 state=2
+OS t=74578 total_ms=74542 tick_hz=1000 ticks=74522 switches=310452 heap_total=4800 free=856 min_free=856 msp_used=640 lock_timeout=0 range_errors=0
+SAMPLE t=75000 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+tick 75 t=75038
+SAMPLE t=75500 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+TASK name=service priority=2 runtime_ms=4837 stack_free_words=239 state=0
+TASK name=journal priority=1 runtime_ms=33284 stack_free_words=31 state=1
+TASK name=IDLE priority=0 runtime_ms=28358 stack_free_words=59 state=1
+TASK name=sensors priority=3 runtime_ms=9035 stack_free_words=74 state=2
+OS t=75558 total_ms=75517 tick_hz=1000 ticks=75502 switches=314557 heap_total=4800 free=856 min_free=856 msp_used=640 lock_timeout=0 range_errors=0
+SAMPLE t=76000 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+tick 76 t=76038
+SAMPLE t=76500 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+TASK name=service priority=2 runtime_ms=4899 stack_free_words=239 state=0
+TASK name=journal priority=1 runtime_ms=33762 stack_free_words=31 state=1
+TASK name=IDLE priority=0 runtime_ms=28712 stack_free_words=59 state=1
+TASK name=sensors priority=3 runtime_ms=9158 stack_free_words=74 state=2
+OS t=76569 total_ms=76533 tick_hz=1000 ticks=76513 switches=318802 heap_total=4800 free=856 min_free=856 msp_used=640 lock_timeout=0 range_errors=0
+SAMPLE t=77000 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+tick 77 t=77038
+SAMPLE t=77500 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+TASK name=service priority=3 runtime_ms=4959 stack_free_words=239 state=0
+TASK name=journal priority=1 runtime_ms=34210 stack_free_words=31 state=1
+TASK name=IDLE priority=0 runtime_ms=29067 stack_free_words=59 state=1
+TASK name=sensors priority=3 runtime_ms=9278 stack_free_words=74 state=2
+OS t=77552 total_ms=77516 tick_hz=1000 ticks=77496 switches=322909 heap_total=4800 free=856 min_free=856 msp_used=640 lock_timeout=0 range_errors=0
+SAMPLE t=78000 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+tick 78 t=78038
+SAMPLE t=78500 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+TASK name=service priority=3 runtime_ms=5025 stack_free_words=239 state=0
+TASK name=journal priority=1 runtime_ms=34626 stack_free_words=31 state=1
+TASK name=IDLE priority=0 runtime_ms=29473 stack_free_words=59 state=1
+TASK name=sensors priority=3 runtime_ms=9399 stack_free_words=74 state=2
+OS t=78561 total_ms=78525 tick_hz=1000 ticks=78505 switches=327058 heap_total=4800 free=856 min_free=856 msp_used=640 lock_timeout=0 range_errors=0
+SAMPLE t=79000 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+tick 79 t=79038
+SAMPLE t=79500 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+TASK name=service priority=2 runtime_ms=5091 stack_free_words=239 state=0
+TASK name=journal priority=1 runtime_ms=35093 stack_free_words=31 state=1
+TASK name=IDLE priority=0 runtime_ms=29829 stack_free_words=59 state=1
+TASK name=sensors priority=3 runtime_ms=9517 stack_free_words=74 state=2
+OS t=79570 total_ms=79533 tick_hz=1000 ticks=79514 switches=331297 heap_total=4800 free=856 min_free=856 msp_used=640 lock_timeout=0 range_errors=0
+SAMPLE t=80000 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+tick 80 t=80038
+SAMPLE t=80500 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+TASK name=service priority=2 runtime_ms=5162 stack_free_words=239 state=0
+TASK name=journal priority=1 runtime_ms=35531 stack_free_words=31 state=1
+TASK name=IDLE priority=0 runtime_ms=30202 stack_free_words=59 state=1
+TASK name=sensors priority=3 runtime_ms=9636 stack_free_words=74 state=2
+OS t=80569 total_ms=80534 tick_hz=1000 ticks=80513 switches=335465 heap_total=4800 free=856 min_free=856 msp_used=640 lock_timeout=0 range_errors=0
+SAMPLE t=81000 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+tick 81 t=81038
+SAMPLE t=81500 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+TASK name=service priority=2 runtime_ms=5228 stack_free_words=239 state=0
+TASK name=journal priority=1 runtime_ms=35973 stack_free_words=31 state=1
+TASK name=IDLE priority=0 runtime_ms=30573 stack_free_words=59 state=1
+TASK name=sensors priority=3 runtime_ms=9757 stack_free_words=74 state=2
+OS t=81570 total_ms=81533 tick_hz=1000 ticks=81514 switches=339645 heap_total=4800 free=856 min_free=856 msp_used=640 lock_timeout=0 range_errors=0
+SAMPLE t=82000 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+tick 82 t=82038
+SAMPLE t=82500 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+TASK name=service priority=2 runtime_ms=5293 stack_free_words=239 state=0
+TASK name=journal priority=1 runtime_ms=36382 stack_free_words=31 state=1
+TASK name=IDLE priority=0 runtime_ms=30981 stack_free_words=59 state=1
+TASK name=sensors priority=3 runtime_ms=9875 stack_free_words=74 state=2
+OS t=82569 total_ms=82533 tick_hz=1000 ticks=82513 switches=343750 heap_total=4800 free=856 min_free=856 msp_used=640 lock_timeout=0 range_errors=0
+SAMPLE t=83000 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+tick 83 t=83038
+SAMPLE t=83500 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+TASK name=service priority=2 runtime_ms=5356 stack_free_words=239 state=0
+TASK name=journal priority=1 runtime_ms=36800 stack_free_words=31 state=1
+TASK name=IDLE priority=0 runtime_ms=31365 stack_free_words=59 state=1
+TASK name=sensors priority=3 runtime_ms=9993 stack_free_words=74 state=2
+OS t=83552 total_ms=83516 tick_hz=1000 ticks=83496 switches=347825 heap_total=4800 free=856 min_free=856 msp_used=640 lock_timeout=0 range_errors=0
+SAMPLE t=84000 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+tick 84 t=84038
+SAMPLE t=84500 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+TASK name=service priority=2 runtime_ms=5421 stack_free_words=239 state=0
+TASK name=journal priority=1 runtime_ms=37233 stack_free_words=31 state=1
+TASK name=IDLE priority=0 runtime_ms=31768 stack_free_words=59 state=1
+TASK name=sensors priority=3 runtime_ms=10118 stack_free_words=74 state=2
+OS t=84578 total_ms=84543 tick_hz=1000 ticks=84522 switches=352066 heap_total=4800 free=856 min_free=856 msp_used=640 lock_timeout=0 range_errors=0
+SAMPLE t=85000 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+tick 85 t=85038
+SAMPLE t=85500 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+TASK name=service priority=2 runtime_ms=5484 stack_free_words=239 state=0
+TASK name=journal priority=1 runtime_ms=37673 stack_free_words=31 state=1
+TASK name=IDLE priority=0 runtime_ms=32151 stack_free_words=59 state=1
+TASK name=sensors priority=3 runtime_ms=10239 stack_free_words=74 state=2
+OS t=85587 total_ms=85550 tick_hz=1000 ticks=85531 switches=356263 heap_total=4800 free=856 min_free=856 msp_used=640 lock_timeout=0 range_errors=0
+SAMPLE t=86000 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+tick 86 t=86038
+SAMPLE t=86500 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+TASK name=service priority=2 runtime_ms=5554 stack_free_words=239 state=0
+TASK name=journal priority=1 runtime_ms=38130 stack_free_words=31 state=1
+TASK name=IDLE priority=0 runtime_ms=32488 stack_free_words=59 state=1
+TASK name=sensors priority=3 runtime_ms=10359 stack_free_words=74 state=2
+OS t=86570 total_ms=86533 tick_hz=1000 ticks=86514 switches=360411 heap_total=4800 free=856 min_free=856 msp_used=640 lock_timeout=0 range_errors=0
+SAMPLE t=87000 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+tick 87 t=87038
+SAMPLE t=87500 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+TASK name=service priority=2 runtime_ms=5620 stack_free_words=239 state=0
+TASK name=journal priority=1 runtime_ms=38590 stack_free_words=31 state=1
+TASK name=IDLE priority=0 runtime_ms=32837 stack_free_words=59 state=1
+TASK name=sensors priority=3 runtime_ms=10477 stack_free_words=74 state=2
+OS t=87567 total_ms=87526 tick_hz=1000 ticks=87511 switches=364591 heap_total=4800 free=856 min_free=856 msp_used=640 lock_timeout=0 range_errors=0
+SAMPLE t=88000 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+tick 88 t=88038
+SAMPLE t=88500 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+TASK name=service priority=2 runtime_ms=5684 stack_free_words=239 state=0
+TASK name=journal priority=1 runtime_ms=38988 stack_free_words=31 state=1
+TASK name=IDLE priority=0 runtime_ms=33265 stack_free_words=59 state=1
+TASK name=sensors priority=3 runtime_ms=10594 stack_free_words=74 state=2
+OS t=88570 total_ms=88534 tick_hz=1000 ticks=88514 switches=368692 heap_total=4800 free=856 min_free=856 msp_used=640 lock_timeout=0 range_errors=0
+SAMPLE t=89000 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+tick 89 t=89038
+SAMPLE t=89500 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+TASK name=service priority=2 runtime_ms=5751 stack_free_words=239 state=0
+TASK name=journal priority=1 runtime_ms=39415 stack_free_words=31 state=1
+TASK name=IDLE priority=0 runtime_ms=33652 stack_free_words=59 state=1
+TASK name=sensors priority=3 runtime_ms=10713 stack_free_words=74 state=2
+OS t=89570 total_ms=89533 tick_hz=1000 ticks=89514 switches=372847 heap_total=4800 free=856 min_free=856 msp_used=640 lock_timeout=0 range_errors=0
+SAMPLE t=90000 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+tick 90 t=90038
+SAMPLE t=90500 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+TASK name=service priority=2 runtime_ms=5817 stack_free_words=239 state=0
+TASK name=journal priority=1 runtime_ms=39845 stack_free_words=31 state=1
+TASK name=IDLE priority=0 runtime_ms=34045 stack_free_words=59 state=1
+TASK name=sensors priority=3 runtime_ms=10832 stack_free_words=74 state=2
+OS t=90578 total_ms=90541 tick_hz=1000 ticks=90522 switches=377020 heap_total=4800 free=856 min_free=856 msp_used=640 lock_timeout=0 range_errors=0
+SAMPLE t=91000 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+tick 91 t=91038
+SAMPLE t=91500 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+TASK name=service priority=2 runtime_ms=5882 stack_free_words=239 state=0
+TASK name=journal priority=1 runtime_ms=40284 stack_free_words=31 state=1
+TASK name=IDLE priority=0 runtime_ms=34413 stack_free_words=59 state=1
+TASK name=sensors priority=3 runtime_ms=10952 stack_free_words=74 state=2
+OS t=91570 total_ms=91533 tick_hz=1000 ticks=91514 switches=381163 heap_total=4800 free=856 min_free=856 msp_used=640 lock_timeout=0 range_errors=0
+SAMPLE t=92000 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+tick 92 t=92038
+SAMPLE t=92500 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+TASK name=service priority=2 runtime_ms=5950 stack_free_words=239 state=0
+TASK name=journal priority=1 runtime_ms=40731 stack_free_words=31 state=1
+TASK name=IDLE priority=0 runtime_ms=34778 stack_free_words=59 state=1
+TASK name=sensors priority=3 runtime_ms=11072 stack_free_words=74 state=2
+OS t=92570 total_ms=92534 tick_hz=1000 ticks=92514 switches=385348 heap_total=4800 free=856 min_free=856 msp_used=640 lock_timeout=0 range_errors=0
+SAMPLE t=93000 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+tick 93 t=93038
+SAMPLE t=93500 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+TASK name=service priority=2 runtime_ms=6015 stack_free_words=239 state=0
+TASK name=journal priority=1 runtime_ms=41126 stack_free_words=31 state=1
+TASK name=IDLE priority=0 runtime_ms=35200 stack_free_words=59 state=1
+TASK name=sensors priority=3 runtime_ms=11190 stack_free_words=74 state=2
+OS t=93570 total_ms=93534 tick_hz=1000 ticks=93514 switches=389444 heap_total=4800 free=856 min_free=856 msp_used=640 lock_timeout=0 range_errors=0
+SAMPLE t=94000 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+tick 94 t=94038
+SAMPLE t=94500 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+TASK name=service priority=2 runtime_ms=6081 stack_free_words=239 state=0
+TASK name=journal priority=1 runtime_ms=41594 stack_free_words=31 state=1
+TASK name=IDLE priority=0 runtime_ms=35548 stack_free_words=59 state=1
+TASK name=sensors priority=3 runtime_ms=11308 stack_free_words=74 state=2
+OS t=94570 total_ms=94534 tick_hz=1000 ticks=94514 switches=393649 heap_total=4800 free=856 min_free=856 msp_used=640 lock_timeout=0 range_errors=0
+SAMPLE t=95000 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+tick 95 t=95038
+SAMPLE t=95500 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+TASK name=service priority=2 runtime_ms=6149 stack_free_words=239 state=0
+TASK name=journal priority=1 runtime_ms=42001 stack_free_words=31 state=1
+TASK name=IDLE priority=0 runtime_ms=35948 stack_free_words=59 state=1
+TASK name=sensors priority=3 runtime_ms=11426 stack_free_words=74 state=2
+OS t=95567 total_ms=95526 tick_hz=1000 ticks=95511 switches=397769 heap_total=4800 free=856 min_free=856 msp_used=640 lock_timeout=0 range_errors=0
+SAMPLE t=96000 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+tick 96 t=96038
+SAMPLE t=96500 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+TASK name=service priority=2 runtime_ms=6214 stack_free_words=239 state=0
+TASK name=journal priority=1 runtime_ms=42439 stack_free_words=31 state=1
+TASK name=IDLE priority=0 runtime_ms=36334 stack_free_words=59 state=1
+TASK name=sensors priority=3 runtime_ms=11544 stack_free_words=74 state=2
+OS t=96570 total_ms=96533 tick_hz=1000 ticks=96514 switches=401938 heap_total=4800 free=856 min_free=856 msp_used=640 lock_timeout=0 range_errors=0
+SAMPLE t=97000 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+tick 97 t=97038
+SAMPLE t=97500 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+TASK name=service priority=2 runtime_ms=6280 stack_free_words=239 state=0
+TASK name=journal priority=1 runtime_ms=42888 stack_free_words=31 state=1
+TASK name=IDLE priority=0 runtime_ms=36700 stack_free_words=59 state=1
+TASK name=sensors priority=3 runtime_ms=11663 stack_free_words=74 state=2
+OS t=97570 total_ms=97534 tick_hz=1000 ticks=97514 switches=406113 heap_total=4800 free=856 min_free=856 msp_used=640 lock_timeout=0 range_errors=0
+SAMPLE t=98000 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+tick 98 t=98038
+SAMPLE t=98500 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+TASK name=service priority=2 runtime_ms=6344 stack_free_words=239 state=0
+TASK name=journal priority=1 runtime_ms=43286 stack_free_words=31 state=1
+TASK name=IDLE priority=0 runtime_ms=37125 stack_free_words=59 state=1
+TASK name=sensors priority=3 runtime_ms=11784 stack_free_words=74 state=2
+OS t=98578 total_ms=98542 tick_hz=1000 ticks=98522 switches=410235 heap_total=4800 free=856 min_free=856 msp_used=640 lock_timeout=0 range_errors=0
+SAMPLE t=99000 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+tick 99 t=99038
+SAMPLE t=99500 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+TASK name=service priority=2 runtime_ms=6411 stack_free_words=239 state=0
+TASK name=journal priority=1 runtime_ms=43744 stack_free_words=31 state=1
+TASK name=IDLE priority=0 runtime_ms=37476 stack_free_words=59 state=1
+TASK name=sensors priority=3 runtime_ms=11900 stack_free_words=74 state=2
+OS t=99570 total_ms=99534 tick_hz=1000 ticks=99514 switches=414402 heap_total=4800 free=856 min_free=856 msp_used=640 lock_timeout=0 range_errors=0
+SAMPLE t=100000 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+tick 100 t=100038
+SAMPLE t=100500 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+TASK name=service priority=3 runtime_ms=6471 stack_free_words=239 state=0
+TASK name=journal priority=1 runtime_ms=44225 stack_free_words=31 state=1
+TASK name=IDLE priority=0 runtime_ms=37822 stack_free_words=59 state=1
+TASK name=sensors priority=3 runtime_ms=12023 stack_free_words=74 state=2
+OS t=100578 total_ms=100543 tick_hz=1000 ticks=100522 switches=418633 heap_total=4800 free=856 min_free=856 msp_used=640 lock_timeout=0 range_errors=0
+SAMPLE t=101000 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+tick 101 t=101038
+SAMPLE t=101500 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+TASK name=service priority=3 runtime_ms=6536 stack_free_words=239 state=0
+TASK name=journal priority=1 runtime_ms=44684 stack_free_words=31 state=1
+TASK name=IDLE priority=0 runtime_ms=38181 stack_free_words=59 state=1
+TASK name=sensors priority=3 runtime_ms=12140 stack_free_words=74 state=2
+OS t=101579 total_ms=101543 tick_hz=1000 ticks=101523 switches=422828 heap_total=4800 free=856 min_free=856 msp_used=640 lock_timeout=0 range_errors=0
+SAMPLE t=102000 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+tick 102 t=102038
+SAMPLE t=102500 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+TASK name=service priority=3 runtime_ms=6602 stack_free_words=239 state=0
+TASK name=journal priority=1 runtime_ms=45136 stack_free_words=31 state=1
+TASK name=IDLE priority=0 runtime_ms=38528 stack_free_words=59 state=1
+TASK name=sensors priority=3 runtime_ms=12257 stack_free_words=74 state=2
+OS t=102560 total_ms=102525 tick_hz=1000 ticks=102504 switches=426940 heap_total=4800 free=856 min_free=856 msp_used=640 lock_timeout=0 range_errors=0
+SAMPLE t=103000 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+tick 103 t=103038
+SAMPLE t=103500 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+TASK name=service priority=2 runtime_ms=6667 stack_free_words=239 state=0
+TASK name=journal priority=1 runtime_ms=45591 stack_free_words=31 state=1
+TASK name=IDLE priority=0 runtime_ms=38902 stack_free_words=59 state=1
+TASK name=sensors priority=3 runtime_ms=12380 stack_free_words=74 state=2
+OS t=103578 total_ms=103542 tick_hz=1000 ticks=103522 switches=431189 heap_total=4800 free=856 min_free=856 msp_used=640 lock_timeout=0 range_errors=0
+SAMPLE t=104000 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+tick 104 t=104038
+SAMPLE t=104500 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+TASK name=service priority=3 runtime_ms=6730 stack_free_words=239 state=0
+TASK name=journal priority=1 runtime_ms=46073 stack_free_words=31 state=1
+TASK name=IDLE priority=0 runtime_ms=39237 stack_free_words=59 state=1
+TASK name=sensors priority=3 runtime_ms=12500 stack_free_words=74 state=2
+OS t=104578 total_ms=104542 tick_hz=1000 ticks=104522 switches=435409 heap_total=4800 free=856 min_free=856 msp_used=640 lock_timeout=0 range_errors=0
+SAMPLE t=105000 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+tick 105 t=105038
+SAMPLE t=105500 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+TASK name=service priority=2 runtime_ms=6796 stack_free_words=239 state=0
+TASK name=journal priority=1 runtime_ms=46528 stack_free_words=31 state=1
+TASK name=IDLE priority=0 runtime_ms=39589 stack_free_words=59 state=1
+TASK name=sensors priority=3 runtime_ms=12619 stack_free_words=74 state=2
+OS t=105570 total_ms=105534 tick_hz=1000 ticks=105514 switches=439576 heap_total=4800 free=856 min_free=856 msp_used=640 lock_timeout=0 range_errors=0
+SAMPLE t=106000 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+tick 106 t=106038
+SAMPLE t=106500 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+TASK name=service priority=2 runtime_ms=6864 stack_free_words=239 state=0
+TASK name=journal priority=1 runtime_ms=47063 stack_free_words=31 state=1
+TASK name=IDLE priority=0 runtime_ms=39865 stack_free_words=59 state=1
+TASK name=sensors priority=3 runtime_ms=12739 stack_free_words=74 state=2
+OS t=106569 total_ms=106533 tick_hz=1000 ticks=106513 switches=443874 heap_total=4800 free=856 min_free=856 msp_used=640 lock_timeout=0 range_errors=0
+SAMPLE t=107000 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+tick 107 t=107038
+SAMPLE t=107500 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+TASK name=service priority=2 runtime_ms=6926 stack_free_words=239 state=0
+TASK name=journal priority=1 runtime_ms=47521 stack_free_words=31 state=1
+TASK name=IDLE priority=0 runtime_ms=40215 stack_free_words=59 state=1
+TASK name=sensors priority=3 runtime_ms=12857 stack_free_words=74 state=2
+OS t=107558 total_ms=107521 tick_hz=1000 ticks=107502 switches=448015 heap_total=4800 free=856 min_free=856 msp_used=640 lock_timeout=0 range_errors=0
+SAMPLE t=108000 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+tick 108 t=108038
+SAMPLE t=108500 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+TASK name=service priority=2 runtime_ms=6995 stack_free_words=239 state=0
+TASK name=journal priority=1 runtime_ms=47958 stack_free_words=31 state=1
+TASK name=IDLE priority=0 runtime_ms=40607 stack_free_words=59 state=1
+TASK name=sensors priority=3 runtime_ms=12979 stack_free_words=74 state=2
+OS t=108578 total_ms=108542 tick_hz=1000 ticks=108522 switches=452253 heap_total=4800 free=856 min_free=856 msp_used=640 lock_timeout=0 range_errors=0
+SAMPLE t=109000 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+tick 109 t=109038
+SAMPLE t=109500 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+TASK name=service priority=2 runtime_ms=7060 stack_free_words=239 state=0
+TASK name=journal priority=1 runtime_ms=48444 stack_free_words=31 state=1
+TASK name=IDLE priority=0 runtime_ms=40933 stack_free_words=59 state=1
+TASK name=sensors priority=3 runtime_ms=13103 stack_free_words=74 state=2
+OS t=109578 total_ms=109542 tick_hz=1000 ticks=109522 switches=456487 heap_total=4800 free=856 min_free=856 msp_used=640 lock_timeout=0 range_errors=0
+SAMPLE t=110000 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+tick 110 t=110038
+SAMPLE t=110500 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+TASK name=service priority=2 runtime_ms=7123 stack_free_words=239 state=0
+TASK name=journal priority=1 runtime_ms=48901 stack_free_words=31 state=1
+TASK name=IDLE priority=0 runtime_ms=41273 stack_free_words=59 state=1
+TASK name=sensors priority=3 runtime_ms=13222 stack_free_words=74 state=2
+OS t=110558 total_ms=110522 tick_hz=1000 ticks=110502 switches=460607 heap_total=4800 free=856 min_free=856 msp_used=640 lock_timeout=0 range_errors=0
+SAMPLE t=111000 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+tick 111 t=111038
+SAMPLE t=111500 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+TASK name=service priority=2 runtime_ms=7191 stack_free_words=239 state=0
+TASK name=journal priority=1 runtime_ms=49386 stack_free_words=31 state=1
+TASK name=IDLE priority=0 runtime_ms=41614 stack_free_words=59 state=1
+TASK name=sensors priority=3 runtime_ms=13341 stack_free_words=74 state=2
+OS t=111570 total_ms=111534 tick_hz=1000 ticks=111514 switches=464891 heap_total=4800 free=856 min_free=856 msp_used=640 lock_timeout=0 range_errors=0
+SAMPLE t=112000 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+tick 112 t=112038
+SAMPLE t=112500 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+TASK name=service priority=2 runtime_ms=7258 stack_free_words=239 state=0
+TASK name=journal priority=1 runtime_ms=49874 stack_free_words=31 state=1
+TASK name=IDLE priority=0 runtime_ms=41937 stack_free_words=59 state=1
+TASK name=sensors priority=3 runtime_ms=13463 stack_free_words=74 state=2
+OS t=112570 total_ms=112534 tick_hz=1000 ticks=112514 switches=469142 heap_total=4800 free=856 min_free=856 msp_used=640 lock_timeout=0 range_errors=0
+SAMPLE t=113000 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+tick 113 t=113038
+SAMPLE t=113500 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+TASK name=service priority=2 runtime_ms=7318 stack_free_words=239 state=0
+TASK name=journal priority=1 runtime_ms=50338 stack_free_words=31 state=1
+TASK name=IDLE priority=0 runtime_ms=42275 stack_free_words=59 state=1
+TASK name=sensors priority=3 runtime_ms=13587 stack_free_words=74 state=2
+OS t=113558 total_ms=113520 tick_hz=1000 ticks=113502 switches=473303 heap_total=4800 free=856 min_free=856 msp_used=640 lock_timeout=0 range_errors=0
+SAMPLE t=114000 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+tick 114 t=114038
+SAMPLE t=114500 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+TASK name=service priority=2 runtime_ms=7382 stack_free_words=239 state=0
+TASK name=journal priority=1 runtime_ms=50798 stack_free_words=31 state=1
+TASK name=IDLE priority=0 runtime_ms=42635 stack_free_words=59 state=1
+TASK name=sensors priority=3 runtime_ms=13708 stack_free_words=74 state=2
+OS t=114567 total_ms=114526 tick_hz=1000 ticks=114511 switches=477537 heap_total=4800 free=856 min_free=856 msp_used=640 lock_timeout=0 range_errors=0
+SAMPLE t=115000 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+tick 115 t=115038
+SAMPLE t=115500 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+TASK name=service priority=2 runtime_ms=7446 stack_free_words=239 state=0
+TASK name=journal priority=1 runtime_ms=51287 stack_free_words=31 state=1
+TASK name=IDLE priority=0 runtime_ms=42970 stack_free_words=59 state=1
+TASK name=sensors priority=3 runtime_ms=13828 stack_free_words=74 state=2
+OS t=115570 total_ms=115534 tick_hz=1000 ticks=115514 switches=481778 heap_total=4800 free=856 min_free=856 msp_used=640 lock_timeout=0 range_errors=0
+SAMPLE t=116000 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+tick 116 t=116038
+SAMPLE t=116500 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+TASK name=service priority=3 runtime_ms=7512 stack_free_words=239 state=0
+TASK name=journal priority=1 runtime_ms=51740 stack_free_words=31 state=1
+TASK name=IDLE priority=0 runtime_ms=43334 stack_free_words=59 state=1
+TASK name=sensors priority=3 runtime_ms=13946 stack_free_words=74 state=2
+OS t=116570 total_ms=116534 tick_hz=1000 ticks=116514 switches=485965 heap_total=4800 free=856 min_free=856 msp_used=640 lock_timeout=0 range_errors=0
+SAMPLE t=117000 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+tick 117 t=117038
+SAMPLE t=117500 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+TASK name=service priority=2 runtime_ms=7578 stack_free_words=239 state=0
+TASK name=journal priority=1 runtime_ms=52248 stack_free_words=31 state=1
+TASK name=IDLE priority=0 runtime_ms=43626 stack_free_words=59 state=1
+TASK name=sensors priority=3 runtime_ms=14067 stack_free_words=74 state=2
+OS t=117558 total_ms=117522 tick_hz=1000 ticks=117502 switches=490190 heap_total=4800 free=856 min_free=856 msp_used=640 lock_timeout=0 range_errors=0
+SAMPLE t=118000 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+tick 118 t=118038
+SAMPLE t=118500 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+TASK name=service priority=2 runtime_ms=7642 stack_free_words=239 state=0
+TASK name=journal priority=1 runtime_ms=52721 stack_free_words=31 state=1
+TASK name=IDLE priority=0 runtime_ms=43982 stack_free_words=59 state=1
+TASK name=sensors priority=3 runtime_ms=14187 stack_free_words=74 state=2
+OS t=118569 total_ms=118534 tick_hz=1000 ticks=118513 switches=494440 heap_total=4800 free=856 min_free=856 msp_used=640 lock_timeout=0 range_errors=0
+SAMPLE t=119000 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+tick 119 t=119038
+SAMPLE t=119500 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+TASK name=service priority=2 runtime_ms=7706 stack_free_words=239 state=0
+TASK name=journal priority=1 runtime_ms=53197 stack_free_words=31 state=1
+TASK name=IDLE priority=0 runtime_ms=44307 stack_free_words=59 state=1
+TASK name=sensors priority=3 runtime_ms=14308 stack_free_words=74 state=2
+OS t=119558 total_ms=119520 tick_hz=1000 ticks=119502 switches=498620 heap_total=4800 free=856 min_free=856 msp_used=640 lock_timeout=0 range_errors=0
+SAMPLE t=120000 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+tick 120 t=120038
+SAMPLE t=120500 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+TASK name=service priority=2 runtime_ms=7774 stack_free_words=239 state=0
+TASK name=journal priority=1 runtime_ms=53674 stack_free_words=31 state=1
+TASK name=IDLE priority=0 runtime_ms=44662 stack_free_words=59 state=1
+TASK name=sensors priority=3 runtime_ms=14430 stack_free_words=74 state=2
+OS t=120578 total_ms=120543 tick_hz=1000 ticks=120522 switches=502910 heap_total=4800 free=856 min_free=856 msp_used=640 lock_timeout=0 range_errors=0
+SAMPLE t=121000 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+tick 121 t=121038
+SAMPLE t=121500 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+TASK name=service priority=2 runtime_ms=7839 stack_free_words=239 state=0
+TASK name=journal priority=1 runtime_ms=54134 stack_free_words=31 state=1
+TASK name=IDLE priority=0 runtime_ms=45019 stack_free_words=59 state=1
+TASK name=sensors priority=3 runtime_ms=14548 stack_free_words=74 state=2
+OS t=121578 total_ms=121543 tick_hz=1000 ticks=121522 switches=507101 heap_total=4800 free=856 min_free=856 msp_used=640 lock_timeout=0 range_errors=0
+SAMPLE t=122000 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+tick 122 t=122038
+SAMPLE t=122500 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+TASK name=service priority=2 runtime_ms=7903 stack_free_words=239 state=0
+TASK name=journal priority=1 runtime_ms=54623 stack_free_words=31 state=1
+TASK name=IDLE priority=0 runtime_ms=45336 stack_free_words=59 state=1
+TASK name=sensors priority=3 runtime_ms=14669 stack_free_words=74 state=2
+OS t=122570 total_ms=122534 tick_hz=1000 ticks=122514 switches=511321 heap_total=4800 free=856 min_free=856 msp_used=640 lock_timeout=0 range_errors=0
+SAMPLE t=123000 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+tick 123 t=123038
+SAMPLE t=123500 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+TASK name=service priority=2 runtime_ms=7968 stack_free_words=239 state=0
+TASK name=journal priority=1 runtime_ms=55088 stack_free_words=31 state=1
+TASK name=IDLE priority=0 runtime_ms=45690 stack_free_words=59 state=1
+TASK name=sensors priority=3 runtime_ms=14786 stack_free_words=74 state=2
+OS t=123569 total_ms=123534 tick_hz=1000 ticks=123513 switches=515518 heap_total=4800 free=856 min_free=856 msp_used=640 lock_timeout=0 range_errors=0
+SAMPLE t=124000 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+tick 124 t=124038
+SAMPLE t=124500 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+TASK name=service priority=2 runtime_ms=8030 stack_free_words=239 state=0
+TASK name=journal priority=1 runtime_ms=55556 stack_free_words=31 state=1
+TASK name=IDLE priority=0 runtime_ms=46025 stack_free_words=59 state=1
+TASK name=sensors priority=3 runtime_ms=14907 stack_free_words=74 state=2
+OS t=124558 total_ms=124520 tick_hz=1000 ticks=124502 switches=519684 heap_total=4800 free=856 min_free=856 msp_used=640 lock_timeout=0 range_errors=0
+SAMPLE t=125000 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+tick 125 t=125038
+SAMPLE t=125500 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+TASK name=service priority=2 runtime_ms=8098 stack_free_words=239 state=0
+TASK name=journal priority=1 runtime_ms=56044 stack_free_words=31 state=1
+TASK name=IDLE priority=0 runtime_ms=46379 stack_free_words=59 state=1
+TASK name=sensors priority=3 runtime_ms=15028 stack_free_words=74 state=2
+OS t=125587 total_ms=125552 tick_hz=1000 ticks=125531 switches=524023 heap_total=4800 free=856 min_free=856 msp_used=640 lock_timeout=0 range_errors=0
+SAMPLE t=126000 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+tick 126 t=126038
+SAMPLE t=126500 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+TASK name=service priority=2 runtime_ms=8161 stack_free_words=239 state=0
+TASK name=journal priority=1 runtime_ms=56506 stack_free_words=31 state=1
+TASK name=IDLE priority=0 runtime_ms=46720 stack_free_words=59 state=1
+TASK name=sensors priority=3 runtime_ms=15145 stack_free_words=74 state=2
+OS t=126571 total_ms=126535 tick_hz=1000 ticks=126515 switches=528164 heap_total=4800 free=856 min_free=856 msp_used=640 lock_timeout=0 range_errors=0
+SAMPLE t=127000 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+tick 127 t=127038
+SAMPLE t=127500 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+TASK name=service priority=2 runtime_ms=8228 stack_free_words=239 state=0
+TASK name=journal priority=1 runtime_ms=57017 stack_free_words=31 state=1
+TASK name=IDLE priority=0 runtime_ms=47007 stack_free_words=59 state=1
+TASK name=sensors priority=3 runtime_ms=15267 stack_free_words=74 state=2
+OS t=127558 total_ms=127522 tick_hz=1000 ticks=127502 switches=532387 heap_total=4800 free=856 min_free=856 msp_used=640 lock_timeout=0 range_errors=0
+SAMPLE t=128000 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+tick 128 t=128038
+SAMPLE t=128500 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+TASK name=service priority=2 runtime_ms=8294 stack_free_words=239 state=0
+TASK name=journal priority=1 runtime_ms=57451 stack_free_words=31 state=1
+TASK name=IDLE priority=0 runtime_ms=47400 stack_free_words=59 state=1
+TASK name=sensors priority=3 runtime_ms=15387 stack_free_words=74 state=2
+OS t=128570 total_ms=128534 tick_hz=1000 ticks=128514 switches=536596 heap_total=4800 free=856 min_free=856 msp_used=640 lock_timeout=0 range_errors=0
+SAMPLE t=129000 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+tick 129 t=129038
+SAMPLE t=129500 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+TASK name=service priority=2 runtime_ms=8358 stack_free_words=239 state=0
+TASK name=journal priority=1 runtime_ms=57928 stack_free_words=31 state=1
+TASK name=IDLE priority=0 runtime_ms=47738 stack_free_words=59 state=1
+TASK name=sensors priority=3 runtime_ms=15508 stack_free_words=74 state=2
+OS t=129569 total_ms=129534 tick_hz=1000 ticks=129513 switches=540811 heap_total=4800 free=856 min_free=856 msp_used=640 lock_timeout=0 range_errors=0
+SAMPLE t=130000 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+tick 130 t=130038
+SAMPLE t=130500 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+TASK name=service priority=2 runtime_ms=8420 stack_free_words=239 state=0
+TASK name=journal priority=1 runtime_ms=58407 stack_free_words=31 state=1
+TASK name=IDLE priority=0 runtime_ms=48077 stack_free_words=59 state=1
+TASK name=sensors priority=3 runtime_ms=15628 stack_free_words=74 state=2
+OS t=130571 total_ms=130535 tick_hz=1000 ticks=130515 switches=545043 heap_total=4800 free=856 min_free=856 msp_used=640 lock_timeout=0 range_errors=0
+SAMPLE t=131000 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+tick 131 t=131038
+SAMPLE t=131500 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+TASK name=service priority=2 runtime_ms=8488 stack_free_words=239 state=0
+TASK name=journal priority=1 runtime_ms=58860 stack_free_words=31 state=1
+TASK name=IDLE priority=0 runtime_ms=48430 stack_free_words=59 state=1
+TASK name=sensors priority=3 runtime_ms=15746 stack_free_words=74 state=2
+OS t=131567 total_ms=131527 tick_hz=1000 ticks=131511 switches=549219 heap_total=4800 free=856 min_free=856 msp_used=640 lock_timeout=0 range_errors=0
+SAMPLE t=132000 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+tick 132 t=132038
+SAMPLE t=132500 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+TASK name=service priority=3 runtime_ms=8558 stack_free_words=239 state=0
+TASK name=journal priority=1 runtime_ms=59387 stack_free_words=31 state=1
+TASK name=IDLE priority=0 runtime_ms=48717 stack_free_words=59 state=1
+TASK name=sensors priority=3 runtime_ms=15871 stack_free_words=74 state=2
+OS t=132572 total_ms=132535 tick_hz=1000 ticks=132516 switches=553542 heap_total=4800 free=856 min_free=856 msp_used=640 lock_timeout=0 range_errors=0
+SAMPLE t=133000 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+tick 133 t=133038
+SAMPLE t=133500 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+TASK name=service priority=3 runtime_ms=8623 stack_free_words=239 state=0
+TASK name=journal priority=1 runtime_ms=59845 stack_free_words=31 state=1
+TASK name=IDLE priority=0 runtime_ms=49065 stack_free_words=59 state=1
+TASK name=sensors priority=3 runtime_ms=15991 stack_free_words=74 state=2
+OS t=133567 total_ms=133526 tick_hz=1000 ticks=133511 switches=557718 heap_total=4800 free=856 min_free=856 msp_used=640 lock_timeout=0 range_errors=0
+SAMPLE t=134000 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+tick 134 t=134038
+SAMPLE t=134500 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+TASK name=service priority=3 runtime_ms=8689 stack_free_words=239 state=0
+TASK name=journal priority=1 runtime_ms=60330 stack_free_words=31 state=1
+TASK name=IDLE priority=0 runtime_ms=49409 stack_free_words=59 state=1
+TASK name=sensors priority=3 runtime_ms=16113 stack_free_words=74 state=2
+OS t=134579 total_ms=134543 tick_hz=1000 ticks=134523 switches=561979 heap_total=4800 free=856 min_free=856 msp_used=640 lock_timeout=0 range_errors=0
+SAMPLE t=135000 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+tick 135 t=135038
+SAMPLE t=135500 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+TASK name=service priority=2 runtime_ms=8749 stack_free_words=239 state=0
+TASK name=journal priority=1 runtime_ms=60775 stack_free_words=31 state=1
+TASK name=IDLE priority=0 runtime_ms=49777 stack_free_words=59 state=1
+TASK name=sensors priority=3 runtime_ms=16232 stack_free_words=74 state=2
+OS t=135572 total_ms=135536 tick_hz=1000 ticks=135516 switches=566132 heap_total=4800 free=856 min_free=856 msp_used=640 lock_timeout=0 range_errors=0
+SAMPLE t=136000 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+tick 136 t=136038
+SAMPLE t=136500 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+TASK name=service priority=2 runtime_ms=8816 stack_free_words=239 state=0
+TASK name=journal priority=1 runtime_ms=61239 stack_free_words=31 state=1
+TASK name=IDLE priority=0 runtime_ms=50126 stack_free_words=59 state=1
+TASK name=sensors priority=3 runtime_ms=16352 stack_free_words=74 state=2
+OS t=136571 total_ms=136535 tick_hz=1000 ticks=136515 switches=570337 heap_total=4800 free=856 min_free=856 msp_used=640 lock_timeout=0 range_errors=0
+SAMPLE t=137000 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+tick 137 t=137038
+SAMPLE t=137500 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+TASK name=service priority=2 runtime_ms=8881 stack_free_words=239 state=0
+TASK name=journal priority=1 runtime_ms=61728 stack_free_words=31 state=1
+TASK name=IDLE priority=0 runtime_ms=50453 stack_free_words=59 state=1
+TASK name=sensors priority=3 runtime_ms=16479 stack_free_words=74 state=2
+OS t=137580 total_ms=137544 tick_hz=1000 ticks=137524 switches=574614 heap_total=4800 free=856 min_free=856 msp_used=640 lock_timeout=0 range_errors=0
+SAMPLE t=138000 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+tick 138 t=138038
+SAMPLE t=138500 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+TASK name=service priority=2 runtime_ms=8946 stack_free_words=239 state=0
+TASK name=journal priority=1 runtime_ms=62164 stack_free_words=31 state=1
+TASK name=IDLE priority=0 runtime_ms=50827 stack_free_words=59 state=1
+TASK name=sensors priority=3 runtime_ms=16596 stack_free_words=74 state=2
+OS t=138572 total_ms=138535 tick_hz=1000 ticks=138516 switches=578755 heap_total=4800 free=856 min_free=856 msp_used=640 lock_timeout=0 range_errors=0
+SAMPLE t=139000 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+tick 139 t=139038
+SAMPLE t=139500 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+TASK name=service priority=2 runtime_ms=9011 stack_free_words=239 state=0
+TASK name=journal priority=1 runtime_ms=62619 stack_free_words=31 state=1
+TASK name=IDLE priority=0 runtime_ms=51171 stack_free_words=59 state=1
+TASK name=sensors priority=3 runtime_ms=16717 stack_free_words=74 state=2
+OS t=139558 total_ms=139520 tick_hz=1000 ticks=139502 switches=582890 heap_total=4800 free=856 min_free=856 msp_used=640 lock_timeout=0 range_errors=0
+SAMPLE t=140000 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+tick 140 t=140038
+SAMPLE t=140500 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+TASK name=service priority=2 runtime_ms=9073 stack_free_words=239 state=0
+TASK name=journal priority=1 runtime_ms=63084 stack_free_words=31 state=1
+TASK name=IDLE priority=0 runtime_ms=51537 stack_free_words=59 state=1
+TASK name=sensors priority=3 runtime_ms=16838 stack_free_words=74 state=2
+OS t=140569 total_ms=140534 tick_hz=1000 ticks=140513 switches=587129 heap_total=4800 free=856 min_free=856 msp_used=640 lock_timeout=0 range_errors=0
+SAMPLE t=141000 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+tick 141 t=141038
+SAMPLE t=141500 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+TASK name=service priority=2 runtime_ms=9139 stack_free_words=239 state=0
+TASK name=journal priority=1 runtime_ms=63544 stack_free_words=31 state=1
+TASK name=IDLE priority=0 runtime_ms=51893 stack_free_words=59 state=1
+TASK name=sensors priority=3 runtime_ms=16956 stack_free_words=74 state=2
+OS t=141571 total_ms=141535 tick_hz=1000 ticks=141515 switches=591338 heap_total=4800 free=856 min_free=856 msp_used=640 lock_timeout=0 range_errors=0
+SAMPLE t=142000 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+tick 142 t=142038
+SAMPLE t=142500 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+TASK name=service priority=2 runtime_ms=9207 stack_free_words=239 state=0
+TASK name=journal priority=1 runtime_ms=63995 stack_free_words=31 state=1
+TASK name=IDLE priority=0 runtime_ms=52248 stack_free_words=59 state=1
+TASK name=sensors priority=3 runtime_ms=17074 stack_free_words=74 state=2
+OS t=142567 total_ms=142527 tick_hz=1000 ticks=142511 switches=595514 heap_total=4800 free=856 min_free=856 msp_used=640 lock_timeout=0 range_errors=0
+SAMPLE t=143000 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+tick 143 t=143038
+SAMPLE t=143500 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+TASK name=service priority=2 runtime_ms=9271 stack_free_words=239 state=0
+TASK name=journal priority=1 runtime_ms=64461 stack_free_words=31 state=1
+TASK name=IDLE priority=0 runtime_ms=52591 stack_free_words=59 state=1
+TASK name=sensors priority=3 runtime_ms=17195 stack_free_words=74 state=2
+OS t=143558 total_ms=143520 tick_hz=1000 ticks=143502 switches=599674 heap_total=4800 free=856 min_free=856 msp_used=640 lock_timeout=0 range_errors=0
+SAMPLE t=144000 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+tick 144 t=144038
+SAMPLE t=144500 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+TASK name=service priority=2 runtime_ms=9333 stack_free_words=239 state=0
+TASK name=journal priority=1 runtime_ms=64902 stack_free_words=31 state=1
+TASK name=IDLE priority=0 runtime_ms=52965 stack_free_words=59 state=1
+TASK name=sensors priority=3 runtime_ms=17318 stack_free_words=74 state=2
+OS t=144558 total_ms=144520 tick_hz=1000 ticks=144502 switches=603839 heap_total=4800 free=856 min_free=856 msp_used=640 lock_timeout=0 range_errors=0
+SAMPLE t=145000 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+tick 145 t=145038
+SAMPLE t=145500 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+TASK name=service priority=3 runtime_ms=9398 stack_free_words=239 state=0
+TASK name=journal priority=1 runtime_ms=65391 stack_free_words=31 state=1
+TASK name=IDLE priority=0 runtime_ms=53311 stack_free_words=59 state=1
+TASK name=sensors priority=3 runtime_ms=17442 stack_free_words=74 state=2
+OS t=145580 total_ms=145544 tick_hz=1000 ticks=145524 switches=608147 heap_total=4800 free=856 min_free=856 msp_used=640 lock_timeout=0 range_errors=0
+SAMPLE t=146000 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+tick 146 t=146038
+SAMPLE t=146500 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+TASK name=service priority=2 runtime_ms=9460 stack_free_words=239 state=0
+TASK name=journal priority=1 runtime_ms=65856 stack_free_words=31 state=1
+TASK name=IDLE priority=0 runtime_ms=53658 stack_free_words=59 state=1
+TASK name=sensors priority=3 runtime_ms=17559 stack_free_words=74 state=2
+OS t=146572 total_ms=146535 tick_hz=1000 ticks=146516 switches=612323 heap_total=4800 free=856 min_free=856 msp_used=640 lock_timeout=0 range_errors=0
+SAMPLE t=147000 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+tick 147 t=147038
+SAMPLE t=147500 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+TASK name=service priority=2 runtime_ms=9524 stack_free_words=239 state=0
+TASK name=journal priority=1 runtime_ms=66321 stack_free_words=31 state=1
+TASK name=IDLE priority=0 runtime_ms=54006 stack_free_words=59 state=1
+TASK name=sensors priority=3 runtime_ms=17682 stack_free_words=74 state=2
+OS t=147572 total_ms=147536 tick_hz=1000 ticks=147516 switches=616529 heap_total=4800 free=856 min_free=856 msp_used=640 lock_timeout=0 range_errors=0
+SAMPLE t=148000 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+tick 148 t=148038
+SAMPLE t=148500 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+TASK name=service priority=2 runtime_ms=9590 stack_free_words=239 state=0
+TASK name=journal priority=1 runtime_ms=66787 stack_free_words=31 state=1
+TASK name=IDLE priority=0 runtime_ms=54338 stack_free_words=59 state=1
+TASK name=sensors priority=3 runtime_ms=17803 stack_free_words=74 state=2
+OS t=148558 total_ms=148520 tick_hz=1000 ticks=148502 switches=620689 heap_total=4800 free=856 min_free=856 msp_used=640 lock_timeout=0 range_errors=0
+SAMPLE t=149000 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+tick 149 t=149038
+SAMPLE t=149500 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+TASK name=service priority=2 runtime_ms=9653 stack_free_words=239 state=0
+TASK name=journal priority=1 runtime_ms=67281 stack_free_words=31 state=1
+TASK name=IDLE priority=0 runtime_ms=54678 stack_free_words=59 state=1
+TASK name=sensors priority=3 runtime_ms=17929 stack_free_words=74 state=2
+OS t=149580 total_ms=149544 tick_hz=1000 ticks=149524 switches=625007 heap_total=4800 free=856 min_free=856 msp_used=640 lock_timeout=0 range_errors=0
+SAMPLE t=150000 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+tick 150 t=150038
+SAMPLE t=150500 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+TASK name=service priority=2 runtime_ms=9718 stack_free_words=239 state=0
+TASK name=journal priority=1 runtime_ms=67722 stack_free_words=31 state=1
+TASK name=IDLE priority=0 runtime_ms=55037 stack_free_words=59 state=1
+TASK name=sensors priority=3 runtime_ms=18047 stack_free_words=74 state=2
+OS t=150567 total_ms=150526 tick_hz=1000 ticks=150511 switches=629143 heap_total=4800 free=856 min_free=856 msp_used=640 lock_timeout=0 range_errors=0
+SAMPLE t=151000 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+tick 151 t=151038
+SAMPLE t=151500 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+TASK name=service priority=2 runtime_ms=9787 stack_free_words=239 state=0
+TASK name=journal priority=1 runtime_ms=68202 stack_free_words=31 state=1
+TASK name=IDLE priority=0 runtime_ms=55378 stack_free_words=59 state=1
+TASK name=sensors priority=3 runtime_ms=18166 stack_free_words=74 state=2
+OS t=151572 total_ms=151535 tick_hz=1000 ticks=151516 switches=633388 heap_total=4800 free=856 min_free=856 msp_used=640 lock_timeout=0 range_errors=0
+SAMPLE t=152000 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+tick 152 t=152038
+SAMPLE t=152500 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+TASK name=service priority=2 runtime_ms=9851 stack_free_words=239 state=0
+TASK name=journal priority=1 runtime_ms=68673 stack_free_words=31 state=1
+TASK name=IDLE priority=0 runtime_ms=55713 stack_free_words=59 state=1
+TASK name=sensors priority=3 runtime_ms=18288 stack_free_words=74 state=2
+OS t=152567 total_ms=152528 tick_hz=1000 ticks=152511 switches=637583 heap_total=4800 free=856 min_free=856 msp_used=640 lock_timeout=0 range_errors=0
+SAMPLE t=153000 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+tick 153 t=153038
+SAMPLE t=153500 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+TASK name=service priority=2 runtime_ms=9914 stack_free_words=239 state=0
+TASK name=journal priority=1 runtime_ms=69163 stack_free_words=31 state=1
+TASK name=IDLE priority=0 runtime_ms=56028 stack_free_words=59 state=1
+TASK name=sensors priority=3 runtime_ms=18413 stack_free_words=74 state=2
+OS t=153558 total_ms=153520 tick_hz=1000 ticks=153502 switches=641791 heap_total=4800 free=856 min_free=856 msp_used=640 lock_timeout=0 range_errors=0
+SAMPLE t=154000 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+tick 154 t=154038
+SAMPLE t=154500 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+TASK name=service priority=2 runtime_ms=9977 stack_free_words=239 state=0
+TASK name=journal priority=1 runtime_ms=69639 stack_free_words=31 state=1
+TASK name=IDLE priority=0 runtime_ms=56386 stack_free_words=59 state=1
+TASK name=sensors priority=3 runtime_ms=18531 stack_free_words=74 state=2
+OS t=154572 total_ms=154535 tick_hz=1000 ticks=154516 switches=646059 heap_total=4800 free=856 min_free=856 msp_used=640 lock_timeout=0 range_errors=0
+SAMPLE t=155000 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+tick 155 t=155038
+SAMPLE t=155500 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+TASK name=service priority=2 runtime_ms=10041 stack_free_words=239 state=0
+TASK name=journal priority=1 runtime_ms=70107 stack_free_words=31 state=1
+TASK name=IDLE priority=0 runtime_ms=56734 stack_free_words=59 state=1
+TASK name=sensors priority=3 runtime_ms=18651 stack_free_words=74 state=2
+OS t=155572 total_ms=155535 tick_hz=1000 ticks=155516 switches=650261 heap_total=4800 free=856 min_free=856 msp_used=640 lock_timeout=0 range_errors=0
+SAMPLE t=156000 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+tick 156 t=156038
+SAMPLE t=156500 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+TASK name=service priority=2 runtime_ms=10103 stack_free_words=239 state=0
+TASK name=journal priority=1 runtime_ms=70562 stack_free_words=31 state=1
+TASK name=IDLE priority=0 runtime_ms=57097 stack_free_words=59 state=1
+TASK name=sensors priority=3 runtime_ms=18778 stack_free_words=74 state=2
+OS t=156578 total_ms=156543 tick_hz=1000 ticks=156522 switches=654464 heap_total=4800 free=856 min_free=856 msp_used=640 lock_timeout=0 range_errors=0
+SAMPLE t=157000 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+tick 157 t=157038
+SAMPLE t=157500 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+TASK name=service priority=2 runtime_ms=10169 stack_free_words=239 state=0
+TASK name=journal priority=1 runtime_ms=71039 stack_free_words=31 state=1
+TASK name=IDLE priority=0 runtime_ms=57436 stack_free_words=59 state=1
+TASK name=sensors priority=3 runtime_ms=18897 stack_free_words=74 state=2
+OS t=157579 total_ms=157544 tick_hz=1000 ticks=157523 switches=658684 heap_total=4800 free=856 min_free=856 msp_used=640 lock_timeout=0 range_errors=0
+SAMPLE t=158000 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+tick 158 t=158038
+SAMPLE t=158500 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+TASK name=service priority=3 runtime_ms=10233 stack_free_words=239 state=0
+TASK name=journal priority=1 runtime_ms=71493 stack_free_words=31 state=1
+TASK name=IDLE priority=0 runtime_ms=57784 stack_free_words=59 state=1
+TASK name=sensors priority=3 runtime_ms=19016 stack_free_words=74 state=2
+OS t=158567 total_ms=158528 tick_hz=1000 ticks=158511 switches=662830 heap_total=4800 free=856 min_free=856 msp_used=640 lock_timeout=0 range_errors=0
+SAMPLE t=159000 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+tick 159 t=159038
+SAMPLE t=159500 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+TASK name=service priority=2 runtime_ms=10303 stack_free_words=239 state=0
+TASK name=journal priority=1 runtime_ms=71963 stack_free_words=31 state=1
+TASK name=IDLE priority=0 runtime_ms=58132 stack_free_words=59 state=1
+TASK name=sensors priority=3 runtime_ms=19135 stack_free_words=74 state=2
+OS t=159572 total_ms=159535 tick_hz=1000 ticks=159516 switches=667068 heap_total=4800 free=856 min_free=856 msp_used=640 lock_timeout=0 range_errors=0
+SAMPLE t=160000 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+tick 160 t=160038
+SAMPLE t=160500 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+TASK name=service priority=2 runtime_ms=10364 stack_free_words=239 state=0
+TASK name=journal priority=1 runtime_ms=72404 stack_free_words=31 state=1
+TASK name=IDLE priority=0 runtime_ms=58492 stack_free_words=59 state=1
+TASK name=sensors priority=3 runtime_ms=19258 stack_free_words=74 state=2
+OS t=160558 total_ms=160520 tick_hz=1000 ticks=160502 switches=671181 heap_total=4800 free=856 min_free=856 msp_used=640 lock_timeout=0 range_errors=0
+SAMPLE t=161000 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+tick 161 t=161038
+SAMPLE t=161500 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+TASK name=service priority=2 runtime_ms=10425 stack_free_words=239 state=0
+TASK name=journal priority=1 runtime_ms=72832 stack_free_words=31 state=1
+TASK name=IDLE priority=0 runtime_ms=58884 stack_free_words=59 state=1
+TASK name=sensors priority=3 runtime_ms=19377 stack_free_words=74 state=2
+OS t=161558 total_ms=161520 tick_hz=1000 ticks=161502 switches=675319 heap_total=4800 free=856 min_free=856 msp_used=640 lock_timeout=0 range_errors=0
+SAMPLE t=162000 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+tick 162 t=162038
+SAMPLE t=162500 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+TASK name=service priority=2 runtime_ms=10490 stack_free_words=239 state=0
+TASK name=journal priority=1 runtime_ms=73281 stack_free_words=31 state=1
+TASK name=IDLE priority=0 runtime_ms=59268 stack_free_words=59 state=1
+TASK name=sensors priority=3 runtime_ms=19494 stack_free_words=74 state=2
+OS t=162571 total_ms=162535 tick_hz=1000 ticks=162515 switches=679545 heap_total=4800 free=856 min_free=856 msp_used=640 lock_timeout=0 range_errors=0
+SAMPLE t=163000 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+tick 163 t=163038
+SAMPLE t=163500 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+TASK name=service priority=2 runtime_ms=10554 stack_free_words=239 state=0
+TASK name=journal priority=1 runtime_ms=73708 stack_free_words=31 state=1
+TASK name=IDLE priority=0 runtime_ms=59647 stack_free_words=59 state=1
+TASK name=sensors priority=3 runtime_ms=19615 stack_free_words=74 state=2
+OS t=163567 total_ms=163527 tick_hz=1000 ticks=163511 switches=683692 heap_total=4800 free=856 min_free=856 msp_used=640 lock_timeout=0 range_errors=0
+SAMPLE t=164000 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+tick 164 t=164038
+SAMPLE t=164500 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+TASK name=service priority=2 runtime_ms=10621 stack_free_words=239 state=0
+TASK name=journal priority=1 runtime_ms=74207 stack_free_words=31 state=1
+TASK name=IDLE priority=0 runtime_ms=59966 stack_free_words=59 state=1
+TASK name=sensors priority=3 runtime_ms=19739 stack_free_words=74 state=2
+OS t=164572 total_ms=164536 tick_hz=1000 ticks=164516 switches=687972 heap_total=4800 free=856 min_free=856 msp_used=640 lock_timeout=0 range_errors=0
+SAMPLE t=165000 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+tick 165 t=165038
+SAMPLE t=165500 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+TASK name=service priority=3 runtime_ms=10689 stack_free_words=239 state=0
+TASK name=journal priority=1 runtime_ms=74709 stack_free_words=31 state=1
+TASK name=IDLE priority=0 runtime_ms=60275 stack_free_words=59 state=1
+TASK name=sensors priority=3 runtime_ms=19861 stack_free_words=74 state=2
+OS t=165572 total_ms=165536 tick_hz=1000 ticks=165516 switches=692236 heap_total=4800 free=856 min_free=856 msp_used=640 lock_timeout=0 range_errors=0
+SAMPLE t=166000 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+tick 166 t=166038
+SAMPLE t=166500 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+TASK name=service priority=3 runtime_ms=10752 stack_free_words=239 state=0
+TASK name=journal priority=1 runtime_ms=75186 stack_free_words=31 state=1
+TASK name=IDLE priority=0 runtime_ms=60619 stack_free_words=59 state=1
+TASK name=sensors priority=3 runtime_ms=19985 stack_free_words=74 state=2
+OS t=166580 total_ms=166544 tick_hz=1000 ticks=166524 switches=696470 heap_total=4800 free=856 min_free=856 msp_used=640 lock_timeout=0 range_errors=0
+SAMPLE t=167000 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+tick 167 t=167038
+SAMPLE t=167500 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+TASK name=service priority=2 runtime_ms=10814 stack_free_words=239 state=0
+TASK name=journal priority=1 runtime_ms=75640 stack_free_words=31 state=1
+TASK name=IDLE priority=0 runtime_ms=60968 stack_free_words=59 state=1
+TASK name=sensors priority=3 runtime_ms=20104 stack_free_words=74 state=2
+OS t=167567 total_ms=167528 tick_hz=1000 ticks=167511 switches=700622 heap_total=4800 free=856 min_free=856 msp_used=640 lock_timeout=0 range_errors=0
+SAMPLE t=168000 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+tick 168 t=168038
+SAMPLE t=168500 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+TASK name=service priority=2 runtime_ms=10877 stack_free_words=239 state=0
+TASK name=journal priority=1 runtime_ms=76141 stack_free_words=31 state=1
+TASK name=IDLE priority=0 runtime_ms=61287 stack_free_words=59 state=1
+TASK name=sensors priority=3 runtime_ms=20228 stack_free_words=74 state=2
+OS t=168571 total_ms=168535 tick_hz=1000 ticks=168515 switches=704886 heap_total=4800 free=856 min_free=856 msp_used=640 lock_timeout=0 range_errors=0
+SAMPLE t=169000 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+tick 169 t=169038
+SAMPLE t=169500 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+TASK name=service priority=3 runtime_ms=10941 stack_free_words=239 state=0
+TASK name=journal priority=1 runtime_ms=76625 stack_free_words=31 state=1
+TASK name=IDLE priority=0 runtime_ms=61624 stack_free_words=59 state=1
+TASK name=sensors priority=3 runtime_ms=20352 stack_free_words=74 state=2
+OS t=169579 total_ms=169544 tick_hz=1000 ticks=169523 switches=709135 heap_total=4800 free=856 min_free=856 msp_used=640 lock_timeout=0 range_errors=0
+SAMPLE t=170000 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+tick 170 t=170038
+SAMPLE t=170500 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+TASK name=service priority=3 runtime_ms=11002 stack_free_words=239 state=0
+TASK name=journal priority=1 runtime_ms=77086 stack_free_words=31 state=1
+TASK name=IDLE priority=0 runtime_ms=61975 stack_free_words=59 state=1
+TASK name=sensors priority=3 runtime_ms=20471 stack_free_words=74 state=2
+OS t=170571 total_ms=170536 tick_hz=1000 ticks=170515 switches=713300 heap_total=4800 free=856 min_free=856 msp_used=640 lock_timeout=0 range_errors=0
+SAMPLE t=171000 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+tick 171 t=171038
+SAMPLE t=171500 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+TASK name=service priority=2 runtime_ms=11064 stack_free_words=239 state=0
+TASK name=journal priority=1 runtime_ms=77562 stack_free_words=31 state=1
+TASK name=IDLE priority=0 runtime_ms=62316 stack_free_words=59 state=1
+TASK name=sensors priority=3 runtime_ms=20591 stack_free_words=74 state=2
+OS t=171571 total_ms=171536 tick_hz=1000 ticks=171515 switches=717516 heap_total=4800 free=856 min_free=856 msp_used=640 lock_timeout=0 range_errors=0
+SAMPLE t=172000 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+tick 172 t=172038
+SAMPLE t=172500 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+TASK name=service priority=2 runtime_ms=11129 stack_free_words=239 state=0
+TASK name=journal priority=1 runtime_ms=78013 stack_free_words=31 state=1
+TASK name=IDLE priority=0 runtime_ms=62665 stack_free_words=59 state=1
+TASK name=sensors priority=3 runtime_ms=20711 stack_free_words=74 state=2
+OS t=172558 total_ms=172520 tick_hz=1000 ticks=172502 switches=721651 heap_total=4800 free=856 min_free=856 msp_used=640 lock_timeout=0 range_errors=0
+SAMPLE t=173000 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+tick 173 t=173038
+SAMPLE t=173500 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+TASK name=service priority=2 runtime_ms=11192 stack_free_words=239 state=0
+TASK name=journal priority=1 runtime_ms=78488 stack_free_words=31 state=1
+TASK name=IDLE priority=0 runtime_ms=63006 stack_free_words=59 state=1
+TASK name=sensors priority=3 runtime_ms=20832 stack_free_words=74 state=2
+OS t=173558 total_ms=173520 tick_hz=1000 ticks=173502 switches=725862 heap_total=4800 free=856 min_free=856 msp_used=640 lock_timeout=0 range_errors=0
+SAMPLE t=174000 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+tick 174 t=174038
+SAMPLE t=174500 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+TASK name=service priority=3 runtime_ms=11253 stack_free_words=239 state=0
+TASK name=journal priority=1 runtime_ms=79009 stack_free_words=31 state=1
+TASK name=IDLE priority=0 runtime_ms=63317 stack_free_words=59 state=1
+TASK name=sensors priority=3 runtime_ms=20954 stack_free_words=74 state=2
+OS t=174571 total_ms=174535 tick_hz=1000 ticks=174515 switches=730180 heap_total=4800 free=856 min_free=856 msp_used=640 lock_timeout=0 range_errors=0
+SAMPLE t=175000 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+tick 175 t=175038
+SAMPLE t=175500 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+TASK name=service priority=2 runtime_ms=11317 stack_free_words=239 state=0
+TASK name=journal priority=1 runtime_ms=79530 stack_free_words=31 state=1
+TASK name=IDLE priority=0 runtime_ms=63611 stack_free_words=59 state=1
+TASK name=sensors priority=3 runtime_ms=21075 stack_free_words=74 state=2
+OS t=175571 total_ms=175536 tick_hz=1000 ticks=175515 switches=734458 heap_total=4800 free=856 min_free=856 msp_used=640 lock_timeout=0 range_errors=0
+SAMPLE t=176000 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+tick 176 t=176038
+SAMPLE t=176500 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+SAMPLE t=177000 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+tick 177 t=177038
+SAMPLE t=177500 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+STAT name=command n=146022 min_us=17 avg_us=22 max_us=2784 jitter_min_ms=0 jitter_max_ms=9 skipped=31484 late=12034
+STAT name=pir n=8876 min_us=16 avg_us=18 max_us=74 jitter_min_ms=-3 jitter_max_ms=3 skipped=0 late=0
+STAT name=adc n=3550 min_us=74 avg_us=80 max_us=114 jitter_min_ms=-2 jitter_max_ms=2 skipped=0 late=0
+STAT name=imu n=8877 min_us=1749 avg_us=1757 max_us=1911 jitter_min_ms=-3 jitter_max_ms=3 skipped=0 late=0
+STAT name=policy n=35505 min_us=45 avg_us=156 max_us=801 jitter_min_ms=-4 jitter_max_ms=5 skipped=7 late=5
+STAT name=audit n=135481 min_us=17 avg_us=23 max_us=434 jitter_min_ms=0 jitter_max_ms=10 skipped=42093 late=22134
+STAT name=heartbeat n=177 min_us=21 avg_us=21 max_us=21 jitter_min_ms=0 jitter_max_ms=0 skipped=0 late=0
+STAT name=output n=146084 min_us=18 avg_us=48 max_us=2480 jitter_min_ms=0 jitter_max_ms=7 skipped=31518 late=12445
+SYSTEM foreground_permille=156 stack_used=640 heap_peak=0 range_errors=0 cpu=freertos
+SAMPLE t=178000 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+tick 178 t=178038
+SAMPLE t=178500 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+HEALTH t=178533 slice_n=503790 slice_min_us=0 slice_avg_us=354 slice_max_us=21000 cmd_n=175 cmd_max_us=4000 event_age_ms=3 queue_drop=0 bus_flags=0 bus_pos=0
+SAMPLE t=179000 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+tick 179 t=179038
+SAMPLE t=179500 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+RXDIAG bytes=1059 errors=0 drop=0 armfail=0 retry=0 pending=0 recorded=0 first=0 state=0 err=0 dispatch=0 line=health ore=0
+SAMPLE t=180000 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+tick 180 t=180038
+SAMPLE t=180500 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+HEALTH t=180545 slice_n=509482 slice_min_us=0 slice_avg_us=354 slice_max_us=21000 cmd_n=179 cmd_max_us=4000 event_age_ms=3 queue_drop=0 bus_flags=0 bus_pos=0
+TASK name=service priority=2 runtime_ms=11611 stack_free_words=239 state=0
+TASK name=journal priority=1 runtime_ms=81685 stack_free_words=31 state=1
+TASK name=IDLE priority=0 runtime_ms=65580 stack_free_words=59 state=1
+TASK name=sensors priority=3 runtime_ms=21673 stack_free_words=74 state=2
+OS t=180598 total_ms=180552 tick_hz=1000 ticks=180542 switches=755380 heap_total=4800 free=856 min_free=856 msp_used=640 lock_timeout=0 range_errors=0
+RXDIAG bytes=1098 errors=0 drop=0 armfail=0 retry=0 pending=0 recorded=0 first=0 state=0 err=0 dispatch=0 line=tasks ore=0
+AUDIT gen=0 committed=0 near=0 shock=0 moved=0 light=0 errors=0 service_changes=0 busy=0 dirty=0 failed=0 invalid=0 coalesced=0
+STAT name=command n=148562 min_us=17 avg_us=22 max_us=3063 jitter_min_ms=0 jitter_max_ms=9 skipped=32050 late=12254
+STAT name=pir n=9031 min_us=16 avg_us=18 max_us=74 jitter_min_ms=-3 jitter_max_ms=3 skipped=0 late=0
+STAT name=adc n=3612 min_us=74 avg_us=80 max_us=114 jitter_min_ms=-2 jitter_max_ms=2 skipped=0 late=0
+STAT name=imu n=9032 min_us=1749 avg_us=1757 max_us=1911 jitter_min_ms=-3 jitter_max_ms=3 skipped=0 late=0
+STAT name=policy n=36125 min_us=45 avg_us=156 max_us=801 jitter_min_ms=-4 jitter_max_ms=5 skipped=7 late=5
+STAT name=audit n=137846 min_us=17 avg_us=23 max_us=434 jitter_min_ms=0 jitter_max_ms=10 skipped=42830 late=22514
+STAT name=heartbeat n=180 min_us=21 avg_us=21 max_us=21 jitter_min_ms=0 jitter_max_ms=0 skipped=0 late=0
+STAT name=output n=148617 min_us=18 avg_us=48 max_us=2482 jitter_min_ms=0 jitter_max_ms=7 skipped=32085 late=12680
+SYSTEM foreground_permille=157 stack_used=640 heap_peak=0 range_errors=0 cpu=freertos
+SAMPLE t=181000 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+tick 181 t=181038
+SAMPLE t=181500 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+SAMPLE t=182000 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+tick 182 t=182038
+SAMPLE t=182500 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+SAMPLE t=183000 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+tick 183 t=183038
+SAMPLE t=183500 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+SAMPLE t=184000 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+tick 184 t=184038
+SAMPLE t=184500 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+SAMPLE t=185000 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+tick 185 t=185038
+SAMPLE t=185500 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+SAMPLE t=186000 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+tick 186 t=186038
+SAMPLE t=186500 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+SAMPLE t=187000 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+tick 187 t=187038
+SAMPLE t=187500 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+SAMPLE t=188000 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+tick 188 t=188038
+SAMPLE t=188500 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+SAMPLE t=189000 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+tick 189 t=189038
+SAMPLE t=189500 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+SAMPLE t=190000 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL
+tick 190 t=190038
+SAMPLE t=190500 ax=0 ay=0 az=1000 adc=1001 pir=0 imu=OK ready=1 base_adc=1001 mode=CONTROL

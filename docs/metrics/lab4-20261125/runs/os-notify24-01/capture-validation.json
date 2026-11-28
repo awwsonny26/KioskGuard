@@ -1,0 +1,19 @@
+{
+  "utc": "2026-11-24T16:40:24.772930+00:00",
+  "source_stand": "os-notify",
+  "collector_state": "diagnostic_captured",
+  "collector_valid": true,
+  "MCUms": 0,
+  "UART_crosscheck": {
+    "raw_lines": 62,
+    "native_decoded_lines": 62,
+    "missing_raw_lines_in_vcd": [],
+    "missing_count": 0
+  },
+  "ELF_SHA256": "98709778c7a895d95f6aea6c49d38cb5e83eebe822f0c10a47d3a2dfd0a2c145",
+  "VCD_SHA256": "7b83d0a963f9de63f2543fdcede08c5ea838d18440aface58fcb1d21f51525b6",
+  "ownedStop_export_verified": true,
+  "OS_verified": true,
+  "records": null,
+  "done": "DIAG done mode=7 t=2218 heap_free=2336 heap_min=2336"
+}

@@ -1,0 +1,26 @@
+{
+  "utc": "2026-11-25T02:46:30.549572+00:00",
+  "comparison_day": "2026-11-25",
+  "versions": {
+    "lab3": {
+      "run": "lab3-Q825-S2-frozen-01",
+      "verified": true,
+      "MCUms": 3611301,
+      "ELF_SHA256": "f590fce01599ede617ef5132aa32283ace665a380d6b937c8135ce19d3eff636",
+      "detail": "runs/lab3-Q825-S2-frozen-01/S2.detail.json"
+    },
+    "rtos": {
+      "run": "rtos-P825-S2-frozen-01",
+      "verified": false,
+      "MCUms": 1861572,
+      "ELF_SHA256": "8dadadbfd5404180b5669ceb791800b136b16ed417cb67d7bd764c81d5a5d50a",
+      "detail": "runs/rtos-P825-S2-frozen-01/S2.detail.json"
+    }
+  },
+  "first_failed_RTOS": "runs/rtos-P825-S2-frozen-01/S2.detail.json",
+  "causal_repeat": "runs/rtos-P825-S2-causal25-01/S2.detail.json",
+  "repeat_valid_hour": false,
+  "repeat_diagnostic_attached": false,
+  "method_difference": "Only dormant own GDBlistener added for the repeat; MCU/ELF/sensorinputs/serial/scenario/capture and timing methods unchanged. No debugger connection before20sUARTsilence; any attach invalidates subsequent timing. If repeatvalidated, no attach occurred.",
+  "failed_FR_preserved": "InitialRTOS progressloss after tasks remains an unresolved negative for FR15 even if a laterhourpasses; FR04/08/10/14/16 unchanged."
+}

@@ -1,0 +1,25 @@
+{
+  "name": "rtos-P825-startup-unstable",
+  "scenario": "startup-unstable",
+  "rtos": true,
+  "created_utc": "2026-11-24T22:01:33.254165+00:00",
+  "sha256": {
+    "diagram.json": "b3320a039829afe445642c2879e08e738c42f10440b7b32ef69727327a96b404",
+    "firmware.elf": "8dadadbfd5404180b5669ceb791800b136b16ed417cb67d7bd764c81d5a5d50a",
+    "firmware.hex": "7e7ecc440c8e121b581fb29af1c7c2ae104e9ee780471a485fbc60add6391e71",
+    "wokwi.toml": "02fca82977fa088a7417431ff4a73eaef1ed1d0cef68d8bde50ef52b364826df",
+    "chips/kginputs.chip.wasm": "2146a88bfc7b508b7d25f7176e989d5c5c94c049894b45611b32223560d4456b",
+    "chips/kginputs.chip.c": "47bd6be80cd2bd1ceca092991541495bb9978dc3c4a7d97bfaf845a618a20ef2",
+    "chips/kginputs.chip.json": "d6172ba95a98085a0544458e8e34ac18309cc8848bde3659d07ceed3bf2ae9c7",
+    ".vscode/settings.json": "e0ebb0fd046633b54d09769134525ef002f6fc18e544699b47059b560c14443a"
+  },
+  "analyzer_method": "singleprimary; newunrunconfig; secondaryexportlimit reusedfromENV15Nov",
+  "stimulus": "±45deg unitgravity every100ms until3000ms, thenrest1g",
+  "derived_from": "rtos-ore24-startup-unstable",
+  "instrumentation": "SeparateOREcounteraddedidenticallybothversions; originalinterfacesprefixpreserved; newELFidentitiesrequireownchecks",
+  "comparison_day": "2026-11-25",
+  "comparison_timezone": "Europe/Kyiv",
+  "candidate": "P7H1UART1tickpoll andP8RXNEIRQ, pendingrequiredloadchecks; notfrozen",
+  "source_stand": "rtos-P825-startup-unstable",
+  "copied_for_run": "rtos-P825-startup-unstable-01"
+}

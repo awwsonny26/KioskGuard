@@ -1,0 +1,2531 @@
+BOOT project=KioskGuard lab=4 source=candidate-spans-20261101 timer=HALms_TIM3 FreeRTOS=11.1.0
+SELFTEST device=MPU6050 status=OK id_expected=0x68 range_g=4
+SELFTEST device=LDR status=READABLE adc=1000
+SELFTEST device=PIR status=READABLE out=0
+STM32C031C6 ready
+AUDIT_BOOT valid=0 gen=0 invalid=0 failed=0 imu_us=9000 adc_us=9000 pir_us=9000
+EVENT seq=1 t=54 type=BASELINE_PENDING mode=CONTROL severity=INFO ax=0 ay=0 az=1000 adc=1000 metric=0
+CLOCK_CHECK coarse_us=100000 hal_ms=100 supported=1
+SAMPLE t=500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=0 base_adc=0 mode=CONTROL
+SAMPLE t=1000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=0 base_adc=0 mode=CONTROL
+tick 1 t=1037
+SAMPLE t=1500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=0 base_adc=0 mode=CONTROL
+SAMPLE t=2000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=0 base_adc=0 mode=CONTROL
+tick 2 t=2037
+EVENT seq=2 t=2056 type=BASELINE_READY mode=CONTROL severity=INFO ax=0 ay=0 az=1000 adc=1000 metric=1000
+SAMPLE t=2500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+SAMPLE t=3000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+EVENT seq=3 t=3030 type=SERVICE_OFF mode=CONTROL severity=INFO ax=0 ay=0 az=1000 adc=1000 metric=0
+tick 3 t=3042
+COMMIT t=3049 gen=1 event_t=3030 latency_ms=19
+SAMPLE t=3500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+SAMPLE t=4000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+EVENT seq=4 t=4016 type=USER_NEAR mode=CONTROL severity=INFO ax=2000 ay=0 az=1000 adc=1000 metric=0
+EVENT seq=5 t=4016 type=BODY_SHOCK mode=CONTROL severity=WARN ax=2000 ay=0 az=1000 adc=1000 metric=4000000
+COMMIT t=4039 gen=2 event_t=4016 latency_ms=23
+tick 4 t=4049
+COMMIT t=4053 gen=3 event_t=4016 latency_ms=37
+SAMPLE t=4500 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=CONTROL
+SAMPLE t=5000 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=CONTROL
+tick 5 t=5037
+SAMPLE t=5500 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=CONTROL
+SAMPLE t=6000 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=CONTROL
+tick 6 t=6037
+SAMPLE t=6500 ax=707 ay=0 az=707 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=CONTROL
+SAMPLE t=7000 ax=707 ay=0 az=707 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=CONTROL
+EVENT seq=6 t=7016 type=BODY_MOVED mode=CONTROL severity=WARN ax=707 ay=0 az=707 adc=1000 metric=20
+COMMIT t=7030 gen=4 event_t=7016 latency_ms=14
+tick 7 t=7037
+SAMPLE t=7500 ax=707 ay=0 az=707 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=CONTROL
+SAMPLE t=8000 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=CONTROL
+tick 8 t=8037
+EVENT seq=7 t=8336 type=LIGHT_CHANGED mode=CONTROL severity=WARN ax=0 ay=0 az=1000 adc=4000 metric=3000
+COMMIT t=8353 gen=5 event_t=8336 latency_ms=17
+SAMPLE t=8500 ax=0 ay=0 az=1000 adc=4000 pir=1 imu=OK ready=1 base_adc=1000 mode=CONTROL
+SAMPLE t=9000 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=CONTROL
+tick 9 t=9037
+SAMPLE t=9500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+SAMPLE t=10000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+tick 10 t=10037
+SAMPLE t=10500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+SAMPLE t=11000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+tick 11 t=11037
+SAMPLE t=11500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+SAMPLE t=12000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+tick 12 t=12037
+EVENT seq=8 t=12046 type=SERVICE_ON mode=SERVICE severity=INFO ax=0 ay=0 az=1000 adc=1000 metric=0
+COMMIT t=12063 gen=6 event_t=12046 latency_ms=17
+SAMPLE t=12500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=SERVICE
+SAMPLE t=13000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=SERVICE
+EVENT seq=9 t=13016 type=USER_NEAR mode=SERVICE severity=INFO ax=2000 ay=0 az=1000 adc=1000 metric=0
+EVENT seq=10 t=13016 type=BODY_SHOCK mode=SERVICE severity=INFO ax=2000 ay=0 az=1000 adc=1000 metric=4000000
+COMMIT t=13040 gen=7 event_t=13016 latency_ms=24
+tick 13 t=13050
+COMMIT t=13057 gen=8 event_t=13016 latency_ms=41
+SAMPLE t=13500 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=SERVICE
+SAMPLE t=14000 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=SERVICE
+tick 14 t=14037
+SAMPLE t=14500 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=SERVICE
+SAMPLE t=15000 ax=707 ay=0 az=707 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=SERVICE
+tick 15 t=15037
+SAMPLE t=15500 ax=707 ay=0 az=707 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=SERVICE
+EVENT seq=11 t=15516 type=BODY_MOVED mode=SERVICE severity=INFO ax=707 ay=0 az=707 adc=1000 metric=20
+COMMIT t=15532 gen=9 event_t=15516 latency_ms=16
+SAMPLE t=16000 ax=707 ay=0 az=707 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=SERVICE
+tick 16 t=16037
+SAMPLE t=16500 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=SERVICE
+EVENT seq=12 t=16836 type=LIGHT_CHANGED mode=SERVICE severity=INFO ax=0 ay=0 az=1000 adc=4000 metric=3000
+COMMIT t=16852 gen=10 event_t=16836 latency_ms=16
+SAMPLE t=17000 ax=0 ay=0 az=1000 adc=4000 pir=1 imu=OK ready=1 base_adc=1000 mode=SERVICE
+tick 17 t=17038
+SAMPLE t=17500 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=SERVICE
+SAMPLE t=18000 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=SERVICE
+tick 18 t=18037
+SAMPLE t=18500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=SERVICE
+SAMPLE t=19000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=SERVICE
+tick 19 t=19037
+SAMPLE t=19500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=SERVICE
+EVENT seq=13 t=19513 type=BASELINE_PENDING mode=SERVICE severity=INFO ax=0 ay=0 az=1000 adc=1000 metric=0
+SAMPLE t=20000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=0 base_adc=1000 mode=SERVICE
+tick 20 t=20037
+SAMPLE t=20500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=0 base_adc=1000 mode=SERVICE
+SAMPLE t=21000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=0 base_adc=1000 mode=SERVICE
+EVENT seq=14 t=21036 type=BASELINE_PENDING mode=SERVICE severity=INFO ax=0 ay=0 az=1000 adc=1000 metric=0
+tick 21 t=21050
+SAMPLE t=21500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=0 base_adc=1000 mode=SERVICE
+SAMPLE t=22000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=0 base_adc=1000 mode=SERVICE
+tick 22 t=22037
+SAMPLE t=22500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=0 base_adc=1000 mode=SERVICE
+SAMPLE t=23000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=0 base_adc=1000 mode=SERVICE
+EVENT seq=15 t=23029 type=SERVICE_OFF mode=CONTROL severity=INFO ax=0 ay=0 az=1000 adc=1000 metric=0
+EVENT seq=16 t=23036 type=BASELINE_READY mode=CONTROL severity=INFO ax=0 ay=0 az=1000 adc=1000 metric=1000
+COMMIT t=23050 gen=11 event_t=23029 latency_ms=21
+tick 23 t=23065
+SAMPLE t=23500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+SAMPLE t=24000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+EVENT seq=17 t=24016 type=USER_NEAR mode=CONTROL severity=INFO ax=2000 ay=0 az=1000 adc=1000 metric=0
+EVENT seq=18 t=24016 type=BODY_SHOCK mode=CONTROL severity=WARN ax=2000 ay=0 az=1000 adc=1000 metric=4000000
+COMMIT t=24038 gen=12 event_t=24016 latency_ms=22
+tick 24 t=24048
+COMMIT t=24057 gen=13 event_t=24016 latency_ms=41
+SAMPLE t=24500 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=CONTROL
+SAMPLE t=25000 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=CONTROL
+tick 25 t=25037
+SAMPLE t=25500 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=CONTROL
+SAMPLE t=26000 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=CONTROL
+tick 26 t=26037
+SAMPLE t=26500 ax=707 ay=0 az=707 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=CONTROL
+SAMPLE t=27000 ax=707 ay=0 az=707 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=CONTROL
+EVENT seq=19 t=27016 type=BODY_MOVED mode=CONTROL severity=WARN ax=707 ay=0 az=707 adc=1000 metric=20
+COMMIT t=27033 gen=14 event_t=27016 latency_ms=17
+tick 27 t=27039
+SAMPLE t=27500 ax=707 ay=0 az=707 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=CONTROL
+SAMPLE t=28000 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=CONTROL
+tick 28 t=28037
+EVENT seq=20 t=28336 type=LIGHT_CHANGED mode=CONTROL severity=WARN ax=0 ay=0 az=1000 adc=4000 metric=3000
+COMMIT t=28352 gen=15 event_t=28336 latency_ms=16
+SAMPLE t=28500 ax=0 ay=0 az=1000 adc=4000 pir=1 imu=OK ready=1 base_adc=1000 mode=CONTROL
+SAMPLE t=29000 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=CONTROL
+tick 29 t=29037
+SAMPLE t=29500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+SAMPLE t=30000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+tick 30 t=30037
+SAMPLE t=30500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+SAMPLE t=31000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+tick 31 t=31037
+SAMPLE t=31500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+SAMPLE t=32000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+EVENT seq=21 t=32030 type=SERVICE_ON mode=SERVICE severity=INFO ax=0 ay=0 az=1000 adc=1000 metric=0
+tick 32 t=32042
+COMMIT t=32050 gen=16 event_t=32030 latency_ms=20
+SAMPLE t=32500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=SERVICE
+SAMPLE t=33000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=SERVICE
+EVENT seq=22 t=33016 type=USER_NEAR mode=SERVICE severity=INFO ax=2000 ay=0 az=1000 adc=1000 metric=0
+EVENT seq=23 t=33016 type=BODY_SHOCK mode=SERVICE severity=INFO ax=2000 ay=0 az=1000 adc=1000 metric=4000000
+COMMIT t=33037 gen=17 event_t=33016 latency_ms=21
+tick 33 t=33049
+COMMIT t=33052 gen=18 event_t=33016 latency_ms=36
+SAMPLE t=33500 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=SERVICE
+SAMPLE t=34000 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=SERVICE
+tick 34 t=34037
+SAMPLE t=34500 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=SERVICE
+SAMPLE t=35000 ax=707 ay=0 az=707 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=SERVICE
+tick 35 t=35037
+SAMPLE t=35500 ax=707 ay=0 az=707 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=SERVICE
+EVENT seq=24 t=35516 type=BODY_MOVED mode=SERVICE severity=INFO ax=707 ay=0 az=707 adc=1000 metric=20
+COMMIT t=35533 gen=19 event_t=35516 latency_ms=17
+SAMPLE t=36000 ax=707 ay=0 az=707 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=SERVICE
+tick 36 t=36037
+SAMPLE t=36500 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=SERVICE
+EVENT seq=25 t=36836 type=LIGHT_CHANGED mode=SERVICE severity=INFO ax=0 ay=0 az=1000 adc=4000 metric=3000
+COMMIT t=36852 gen=20 event_t=36836 latency_ms=16
+SAMPLE t=37000 ax=0 ay=0 az=1000 adc=4000 pir=1 imu=OK ready=1 base_adc=1000 mode=SERVICE
+tick 37 t=37037
+SAMPLE t=37500 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=SERVICE
+SAMPLE t=38000 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=SERVICE
+tick 38 t=38037
+SAMPLE t=38500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=SERVICE
+SAMPLE t=39000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=SERVICE
+tick 39 t=39037
+SAMPLE t=39500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=SERVICE
+EVENT seq=26 t=39512 type=BASELINE_PENDING mode=SERVICE severity=INFO ax=0 ay=0 az=1000 adc=1000 metric=0
+SAMPLE t=40000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=0 base_adc=1000 mode=SERVICE
+tick 40 t=40037
+SAMPLE t=40500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=0 base_adc=1000 mode=SERVICE
+SAMPLE t=41000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=0 base_adc=1000 mode=SERVICE
+EVENT seq=27 t=41036 type=BASELINE_PENDING mode=SERVICE severity=INFO ax=0 ay=0 az=1000 adc=1000 metric=0
+tick 41 t=41049
+SAMPLE t=41500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=0 base_adc=1000 mode=SERVICE
+SAMPLE t=42000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=0 base_adc=1000 mode=SERVICE
+tick 42 t=42037
+SAMPLE t=42500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=0 base_adc=1000 mode=SERVICE
+SAMPLE t=43000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=0 base_adc=1000 mode=SERVICE
+EVENT seq=28 t=43036 type=BASELINE_READY mode=SERVICE severity=INFO ax=0 ay=0 az=1000 adc=1000 metric=1000
+EVENT seq=29 t=43041 type=SERVICE_OFF mode=CONTROL severity=INFO ax=0 ay=0 az=1000 adc=1000 metric=0
+tick 43 t=43063
+COMMIT t=43067 gen=21 event_t=43041 latency_ms=26
+SAMPLE t=43500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+SAMPLE t=44000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+EVENT seq=30 t=44016 type=USER_NEAR mode=CONTROL severity=INFO ax=2000 ay=0 az=1000 adc=1000 metric=0
+EVENT seq=31 t=44016 type=BODY_SHOCK mode=CONTROL severity=WARN ax=2000 ay=0 az=1000 adc=1000 metric=4000000
+COMMIT t=44034 gen=22 event_t=44016 latency_ms=18
+tick 44 t=44048
+COMMIT t=44053 gen=23 event_t=44016 latency_ms=37
+SAMPLE t=44500 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=CONTROL
+SAMPLE t=45000 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=CONTROL
+tick 45 t=45037
+SAMPLE t=45500 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=CONTROL
+SAMPLE t=46000 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=CONTROL
+tick 46 t=46037
+SAMPLE t=46500 ax=707 ay=0 az=707 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=CONTROL
+SAMPLE t=47000 ax=707 ay=0 az=707 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=CONTROL
+EVENT seq=32 t=47016 type=BODY_MOVED mode=CONTROL severity=WARN ax=707 ay=0 az=707 adc=1000 metric=20
+COMMIT t=47032 gen=24 event_t=47016 latency_ms=16
+tick 47 t=47039
+SAMPLE t=47500 ax=707 ay=0 az=707 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=CONTROL
+SAMPLE t=48000 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=CONTROL
+tick 48 t=48037
+EVENT seq=33 t=48336 type=LIGHT_CHANGED mode=CONTROL severity=WARN ax=0 ay=0 az=1000 adc=4000 metric=3000
+COMMIT t=48352 gen=25 event_t=48336 latency_ms=16
+SAMPLE t=48500 ax=0 ay=0 az=1000 adc=4000 pir=1 imu=OK ready=1 base_adc=1000 mode=CONTROL
+SAMPLE t=49000 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=CONTROL
+tick 49 t=49037
+SAMPLE t=49500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+SAMPLE t=50000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+tick 50 t=50037
+SAMPLE t=50500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+SAMPLE t=51000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+tick 51 t=51037
+SAMPLE t=51500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+SAMPLE t=52000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+EVENT seq=34 t=52029 type=SERVICE_ON mode=SERVICE severity=INFO ax=0 ay=0 az=1000 adc=1000 metric=0
+tick 52 t=52042
+COMMIT t=52048 gen=26 event_t=52029 latency_ms=19
+SAMPLE t=52500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=SERVICE
+SAMPLE t=53000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=SERVICE
+EVENT seq=35 t=53016 type=USER_NEAR mode=SERVICE severity=INFO ax=2000 ay=0 az=1000 adc=1000 metric=0
+EVENT seq=36 t=53016 type=BODY_SHOCK mode=SERVICE severity=INFO ax=2000 ay=0 az=1000 adc=1000 metric=4000000
+COMMIT t=53038 gen=27 event_t=53016 latency_ms=22
+tick 53 t=53049
+COMMIT t=53057 gen=28 event_t=53016 latency_ms=41
+SAMPLE t=53500 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=SERVICE
+SAMPLE t=54000 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=SERVICE
+tick 54 t=54037
+SAMPLE t=54500 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=SERVICE
+SAMPLE t=55000 ax=707 ay=0 az=707 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=SERVICE
+tick 55 t=55037
+SAMPLE t=55500 ax=707 ay=0 az=707 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=SERVICE
+EVENT seq=37 t=55516 type=BODY_MOVED mode=SERVICE severity=INFO ax=707 ay=0 az=707 adc=1000 metric=20
+COMMIT t=55532 gen=29 event_t=55516 latency_ms=16
+SAMPLE t=56000 ax=707 ay=0 az=707 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=SERVICE
+tick 56 t=56037
+SAMPLE t=56500 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=SERVICE
+EVENT seq=38 t=56836 type=LIGHT_CHANGED mode=SERVICE severity=INFO ax=0 ay=0 az=1000 adc=4000 metric=3000
+COMMIT t=56852 gen=30 event_t=56836 latency_ms=16
+SAMPLE t=57000 ax=0 ay=0 az=1000 adc=4000 pir=1 imu=OK ready=1 base_adc=1000 mode=SERVICE
+tick 57 t=57037
+SAMPLE t=57500 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=SERVICE
+SAMPLE t=58000 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=SERVICE
+tick 58 t=58037
+SAMPLE t=58500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=SERVICE
+SAMPLE t=59000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=SERVICE
+tick 59 t=59037
+SAMPLE t=59500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=SERVICE
+EVENT seq=39 t=59513 type=BASELINE_PENDING mode=SERVICE severity=INFO ax=0 ay=0 az=1000 adc=1000 metric=0
+SAMPLE t=60000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=0 base_adc=1000 mode=SERVICE
+TASK name=service priority=3 runtime_ms=3165 stack_free_words=239 state=0
+TASK name=journal priority=1 runtime_ms=24003 stack_free_words=25 state=1
+TASK name=IDLE priority=0 runtime_ms=25997 stack_free_words=59 state=1
+TASK name=sensors priority=3 runtime_ms=6852 stack_free_words=74 state=2
+OS t=60057 total_ms=60019 tick_hz=1000 ticks=60002 switches=248067 heap_total=4800 free=856 min_free=856 msp_used=624 lock_timeout=0 range_errors=0
+HEALTH t=60076 slice_n=170379 slice_min_us=0 slice_avg_us=352 slice_max_us=21000 cmd_n=11 cmd_max_us=4000 event_age_ms=13 queue_drop=0 bus_flags=0 bus_pos=0
+tick 60 t=60097
+SAMPLE t=60500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=0 base_adc=1000 mode=SERVICE
+SAMPLE t=61000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=0 base_adc=1000 mode=SERVICE
+EVENT seq=40 t=61036 type=BASELINE_PENDING mode=SERVICE severity=INFO ax=0 ay=0 az=1000 adc=1000 metric=0
+tick 61 t=61050
+SAMPLE t=61500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=0 base_adc=1000 mode=SERVICE
+SAMPLE t=62000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=0 base_adc=1000 mode=SERVICE
+tick 62 t=62037
+SAMPLE t=62500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=0 base_adc=1000 mode=SERVICE
+SAMPLE t=63000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=0 base_adc=1000 mode=SERVICE
+EVENT seq=41 t=63036 type=BASELINE_READY mode=SERVICE severity=INFO ax=0 ay=0 az=1000 adc=1000 metric=1000
+EVENT seq=42 t=63041 type=SERVICE_OFF mode=CONTROL severity=INFO ax=0 ay=0 az=1000 adc=1000 metric=0
+tick 63 t=63061
+COMMIT t=63068 gen=31 event_t=63041 latency_ms=27
+SAMPLE t=63500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+SAMPLE t=64000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+EVENT seq=43 t=64016 type=USER_NEAR mode=CONTROL severity=INFO ax=2000 ay=0 az=1000 adc=1000 metric=0
+EVENT seq=44 t=64016 type=BODY_SHOCK mode=CONTROL severity=WARN ax=2000 ay=0 az=1000 adc=1000 metric=4000000
+COMMIT t=64037 gen=32 event_t=64016 latency_ms=21
+tick 64 t=64052
+COMMIT t=64061 gen=33 event_t=64016 latency_ms=45
+SAMPLE t=64500 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=CONTROL
+SAMPLE t=65000 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=CONTROL
+tick 65 t=65037
+SAMPLE t=65500 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=CONTROL
+SAMPLE t=66000 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=CONTROL
+tick 66 t=66037
+SAMPLE t=66500 ax=707 ay=0 az=707 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=CONTROL
+SAMPLE t=67000 ax=707 ay=0 az=707 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=CONTROL
+EVENT seq=45 t=67016 type=BODY_MOVED mode=CONTROL severity=WARN ax=707 ay=0 az=707 adc=1000 metric=20
+COMMIT t=67032 gen=34 event_t=67016 latency_ms=16
+tick 67 t=67039
+SAMPLE t=67500 ax=707 ay=0 az=707 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=CONTROL
+SAMPLE t=68000 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=CONTROL
+tick 68 t=68037
+EVENT seq=46 t=68336 type=LIGHT_CHANGED mode=CONTROL severity=WARN ax=0 ay=0 az=1000 adc=4000 metric=3000
+COMMIT t=68352 gen=35 event_t=68336 latency_ms=16
+SAMPLE t=68500 ax=0 ay=0 az=1000 adc=4000 pir=1 imu=OK ready=1 base_adc=1000 mode=CONTROL
+SAMPLE t=69000 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=CONTROL
+tick 69 t=69037
+SAMPLE t=69500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+SAMPLE t=70000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+tick 70 t=70037
+SAMPLE t=70500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+SAMPLE t=71000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+tick 71 t=71037
+SAMPLE t=71500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+SAMPLE t=72000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+tick 72 t=72037
+EVENT seq=47 t=72039 type=SERVICE_ON mode=SERVICE severity=INFO ax=0 ay=0 az=1000 adc=1000 metric=0
+COMMIT t=72058 gen=36 event_t=72039 latency_ms=19
+SAMPLE t=72500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=SERVICE
+SAMPLE t=73000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=SERVICE
+EVENT seq=48 t=73016 type=USER_NEAR mode=SERVICE severity=INFO ax=2000 ay=0 az=1000 adc=1000 metric=0
+EVENT seq=49 t=73016 type=BODY_SHOCK mode=SERVICE severity=INFO ax=2000 ay=0 az=1000 adc=1000 metric=4000000
+COMMIT t=73040 gen=37 event_t=73016 latency_ms=24
+tick 73 t=73050
+COMMIT t=73054 gen=38 event_t=73016 latency_ms=38
+SAMPLE t=73500 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=SERVICE
+SAMPLE t=74000 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=SERVICE
+tick 74 t=74037
+SAMPLE t=74500 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=SERVICE
+SAMPLE t=75000 ax=707 ay=0 az=707 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=SERVICE
+tick 75 t=75037
+SAMPLE t=75500 ax=707 ay=0 az=707 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=SERVICE
+EVENT seq=50 t=75516 type=BODY_MOVED mode=SERVICE severity=INFO ax=707 ay=0 az=707 adc=1000 metric=20
+COMMIT t=75533 gen=39 event_t=75516 latency_ms=17
+SAMPLE t=76000 ax=707 ay=0 az=707 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=SERVICE
+tick 76 t=76037
+SAMPLE t=76500 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=SERVICE
+EVENT seq=51 t=76836 type=LIGHT_CHANGED mode=SERVICE severity=INFO ax=0 ay=0 az=1000 adc=4000 metric=3000
+COMMIT t=76852 gen=40 event_t=76836 latency_ms=16
+SAMPLE t=77000 ax=0 ay=0 az=1000 adc=4000 pir=1 imu=OK ready=1 base_adc=1000 mode=SERVICE
+tick 77 t=77037
+SAMPLE t=77500 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=SERVICE
+SAMPLE t=78000 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=SERVICE
+tick 78 t=78037
+SAMPLE t=78500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=SERVICE
+SAMPLE t=79000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=SERVICE
+tick 79 t=79037
+SAMPLE t=79500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=SERVICE
+EVENT seq=52 t=79520 type=BASELINE_PENDING mode=SERVICE severity=INFO ax=0 ay=0 az=1000 adc=1000 metric=0
+SAMPLE t=80000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=0 base_adc=1000 mode=SERVICE
+tick 80 t=80037
+SAMPLE t=80500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=0 base_adc=1000 mode=SERVICE
+SAMPLE t=81000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=0 base_adc=1000 mode=SERVICE
+EVENT seq=53 t=81036 type=BASELINE_PENDING mode=SERVICE severity=INFO ax=0 ay=0 az=1000 adc=1000 metric=0
+tick 81 t=81049
+SAMPLE t=81500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=0 base_adc=1000 mode=SERVICE
+SAMPLE t=82000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=0 base_adc=1000 mode=SERVICE
+tick 82 t=82037
+SAMPLE t=82500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=0 base_adc=1000 mode=SERVICE
+SAMPLE t=83000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=0 base_adc=1000 mode=SERVICE
+EVENT seq=54 t=83012 type=SERVICE_OFF mode=CONTROL severity=INFO ax=0 ay=0 az=1000 adc=1000 metric=0
+COMMIT t=83031 gen=41 event_t=83012 latency_ms=19
+EVENT seq=55 t=83036 type=BASELINE_READY mode=CONTROL severity=INFO ax=0 ay=0 az=1000 adc=1000 metric=1000
+tick 83 t=83050
+SAMPLE t=83500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+SAMPLE t=84000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+EVENT seq=56 t=84016 type=USER_NEAR mode=CONTROL severity=INFO ax=2000 ay=0 az=1000 adc=1000 metric=0
+EVENT seq=57 t=84016 type=BODY_SHOCK mode=CONTROL severity=WARN ax=2000 ay=0 az=1000 adc=1000 metric=4000000
+COMMIT t=84034 gen=42 event_t=84016 latency_ms=18
+tick 84 t=84048
+COMMIT t=84053 gen=43 event_t=84016 latency_ms=37
+SAMPLE t=84500 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=CONTROL
+SAMPLE t=85000 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=CONTROL
+tick 85 t=85037
+SAMPLE t=85500 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=CONTROL
+SAMPLE t=86000 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=CONTROL
+tick 86 t=86037
+SAMPLE t=86500 ax=707 ay=0 az=707 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=CONTROL
+SAMPLE t=87000 ax=707 ay=0 az=707 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=CONTROL
+EVENT seq=58 t=87016 type=BODY_MOVED mode=CONTROL severity=WARN ax=707 ay=0 az=707 adc=1000 metric=20
+COMMIT t=87033 gen=44 event_t=87016 latency_ms=17
+tick 87 t=87040
+SAMPLE t=87500 ax=707 ay=0 az=707 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=CONTROL
+SAMPLE t=88000 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=CONTROL
+tick 88 t=88037
+EVENT seq=59 t=88336 type=LIGHT_CHANGED mode=CONTROL severity=WARN ax=0 ay=0 az=1000 adc=4000 metric=3000
+COMMIT t=88352 gen=45 event_t=88336 latency_ms=16
+SAMPLE t=88500 ax=0 ay=0 az=1000 adc=4000 pir=1 imu=OK ready=1 base_adc=1000 mode=CONTROL
+SAMPLE t=89000 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=CONTROL
+tick 89 t=89037
+SAMPLE t=89500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+SAMPLE t=90000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+tick 90 t=90037
+SAMPLE t=90500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+SAMPLE t=91000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+tick 91 t=91037
+SAMPLE t=91500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+SAMPLE t=92000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+EVENT seq=60 t=92017 type=SERVICE_ON mode=SERVICE severity=INFO ax=0 ay=0 az=1000 adc=1000 metric=0
+tick 92 t=92037
+COMMIT t=92038 gen=46 event_t=92017 latency_ms=21
+SAMPLE t=92500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=SERVICE
+SAMPLE t=93000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=SERVICE
+EVENT seq=61 t=93016 type=USER_NEAR mode=SERVICE severity=INFO ax=2000 ay=0 az=1000 adc=1000 metric=0
+EVENT seq=62 t=93016 type=BODY_SHOCK mode=SERVICE severity=INFO ax=2000 ay=0 az=1000 adc=1000 metric=4000000
+COMMIT t=93040 gen=47 event_t=93016 latency_ms=24
+tick 93 t=93050
+COMMIT t=93054 gen=48 event_t=93016 latency_ms=38
+SAMPLE t=93500 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=SERVICE
+SAMPLE t=94000 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=SERVICE
+tick 94 t=94037
+SAMPLE t=94500 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=SERVICE
+SAMPLE t=95000 ax=707 ay=0 az=707 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=SERVICE
+tick 95 t=95037
+SAMPLE t=95500 ax=707 ay=0 az=707 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=SERVICE
+EVENT seq=63 t=95516 type=BODY_MOVED mode=SERVICE severity=INFO ax=707 ay=0 az=707 adc=1000 metric=20
+COMMIT t=95533 gen=49 event_t=95516 latency_ms=17
+SAMPLE t=96000 ax=707 ay=0 az=707 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=SERVICE
+tick 96 t=96037
+SAMPLE t=96500 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=SERVICE
+EVENT seq=64 t=96836 type=LIGHT_CHANGED mode=SERVICE severity=INFO ax=0 ay=0 az=1000 adc=4000 metric=3000
+COMMIT t=96852 gen=50 event_t=96836 latency_ms=16
+SAMPLE t=97000 ax=0 ay=0 az=1000 adc=4000 pir=1 imu=OK ready=1 base_adc=1000 mode=SERVICE
+tick 97 t=97037
+SAMPLE t=97500 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=SERVICE
+SAMPLE t=98000 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=SERVICE
+tick 98 t=98037
+SAMPLE t=98500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=SERVICE
+SAMPLE t=99000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=SERVICE
+tick 99 t=99037
+SAMPLE t=99500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=SERVICE
+EVENT seq=65 t=99537 type=BASELINE_PENDING mode=SERVICE severity=INFO ax=0 ay=0 az=1000 adc=1000 metric=0
+SAMPLE t=100000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=0 base_adc=1000 mode=SERVICE
+tick 100 t=100037
+SAMPLE t=100500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=0 base_adc=1000 mode=SERVICE
+SAMPLE t=101000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=0 base_adc=1000 mode=SERVICE
+EVENT seq=66 t=101036 type=BASELINE_PENDING mode=SERVICE severity=INFO ax=0 ay=0 az=1000 adc=1000 metric=0
+tick 101 t=101049
+SAMPLE t=101500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=0 base_adc=1000 mode=SERVICE
+SAMPLE t=102000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=0 base_adc=1000 mode=SERVICE
+tick 102 t=102037
+SAMPLE t=102500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=0 base_adc=1000 mode=SERVICE
+SAMPLE t=103000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=0 base_adc=1000 mode=SERVICE
+EVENT seq=67 t=103036 type=BASELINE_READY mode=SERVICE severity=INFO ax=0 ay=0 az=1000 adc=1000 metric=1000
+EVENT seq=68 t=103037 type=SERVICE_OFF mode=CONTROL severity=INFO ax=0 ay=0 az=1000 adc=1000 metric=0
+tick 103 t=103063
+COMMIT t=103069 gen=51 event_t=103037 latency_ms=32
+SAMPLE t=103500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+SAMPLE t=104000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+EVENT seq=69 t=104016 type=USER_NEAR mode=CONTROL severity=INFO ax=2000 ay=0 az=1000 adc=1000 metric=0
+EVENT seq=70 t=104016 type=BODY_SHOCK mode=CONTROL severity=WARN ax=2000 ay=0 az=1000 adc=1000 metric=4000000
+COMMIT t=104038 gen=52 event_t=104016 latency_ms=22
+tick 104 t=104049
+COMMIT t=104058 gen=53 event_t=104016 latency_ms=42
+SAMPLE t=104500 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=CONTROL
+SAMPLE t=105000 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=CONTROL
+tick 105 t=105037
+SAMPLE t=105500 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=CONTROL
+SAMPLE t=106000 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=CONTROL
+tick 106 t=106037
+SAMPLE t=106500 ax=707 ay=0 az=707 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=CONTROL
+SAMPLE t=107000 ax=707 ay=0 az=707 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=CONTROL
+EVENT seq=71 t=107016 type=BODY_MOVED mode=CONTROL severity=WARN ax=707 ay=0 az=707 adc=1000 metric=20
+COMMIT t=107033 gen=54 event_t=107016 latency_ms=17
+tick 107 t=107040
+SAMPLE t=107500 ax=707 ay=0 az=707 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=CONTROL
+SAMPLE t=108000 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=CONTROL
+tick 108 t=108037
+EVENT seq=72 t=108336 type=LIGHT_CHANGED mode=CONTROL severity=WARN ax=0 ay=0 az=1000 adc=4000 metric=3000
+COMMIT t=108352 gen=55 event_t=108336 latency_ms=16
+SAMPLE t=108500 ax=0 ay=0 az=1000 adc=4000 pir=1 imu=OK ready=1 base_adc=1000 mode=CONTROL
+SAMPLE t=109000 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=CONTROL
+tick 109 t=109037
+SAMPLE t=109500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+SAMPLE t=110000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+tick 110 t=110037
+SAMPLE t=110500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+SAMPLE t=111000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+tick 111 t=111037
+SAMPLE t=111500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+SAMPLE t=112000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+tick 112 t=112037
+EVENT seq=73 t=112045 type=SERVICE_ON mode=SERVICE severity=INFO ax=0 ay=0 az=1000 adc=1000 metric=0
+COMMIT t=112063 gen=56 event_t=112045 latency_ms=18
+SAMPLE t=112500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=SERVICE
+SAMPLE t=113000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=SERVICE
+EVENT seq=74 t=113016 type=USER_NEAR mode=SERVICE severity=INFO ax=2000 ay=0 az=1000 adc=1000 metric=0
+EVENT seq=75 t=113016 type=BODY_SHOCK mode=SERVICE severity=INFO ax=2000 ay=0 az=1000 adc=1000 metric=4000000
+COMMIT t=113040 gen=57 event_t=113016 latency_ms=24
+tick 113 t=113050
+COMMIT t=113059 gen=58 event_t=113016 latency_ms=43
+SAMPLE t=113500 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=SERVICE
+SAMPLE t=114000 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=SERVICE
+tick 114 t=114037
+SAMPLE t=114500 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=SERVICE
+SAMPLE t=115000 ax=707 ay=0 az=707 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=SERVICE
+tick 115 t=115037
+SAMPLE t=115500 ax=707 ay=0 az=707 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=SERVICE
+EVENT seq=76 t=115516 type=BODY_MOVED mode=SERVICE severity=INFO ax=707 ay=0 az=707 adc=1000 metric=20
+COMMIT t=115533 gen=59 event_t=115516 latency_ms=17
+SAMPLE t=116000 ax=707 ay=0 az=707 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=SERVICE
+tick 116 t=116037
+SAMPLE t=116500 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=SERVICE
+EVENT seq=77 t=116836 type=LIGHT_CHANGED mode=SERVICE severity=INFO ax=0 ay=0 az=1000 adc=4000 metric=3000
+COMMIT t=116852 gen=60 event_t=116836 latency_ms=16
+SAMPLE t=117000 ax=0 ay=0 az=1000 adc=4000 pir=1 imu=OK ready=1 base_adc=1000 mode=SERVICE
+tick 117 t=117037
+SAMPLE t=117500 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=SERVICE
+SAMPLE t=118000 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=SERVICE
+tick 118 t=118037
+SAMPLE t=118500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=SERVICE
+SAMPLE t=119000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=SERVICE
+tick 119 t=119037
+SAMPLE t=119500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=SERVICE
+EVENT seq=78 t=119529 type=BASELINE_PENDING mode=SERVICE severity=INFO ax=0 ay=0 az=1000 adc=1000 metric=0
+SAMPLE t=120000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=0 base_adc=1000 mode=SERVICE
+TASK name=service priority=3 runtime_ms=6329 stack_free_words=239 state=0
+TASK name=journal priority=1 runtime_ms=47606 stack_free_words=25 state=1
+TASK name=IDLE priority=0 runtime_ms=52473 stack_free_words=59 state=1
+TASK name=sensors priority=3 runtime_ms=13613 stack_free_words=74 state=2
+OS t=120058 total_ms=120023 tick_hz=1000 ticks=120003 switches=495335 heap_total=4800 free=856 min_free=856 msp_used=624 lock_timeout=0 range_errors=0
+HEALTH t=120077 slice_n=340730 slice_min_us=0 slice_avg_us=352 slice_max_us=21000 cmd_n=22 cmd_max_us=4000 event_age_ms=14 queue_drop=0 bus_flags=0 bus_pos=0
+tick 120 t=120096
+SAMPLE t=120500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=0 base_adc=1000 mode=SERVICE
+SAMPLE t=121000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=0 base_adc=1000 mode=SERVICE
+EVENT seq=79 t=121036 type=BASELINE_PENDING mode=SERVICE severity=INFO ax=0 ay=0 az=1000 adc=1000 metric=0
+tick 121 t=121049
+SAMPLE t=121500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=0 base_adc=1000 mode=SERVICE
+SAMPLE t=122000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=0 base_adc=1000 mode=SERVICE
+tick 122 t=122037
+SAMPLE t=122500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=0 base_adc=1000 mode=SERVICE
+SAMPLE t=123000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=0 base_adc=1000 mode=SERVICE
+EVENT seq=80 t=123016 type=SERVICE_OFF mode=CONTROL severity=INFO ax=0 ay=0 az=1000 adc=1000 metric=0
+COMMIT t=123032 gen=61 event_t=123016 latency_ms=16
+EVENT seq=81 t=123036 type=BASELINE_READY mode=CONTROL severity=INFO ax=0 ay=0 az=1000 adc=1000 metric=1000
+tick 123 t=123052
+SAMPLE t=123500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+SAMPLE t=124000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+EVENT seq=82 t=124016 type=USER_NEAR mode=CONTROL severity=INFO ax=2000 ay=0 az=1000 adc=1000 metric=0
+EVENT seq=83 t=124016 type=BODY_SHOCK mode=CONTROL severity=WARN ax=2000 ay=0 az=1000 adc=1000 metric=4000000
+COMMIT t=124040 gen=62 event_t=124016 latency_ms=24
+tick 124 t=124050
+COMMIT t=124059 gen=63 event_t=124016 latency_ms=43
+SAMPLE t=124500 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=CONTROL
+SAMPLE t=125000 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=CONTROL
+tick 125 t=125037
+SAMPLE t=125500 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=CONTROL
+SAMPLE t=126000 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=CONTROL
+tick 126 t=126037
+SAMPLE t=126500 ax=707 ay=0 az=707 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=CONTROL
+SAMPLE t=127000 ax=707 ay=0 az=707 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=CONTROL
+EVENT seq=84 t=127016 type=BODY_MOVED mode=CONTROL severity=WARN ax=707 ay=0 az=707 adc=1000 metric=20
+COMMIT t=127033 gen=64 event_t=127016 latency_ms=17
+tick 127 t=127040
+SAMPLE t=127500 ax=707 ay=0 az=707 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=CONTROL
+SAMPLE t=128000 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=CONTROL
+tick 128 t=128037
+EVENT seq=85 t=128336 type=LIGHT_CHANGED mode=CONTROL severity=WARN ax=0 ay=0 az=1000 adc=4000 metric=3000
+SAMPLE t=128500 ax=0 ay=0 az=1000 adc=4000 pir=1 imu=OK ready=1 base_adc=1000 mode=CONTROL
+SAMPLE t=129000 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=CONTROL
+tick 129 t=129037
+SAMPLE t=129500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+SAMPLE t=130000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+tick 130 t=130038
+SAMPLE t=130500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+SAMPLE t=131000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+tick 131 t=131037
+SAMPLE t=131500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+SAMPLE t=132000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+EVENT seq=86 t=132030 type=SERVICE_ON mode=SERVICE severity=INFO ax=0 ay=0 az=1000 adc=1000 metric=0
+tick 132 t=132043
+SAMPLE t=132500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=SERVICE
+SAMPLE t=133000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=SERVICE
+EVENT seq=87 t=133016 type=USER_NEAR mode=SERVICE severity=INFO ax=2000 ay=0 az=1000 adc=1000 metric=0
+EVENT seq=88 t=133016 type=BODY_SHOCK mode=SERVICE severity=INFO ax=2000 ay=0 az=1000 adc=1000 metric=4000000
+tick 133 t=133042
+SAMPLE t=133500 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=SERVICE
+SAMPLE t=134000 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=SERVICE
+tick 134 t=134037
+SAMPLE t=134500 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=SERVICE
+SAMPLE t=135000 ax=707 ay=0 az=707 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=SERVICE
+tick 135 t=135037
+SAMPLE t=135500 ax=707 ay=0 az=707 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=SERVICE
+EVENT seq=89 t=135516 type=BODY_MOVED mode=SERVICE severity=INFO ax=707 ay=0 az=707 adc=1000 metric=20
+SAMPLE t=136000 ax=707 ay=0 az=707 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=SERVICE
+tick 136 t=136037
+SAMPLE t=136500 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=SERVICE
+EVENT seq=90 t=136836 type=LIGHT_CHANGED mode=SERVICE severity=INFO ax=0 ay=0 az=1000 adc=4000 metric=3000
+SAMPLE t=137000 ax=0 ay=0 az=1000 adc=4000 pir=1 imu=OK ready=1 base_adc=1000 mode=SERVICE
+tick 137 t=137037
+SAMPLE t=137500 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=SERVICE
+SAMPLE t=138000 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=SERVICE
+tick 138 t=138037
+SAMPLE t=138500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=SERVICE
+SAMPLE t=139000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=SERVICE
+tick 139 t=139037
+SAMPLE t=139500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=SERVICE
+EVENT seq=91 t=139531 type=BASELINE_PENDING mode=SERVICE severity=INFO ax=0 ay=0 az=1000 adc=1000 metric=0
+SAMPLE t=140000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=0 base_adc=1000 mode=SERVICE
+tick 140 t=140037
+SAMPLE t=140500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=0 base_adc=1000 mode=SERVICE
+SAMPLE t=141000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=0 base_adc=1000 mode=SERVICE
+EVENT seq=92 t=141036 type=BASELINE_PENDING mode=SERVICE severity=INFO ax=0 ay=0 az=1000 adc=1000 metric=0
+tick 141 t=141049
+SAMPLE t=141500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=0 base_adc=1000 mode=SERVICE
+SAMPLE t=142000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=0 base_adc=1000 mode=SERVICE
+tick 142 t=142037
+SAMPLE t=142500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=0 base_adc=1000 mode=SERVICE
+SAMPLE t=143000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=0 base_adc=1000 mode=SERVICE
+EVENT seq=93 t=143032 type=SERVICE_OFF mode=CONTROL severity=INFO ax=0 ay=0 az=1000 adc=1000 metric=0
+EVENT seq=94 t=143036 type=BASELINE_READY mode=CONTROL severity=INFO ax=0 ay=0 az=1000 adc=1000 metric=1000
+tick 143 t=143057
+SAMPLE t=143500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+SAMPLE t=144000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+EVENT seq=95 t=144016 type=USER_NEAR mode=CONTROL severity=INFO ax=2000 ay=0 az=1000 adc=1000 metric=0
+EVENT seq=96 t=144016 type=BODY_SHOCK mode=CONTROL severity=WARN ax=2000 ay=0 az=1000 adc=1000 metric=4000000
+tick 144 t=144042
+SAMPLE t=144500 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=CONTROL
+SAMPLE t=145000 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=CONTROL
+tick 145 t=145037
+SAMPLE t=145500 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=CONTROL
+SAMPLE t=146000 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=CONTROL
+tick 146 t=146037
+SAMPLE t=146500 ax=707 ay=0 az=707 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=CONTROL
+SAMPLE t=147000 ax=707 ay=0 az=707 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=CONTROL
+EVENT seq=97 t=147016 type=BODY_MOVED mode=CONTROL severity=WARN ax=707 ay=0 az=707 adc=1000 metric=20
+tick 147 t=147037
+SAMPLE t=147500 ax=707 ay=0 az=707 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=CONTROL
+SAMPLE t=148000 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=CONTROL
+tick 148 t=148037
+EVENT seq=98 t=148336 type=LIGHT_CHANGED mode=CONTROL severity=WARN ax=0 ay=0 az=1000 adc=4000 metric=3000
+SAMPLE t=148500 ax=0 ay=0 az=1000 adc=4000 pir=1 imu=OK ready=1 base_adc=1000 mode=CONTROL
+SAMPLE t=149000 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=CONTROL
+tick 149 t=149037
+SAMPLE t=149500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+SAMPLE t=150000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+tick 150 t=150037
+SAMPLE t=150500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+SAMPLE t=151000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+tick 151 t=151037
+SAMPLE t=151500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+SAMPLE t=152000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+EVENT seq=99 t=152017 type=SERVICE_ON mode=SERVICE severity=INFO ax=0 ay=0 az=1000 adc=1000 metric=0
+tick 152 t=152038
+SAMPLE t=152500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=SERVICE
+SAMPLE t=153000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=SERVICE
+EVENT seq=100 t=153016 type=USER_NEAR mode=SERVICE severity=INFO ax=2000 ay=0 az=1000 adc=1000 metric=0
+EVENT seq=101 t=153016 type=BODY_SHOCK mode=SERVICE severity=INFO ax=2000 ay=0 az=1000 adc=1000 metric=4000000
+tick 153 t=153042
+SAMPLE t=153500 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=SERVICE
+SAMPLE t=154000 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=SERVICE
+tick 154 t=154037
+SAMPLE t=154500 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=SERVICE
+SAMPLE t=155000 ax=707 ay=0 az=707 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=SERVICE
+tick 155 t=155037
+SAMPLE t=155500 ax=707 ay=0 az=707 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=SERVICE
+EVENT seq=102 t=155516 type=BODY_MOVED mode=SERVICE severity=INFO ax=707 ay=0 az=707 adc=1000 metric=20
+SAMPLE t=156000 ax=707 ay=0 az=707 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=SERVICE
+tick 156 t=156037
+SAMPLE t=156500 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=SERVICE
+EVENT seq=103 t=156836 type=LIGHT_CHANGED mode=SERVICE severity=INFO ax=0 ay=0 az=1000 adc=4000 metric=3000
+SAMPLE t=157000 ax=0 ay=0 az=1000 adc=4000 pir=1 imu=OK ready=1 base_adc=1000 mode=SERVICE
+tick 157 t=157037
+SAMPLE t=157500 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=SERVICE
+SAMPLE t=158000 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=SERVICE
+tick 158 t=158038
+SAMPLE t=158500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=SERVICE
+SAMPLE t=159000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=SERVICE
+tick 159 t=159037
+SAMPLE t=159500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=SERVICE
+EVENT seq=104 t=159542 type=BASELINE_PENDING mode=SERVICE severity=INFO ax=0 ay=0 az=1000 adc=1000 metric=0
+SAMPLE t=160000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=0 base_adc=1000 mode=SERVICE
+tick 160 t=160037
+SAMPLE t=160500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=0 base_adc=1000 mode=SERVICE
+SAMPLE t=161000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=0 base_adc=1000 mode=SERVICE
+EVENT seq=105 t=161036 type=BASELINE_PENDING mode=SERVICE severity=INFO ax=0 ay=0 az=1000 adc=1000 metric=0
+tick 161 t=161050
+SAMPLE t=161500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=0 base_adc=1000 mode=SERVICE
+SAMPLE t=162000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=0 base_adc=1000 mode=SERVICE
+tick 162 t=162037
+SAMPLE t=162500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=0 base_adc=1000 mode=SERVICE
+SAMPLE t=163000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=0 base_adc=1000 mode=SERVICE
+EVENT seq=106 t=163036 type=BASELINE_READY mode=SERVICE severity=INFO ax=0 ay=0 az=1000 adc=1000 metric=1000
+EVENT seq=107 t=163037 type=SERVICE_OFF mode=CONTROL severity=INFO ax=0 ay=0 az=1000 adc=1000 metric=0
+tick 163 t=163063
+SAMPLE t=163500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+SAMPLE t=164000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+EVENT seq=108 t=164016 type=USER_NEAR mode=CONTROL severity=INFO ax=2000 ay=0 az=1000 adc=1000 metric=0
+EVENT seq=109 t=164016 type=BODY_SHOCK mode=CONTROL severity=WARN ax=2000 ay=0 az=1000 adc=1000 metric=4000000
+tick 164 t=164043
+SAMPLE t=164500 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=CONTROL
+SAMPLE t=165000 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=CONTROL
+tick 165 t=165037
+SAMPLE t=165500 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=CONTROL
+SAMPLE t=166000 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=CONTROL
+tick 166 t=166037
+SAMPLE t=166500 ax=707 ay=0 az=707 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=CONTROL
+SAMPLE t=167000 ax=707 ay=0 az=707 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=CONTROL
+EVENT seq=110 t=167016 type=BODY_MOVED mode=CONTROL severity=WARN ax=707 ay=0 az=707 adc=1000 metric=20
+tick 167 t=167037
+SAMPLE t=167500 ax=707 ay=0 az=707 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=CONTROL
+SAMPLE t=168000 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=CONTROL
+tick 168 t=168037
+EVENT seq=111 t=168336 type=LIGHT_CHANGED mode=CONTROL severity=WARN ax=0 ay=0 az=1000 adc=4000 metric=3000
+SAMPLE t=168500 ax=0 ay=0 az=1000 adc=4000 pir=1 imu=OK ready=1 base_adc=1000 mode=CONTROL
+SAMPLE t=169000 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=CONTROL
+tick 169 t=169038
+SAMPLE t=169500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+SAMPLE t=170000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+tick 170 t=170037
+SAMPLE t=170500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+SAMPLE t=171000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+tick 171 t=171037
+SAMPLE t=171500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+SAMPLE t=172000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+EVENT seq=112 t=172028 type=SERVICE_ON mode=SERVICE severity=INFO ax=0 ay=0 az=1000 adc=1000 metric=0
+tick 172 t=172041
+SAMPLE t=172500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=SERVICE
+SAMPLE t=173000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=SERVICE
+EVENT seq=113 t=173016 type=USER_NEAR mode=SERVICE severity=INFO ax=2000 ay=0 az=1000 adc=1000 metric=0
+EVENT seq=114 t=173016 type=BODY_SHOCK mode=SERVICE severity=INFO ax=2000 ay=0 az=1000 adc=1000 metric=4000000
+tick 173 t=173043
+SAMPLE t=173500 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=SERVICE
+SAMPLE t=174000 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=SERVICE
+tick 174 t=174037
+SAMPLE t=174500 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=SERVICE
+SAMPLE t=175000 ax=707 ay=0 az=707 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=SERVICE
+tick 175 t=175037
+SAMPLE t=175500 ax=707 ay=0 az=707 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=SERVICE
+EVENT seq=115 t=175516 type=BODY_MOVED mode=SERVICE severity=INFO ax=707 ay=0 az=707 adc=1000 metric=20
+SAMPLE t=176000 ax=707 ay=0 az=707 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=SERVICE
+tick 176 t=176037
+SAMPLE t=176500 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=SERVICE
+EVENT seq=116 t=176836 type=LIGHT_CHANGED mode=SERVICE severity=INFO ax=0 ay=0 az=1000 adc=4000 metric=3000
+SAMPLE t=177000 ax=0 ay=0 az=1000 adc=4000 pir=1 imu=OK ready=1 base_adc=1000 mode=SERVICE
+tick 177 t=177038
+SAMPLE t=177500 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=SERVICE
+SAMPLE t=178000 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=SERVICE
+tick 178 t=178037
+SAMPLE t=178500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=SERVICE
+SAMPLE t=179000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=SERVICE
+tick 179 t=179037
+SAMPLE t=179500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=SERVICE
+EVENT seq=117 t=179522 type=BASELINE_PENDING mode=SERVICE severity=INFO ax=0 ay=0 az=1000 adc=1000 metric=0
+SAMPLE t=180000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=0 base_adc=1000 mode=SERVICE
+TASK name=service priority=3 runtime_ms=10122 stack_free_words=235 state=0
+TASK name=journal priority=1 runtime_ms=72891 stack_free_words=25 state=1
+TASK name=IDLE priority=0 runtime_ms=76656 stack_free_words=59 state=1
+TASK name=sensors priority=3 runtime_ms=20348 stack_free_words=74 state=2
+OS t=180056 total_ms=180019 tick_hz=1000 ticks=180001 switches=748227 heap_total=4800 free=856 min_free=856 msp_used=624 lock_timeout=0 range_errors=0
+HEALTH t=180078 slice_n=510542 slice_min_us=0 slice_avg_us=352 slice_max_us=21000 cmd_n=33 cmd_max_us=4000 event_age_ms=14 queue_drop=0 bus_flags=0 bus_pos=0
+tick 180 t=180097
+SAMPLE t=180500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=0 base_adc=1000 mode=SERVICE
+SAMPLE t=181000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=0 base_adc=1000 mode=SERVICE
+EVENT seq=118 t=181036 type=BASELINE_PENDING mode=SERVICE severity=INFO ax=0 ay=0 az=1000 adc=1000 metric=0
+tick 181 t=181050
+SAMPLE t=181500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=0 base_adc=1000 mode=SERVICE
+SAMPLE t=182000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=0 base_adc=1000 mode=SERVICE
+tick 182 t=182037
+SAMPLE t=182500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=0 base_adc=1000 mode=SERVICE
+SAMPLE t=183000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=0 base_adc=1000 mode=SERVICE
+EVENT seq=119 t=183022 type=SERVICE_OFF mode=CONTROL severity=INFO ax=0 ay=0 az=1000 adc=1000 metric=0
+EVENT seq=120 t=183036 type=BASELINE_READY mode=CONTROL severity=INFO ax=0 ay=0 az=1000 adc=1000 metric=1000
+tick 183 t=183050
+SAMPLE t=183500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+SAMPLE t=184000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+EVENT seq=121 t=184016 type=USER_NEAR mode=CONTROL severity=INFO ax=2000 ay=0 az=1000 adc=1000 metric=0
+EVENT seq=122 t=184016 type=BODY_SHOCK mode=CONTROL severity=WARN ax=2000 ay=0 az=1000 adc=1000 metric=4000000
+tick 184 t=184043
+SAMPLE t=184500 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=CONTROL
+SAMPLE t=185000 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=CONTROL
+tick 185 t=185037
+SAMPLE t=185500 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=CONTROL
+SAMPLE t=186000 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=CONTROL
+tick 186 t=186037
+SAMPLE t=186500 ax=707 ay=0 az=707 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=CONTROL
+SAMPLE t=187000 ax=707 ay=0 az=707 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=CONTROL
+EVENT seq=123 t=187016 type=BODY_MOVED mode=CONTROL severity=WARN ax=707 ay=0 az=707 adc=1000 metric=20
+tick 187 t=187037
+SAMPLE t=187500 ax=707 ay=0 az=707 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=CONTROL
+SAMPLE t=188000 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=CONTROL
+tick 188 t=188037
+EVENT seq=124 t=188336 type=LIGHT_CHANGED mode=CONTROL severity=WARN ax=0 ay=0 az=1000 adc=4000 metric=3000
+SAMPLE t=188500 ax=0 ay=0 az=1000 adc=4000 pir=1 imu=OK ready=1 base_adc=1000 mode=CONTROL
+SAMPLE t=189000 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=CONTROL
+tick 189 t=189037
+SAMPLE t=189500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+SAMPLE t=190000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+tick 190 t=190037
+SAMPLE t=190500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+SAMPLE t=191000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+tick 191 t=191037
+SAMPLE t=191500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+SAMPLE t=192000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+EVENT seq=125 t=192023 type=SERVICE_ON mode=SERVICE severity=INFO ax=0 ay=0 az=1000 adc=1000 metric=0
+tick 192 t=192037
+SAMPLE t=192500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=SERVICE
+SAMPLE t=193000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=SERVICE
+EVENT seq=126 t=193016 type=USER_NEAR mode=SERVICE severity=INFO ax=2000 ay=0 az=1000 adc=1000 metric=0
+EVENT seq=127 t=193016 type=BODY_SHOCK mode=SERVICE severity=INFO ax=2000 ay=0 az=1000 adc=1000 metric=4000000
+tick 193 t=193043
+SAMPLE t=193500 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=SERVICE
+SAMPLE t=194000 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=SERVICE
+tick 194 t=194037
+SAMPLE t=194500 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=SERVICE
+SAMPLE t=195000 ax=707 ay=0 az=707 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=SERVICE
+tick 195 t=195037
+SAMPLE t=195500 ax=707 ay=0 az=707 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=SERVICE
+EVENT seq=128 t=195516 type=BODY_MOVED mode=SERVICE severity=INFO ax=707 ay=0 az=707 adc=1000 metric=20
+SAMPLE t=196000 ax=707 ay=0 az=707 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=SERVICE
+tick 196 t=196037
+SAMPLE t=196500 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=SERVICE
+EVENT seq=129 t=196836 type=LIGHT_CHANGED mode=SERVICE severity=INFO ax=0 ay=0 az=1000 adc=4000 metric=3000
+SAMPLE t=197000 ax=0 ay=0 az=1000 adc=4000 pir=1 imu=OK ready=1 base_adc=1000 mode=SERVICE
+tick 197 t=197037
+SAMPLE t=197500 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=SERVICE
+SAMPLE t=198000 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=SERVICE
+tick 198 t=198037
+SAMPLE t=198500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=SERVICE
+SAMPLE t=199000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=SERVICE
+tick 199 t=199037
+SAMPLE t=199500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=SERVICE
+EVENT seq=130 t=199532 type=BASELINE_PENDING mode=SERVICE severity=INFO ax=0 ay=0 az=1000 adc=1000 metric=0
+SAMPLE t=200000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=0 base_adc=1000 mode=SERVICE
+tick 200 t=200037
+SAMPLE t=200500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=0 base_adc=1000 mode=SERVICE
+SAMPLE t=201000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=0 base_adc=1000 mode=SERVICE
+tick 201 t=201037
+EVENT seq=131 t=201039 type=BASELINE_PENDING mode=SERVICE severity=INFO ax=0 ay=0 az=1000 adc=1000 metric=0
+SAMPLE t=201500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=0 base_adc=1000 mode=SERVICE
+SAMPLE t=202000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=0 base_adc=1000 mode=SERVICE
+tick 202 t=202037
+SAMPLE t=202500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=0 base_adc=1000 mode=SERVICE
+SAMPLE t=203000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=0 base_adc=1000 mode=SERVICE
+EVENT seq=132 t=203032 type=SERVICE_OFF mode=CONTROL severity=INFO ax=0 ay=0 az=1000 adc=1000 metric=0
+tick 203 t=203045
+EVENT seq=133 t=203056 type=BASELINE_READY mode=CONTROL severity=INFO ax=0 ay=0 az=1000 adc=1000 metric=1000
+SAMPLE t=203500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+SAMPLE t=204000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+EVENT seq=134 t=204016 type=USER_NEAR mode=CONTROL severity=INFO ax=2000 ay=0 az=1000 adc=1000 metric=0
+EVENT seq=135 t=204016 type=BODY_SHOCK mode=CONTROL severity=WARN ax=2000 ay=0 az=1000 adc=1000 metric=4000000
+tick 204 t=204044
+SAMPLE t=204500 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=CONTROL
+SAMPLE t=205000 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=CONTROL
+tick 205 t=205037
+SAMPLE t=205500 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=CONTROL
+SAMPLE t=206000 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=CONTROL
+tick 206 t=206037
+SAMPLE t=206500 ax=707 ay=0 az=707 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=CONTROL
+SAMPLE t=207000 ax=707 ay=0 az=707 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=CONTROL
+EVENT seq=136 t=207016 type=BODY_MOVED mode=CONTROL severity=WARN ax=707 ay=0 az=707 adc=1000 metric=20
+tick 207 t=207037
+SAMPLE t=207500 ax=707 ay=0 az=707 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=CONTROL
+SAMPLE t=208000 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=CONTROL
+tick 208 t=208037
+EVENT seq=137 t=208336 type=LIGHT_CHANGED mode=CONTROL severity=WARN ax=0 ay=0 az=1000 adc=4000 metric=3000
+SAMPLE t=208500 ax=0 ay=0 az=1000 adc=4000 pir=1 imu=OK ready=1 base_adc=1000 mode=CONTROL
+SAMPLE t=209000 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=CONTROL
+tick 209 t=209037
+SAMPLE t=209500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+SAMPLE t=210000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+tick 210 t=210037
+SAMPLE t=210500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+SAMPLE t=211000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+tick 211 t=211037
+SAMPLE t=211500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+SAMPLE t=212000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+EVENT seq=138 t=212037 type=SERVICE_ON mode=SERVICE severity=INFO ax=0 ay=0 az=1000 adc=1000 metric=0
+tick 212 t=212050
+SAMPLE t=212500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=SERVICE
+SAMPLE t=213000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=SERVICE
+EVENT seq=139 t=213016 type=USER_NEAR mode=SERVICE severity=INFO ax=2000 ay=0 az=1000 adc=1000 metric=0
+EVENT seq=140 t=213016 type=BODY_SHOCK mode=SERVICE severity=INFO ax=2000 ay=0 az=1000 adc=1000 metric=4000000
+tick 213 t=213042
+SAMPLE t=213500 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=SERVICE
+SAMPLE t=214000 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=SERVICE
+tick 214 t=214037
+SAMPLE t=214500 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=SERVICE
+SAMPLE t=215000 ax=707 ay=0 az=707 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=SERVICE
+tick 215 t=215037
+SAMPLE t=215500 ax=707 ay=0 az=707 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=SERVICE
+EVENT seq=141 t=215516 type=BODY_MOVED mode=SERVICE severity=INFO ax=707 ay=0 az=707 adc=1000 metric=20
+SAMPLE t=216000 ax=707 ay=0 az=707 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=SERVICE
+tick 216 t=216037
+SAMPLE t=216500 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=SERVICE
+EVENT seq=142 t=216836 type=LIGHT_CHANGED mode=SERVICE severity=INFO ax=0 ay=0 az=1000 adc=4000 metric=3000
+SAMPLE t=217000 ax=0 ay=0 az=1000 adc=4000 pir=1 imu=OK ready=1 base_adc=1000 mode=SERVICE
+tick 217 t=217037
+SAMPLE t=217500 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=SERVICE
+SAMPLE t=218000 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=SERVICE
+tick 218 t=218037
+SAMPLE t=218500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=SERVICE
+SAMPLE t=219000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=SERVICE
+tick 219 t=219037
+SAMPLE t=219500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=SERVICE
+EVENT seq=143 t=219537 type=BASELINE_PENDING mode=SERVICE severity=INFO ax=0 ay=0 az=1000 adc=1000 metric=0
+SAMPLE t=220000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=0 base_adc=1000 mode=SERVICE
+tick 220 t=220037
+SAMPLE t=220500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=0 base_adc=1000 mode=SERVICE
+SAMPLE t=221000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=0 base_adc=1000 mode=SERVICE
+tick 221 t=221037
+EVENT seq=144 t=221039 type=BASELINE_PENDING mode=SERVICE severity=INFO ax=0 ay=0 az=1000 adc=1000 metric=0
+SAMPLE t=221500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=0 base_adc=1000 mode=SERVICE
+SAMPLE t=222000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=0 base_adc=1000 mode=SERVICE
+tick 222 t=222037
+SAMPLE t=222500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=0 base_adc=1000 mode=SERVICE
+SAMPLE t=223000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=0 base_adc=1000 mode=SERVICE
+EVENT seq=145 t=223028 type=SERVICE_OFF mode=CONTROL severity=INFO ax=0 ay=0 az=1000 adc=1000 metric=0
+tick 223 t=223041
+EVENT seq=146 t=223056 type=BASELINE_READY mode=CONTROL severity=INFO ax=0 ay=0 az=1000 adc=1000 metric=1000
+SAMPLE t=223500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+SAMPLE t=224000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+EVENT seq=147 t=224016 type=USER_NEAR mode=CONTROL severity=INFO ax=2000 ay=0 az=1000 adc=1000 metric=0
+EVENT seq=148 t=224016 type=BODY_SHOCK mode=CONTROL severity=WARN ax=2000 ay=0 az=1000 adc=1000 metric=4000000
+tick 224 t=224043
+SAMPLE t=224500 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=CONTROL
+SAMPLE t=225000 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=CONTROL
+tick 225 t=225037
+SAMPLE t=225500 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=CONTROL
+SAMPLE t=226000 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=CONTROL
+tick 226 t=226037
+SAMPLE t=226500 ax=707 ay=0 az=707 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=CONTROL
+SAMPLE t=227000 ax=707 ay=0 az=707 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=CONTROL
+EVENT seq=149 t=227016 type=BODY_MOVED mode=CONTROL severity=WARN ax=707 ay=0 az=707 adc=1000 metric=20
+tick 227 t=227037
+SAMPLE t=227500 ax=707 ay=0 az=707 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=CONTROL
+SAMPLE t=228000 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=CONTROL
+tick 228 t=228037
+EVENT seq=150 t=228336 type=LIGHT_CHANGED mode=CONTROL severity=WARN ax=0 ay=0 az=1000 adc=4000 metric=3000
+SAMPLE t=228500 ax=0 ay=0 az=1000 adc=4000 pir=1 imu=OK ready=1 base_adc=1000 mode=CONTROL
+SAMPLE t=229000 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=CONTROL
+tick 229 t=229037
+SAMPLE t=229500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+SAMPLE t=230000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+tick 230 t=230037
+SAMPLE t=230500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+SAMPLE t=231000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+tick 231 t=231037
+SAMPLE t=231500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+SAMPLE t=232000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+EVENT seq=151 t=232031 type=SERVICE_ON mode=SERVICE severity=INFO ax=0 ay=0 az=1000 adc=1000 metric=0
+tick 232 t=232044
+SAMPLE t=232500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=SERVICE
+SAMPLE t=233000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=SERVICE
+EVENT seq=152 t=233016 type=USER_NEAR mode=SERVICE severity=INFO ax=2000 ay=0 az=1000 adc=1000 metric=0
+EVENT seq=153 t=233016 type=BODY_SHOCK mode=SERVICE severity=INFO ax=2000 ay=0 az=1000 adc=1000 metric=4000000
+tick 233 t=233041
+SAMPLE t=233500 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=SERVICE
+SAMPLE t=234000 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=SERVICE
+tick 234 t=234037
+SAMPLE t=234500 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=SERVICE
+SAMPLE t=235000 ax=707 ay=0 az=707 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=SERVICE
+tick 235 t=235037
+SAMPLE t=235500 ax=707 ay=0 az=707 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=SERVICE
+EVENT seq=154 t=235516 type=BODY_MOVED mode=SERVICE severity=INFO ax=707 ay=0 az=707 adc=1000 metric=20
+SAMPLE t=236000 ax=707 ay=0 az=707 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=SERVICE
+tick 236 t=236037
+SAMPLE t=236500 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=SERVICE
+EVENT seq=155 t=236836 type=LIGHT_CHANGED mode=SERVICE severity=INFO ax=0 ay=0 az=1000 adc=4000 metric=3000
+SAMPLE t=237000 ax=0 ay=0 az=1000 adc=4000 pir=1 imu=OK ready=1 base_adc=1000 mode=SERVICE
+tick 237 t=237037
+SAMPLE t=237500 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=SERVICE
+SAMPLE t=238000 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=SERVICE
+tick 238 t=238037
+SAMPLE t=238500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=SERVICE
+SAMPLE t=239000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=SERVICE
+tick 239 t=239037
+SAMPLE t=239500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=SERVICE
+EVENT seq=156 t=239530 type=BASELINE_PENDING mode=SERVICE severity=INFO ax=0 ay=0 az=1000 adc=1000 metric=0
+SAMPLE t=240000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=0 base_adc=1000 mode=SERVICE
+TASK name=service priority=3 runtime_ms=14048 stack_free_words=235 state=0
+TASK name=journal priority=1 runtime_ms=97491 stack_free_words=25 state=1
+TASK name=IDLE priority=0 runtime_ms=101421 stack_free_words=59 state=1
+TASK name=sensors priority=3 runtime_ms=27072 stack_free_words=71 state=2
+OS t=240069 total_ms=240034 tick_hz=1000 ticks=240014 switches=1000629 heap_total=4800 free=856 min_free=856 msp_used=624 lock_timeout=0 range_errors=0
+HEALTH t=240088 slice_n=680352 slice_min_us=0 slice_avg_us=352 slice_max_us=21000 cmd_n=44 cmd_max_us=4000 event_age_ms=14 queue_drop=0 bus_flags=0 bus_pos=0
+tick 240 t=240106
+SAMPLE t=240500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=0 base_adc=1000 mode=SERVICE
+SAMPLE t=241000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=0 base_adc=1000 mode=SERVICE
+tick 241 t=241037
+EVENT seq=157 t=241039 type=BASELINE_PENDING mode=SERVICE severity=INFO ax=0 ay=0 az=1000 adc=1000 metric=0
+SAMPLE t=241500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=0 base_adc=1000 mode=SERVICE
+SAMPLE t=242000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=0 base_adc=1000 mode=SERVICE
+tick 242 t=242037
+SAMPLE t=242500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=0 base_adc=1000 mode=SERVICE
+SAMPLE t=243000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=0 base_adc=1000 mode=SERVICE
+EVENT seq=158 t=243024 type=SERVICE_OFF mode=CONTROL severity=INFO ax=0 ay=0 az=1000 adc=1000 metric=0
+tick 243 t=243038
+EVENT seq=159 t=243056 type=BASELINE_READY mode=CONTROL severity=INFO ax=0 ay=0 az=1000 adc=1000 metric=1000
+SAMPLE t=243500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+SAMPLE t=244000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+EVENT seq=160 t=244016 type=USER_NEAR mode=CONTROL severity=INFO ax=2000 ay=0 az=1000 adc=1000 metric=0
+EVENT seq=161 t=244016 type=BODY_SHOCK mode=CONTROL severity=WARN ax=2000 ay=0 az=1000 adc=1000 metric=4000000
+tick 244 t=244042
+SAMPLE t=244500 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=CONTROL
+SAMPLE t=245000 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=CONTROL
+tick 245 t=245037
+SAMPLE t=245500 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=CONTROL
+SAMPLE t=246000 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=CONTROL
+tick 246 t=246037
+SAMPLE t=246500 ax=707 ay=0 az=707 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=CONTROL
+SAMPLE t=247000 ax=707 ay=0 az=707 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=CONTROL
+EVENT seq=162 t=247016 type=BODY_MOVED mode=CONTROL severity=WARN ax=707 ay=0 az=707 adc=1000 metric=20
+tick 247 t=247037
+SAMPLE t=247500 ax=707 ay=0 az=707 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=CONTROL
+SAMPLE t=248000 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=CONTROL
+tick 248 t=248037
+EVENT seq=163 t=248336 type=LIGHT_CHANGED mode=CONTROL severity=WARN ax=0 ay=0 az=1000 adc=4000 metric=3000
+SAMPLE t=248500 ax=0 ay=0 az=1000 adc=4000 pir=1 imu=OK ready=1 base_adc=1000 mode=CONTROL
+SAMPLE t=249000 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=CONTROL
+tick 249 t=249037
+SAMPLE t=249500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+SAMPLE t=250000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+tick 250 t=250037
+SAMPLE t=250500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+SAMPLE t=251000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+tick 251 t=251037
+SAMPLE t=251500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+SAMPLE t=252000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+EVENT seq=164 t=252025 type=SERVICE_ON mode=SERVICE severity=INFO ax=0 ay=0 az=1000 adc=1000 metric=0
+tick 252 t=252037
+SAMPLE t=252500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=SERVICE
+SAMPLE t=253000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=SERVICE
+EVENT seq=165 t=253016 type=USER_NEAR mode=SERVICE severity=INFO ax=2000 ay=0 az=1000 adc=1000 metric=0
+EVENT seq=166 t=253016 type=BODY_SHOCK mode=SERVICE severity=INFO ax=2000 ay=0 az=1000 adc=1000 metric=4000000
+tick 253 t=253044
+SAMPLE t=253500 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=SERVICE
+SAMPLE t=254000 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=SERVICE
+tick 254 t=254037
+SAMPLE t=254500 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=SERVICE
+SAMPLE t=255000 ax=707 ay=0 az=707 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=SERVICE
+tick 255 t=255037
+SAMPLE t=255500 ax=707 ay=0 az=707 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=SERVICE
+EVENT seq=167 t=255516 type=BODY_MOVED mode=SERVICE severity=INFO ax=707 ay=0 az=707 adc=1000 metric=20
+SAMPLE t=256000 ax=707 ay=0 az=707 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=SERVICE
+tick 256 t=256037
+SAMPLE t=256500 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=SERVICE
+EVENT seq=168 t=256836 type=LIGHT_CHANGED mode=SERVICE severity=INFO ax=0 ay=0 az=1000 adc=4000 metric=3000
+SAMPLE t=257000 ax=0 ay=0 az=1000 adc=4000 pir=1 imu=OK ready=1 base_adc=1000 mode=SERVICE
+tick 257 t=257037
+SAMPLE t=257500 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=SERVICE
+SAMPLE t=258000 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=SERVICE
+tick 258 t=258037
+SAMPLE t=258500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=SERVICE
+SAMPLE t=259000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=SERVICE
+tick 259 t=259037
+SAMPLE t=259500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=SERVICE
+EVENT seq=169 t=259533 type=BASELINE_PENDING mode=SERVICE severity=INFO ax=0 ay=0 az=1000 adc=1000 metric=0
+SAMPLE t=260000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=0 base_adc=1000 mode=SERVICE
+tick 260 t=260037
+SAMPLE t=260500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=0 base_adc=1000 mode=SERVICE
+SAMPLE t=261000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=0 base_adc=1000 mode=SERVICE
+tick 261 t=261037
+EVENT seq=170 t=261039 type=BASELINE_PENDING mode=SERVICE severity=INFO ax=0 ay=0 az=1000 adc=1000 metric=0
+SAMPLE t=261500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=0 base_adc=1000 mode=SERVICE
+SAMPLE t=262000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=0 base_adc=1000 mode=SERVICE
+tick 262 t=262037
+SAMPLE t=262500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=0 base_adc=1000 mode=SERVICE
+SAMPLE t=263000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=0 base_adc=1000 mode=SERVICE
+tick 263 t=263037
+EVENT seq=171 t=263043 type=SERVICE_OFF mode=CONTROL severity=INFO ax=0 ay=0 az=1000 adc=1000 metric=0
+EVENT seq=172 t=263056 type=BASELINE_READY mode=CONTROL severity=INFO ax=0 ay=0 az=1000 adc=1000 metric=1000
+SAMPLE t=263500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+SAMPLE t=264000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+EVENT seq=173 t=264016 type=USER_NEAR mode=CONTROL severity=INFO ax=2000 ay=0 az=1000 adc=1000 metric=0
+EVENT seq=174 t=264016 type=BODY_SHOCK mode=CONTROL severity=WARN ax=2000 ay=0 az=1000 adc=1000 metric=4000000
+tick 264 t=264042
+SAMPLE t=264500 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=CONTROL
+SAMPLE t=265000 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=CONTROL
+tick 265 t=265037
+SAMPLE t=265500 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=CONTROL
+SAMPLE t=266000 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=CONTROL
+tick 266 t=266037
+SAMPLE t=266500 ax=707 ay=0 az=707 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=CONTROL
+SAMPLE t=267000 ax=707 ay=0 az=707 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=CONTROL
+EVENT seq=175 t=267016 type=BODY_MOVED mode=CONTROL severity=WARN ax=707 ay=0 az=707 adc=1000 metric=20
+tick 267 t=267037
+SAMPLE t=267500 ax=707 ay=0 az=707 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=CONTROL
+SAMPLE t=268000 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=CONTROL
+tick 268 t=268037
+EVENT seq=176 t=268336 type=LIGHT_CHANGED mode=CONTROL severity=WARN ax=0 ay=0 az=1000 adc=4000 metric=3000
+SAMPLE t=268500 ax=0 ay=0 az=1000 adc=4000 pir=1 imu=OK ready=1 base_adc=1000 mode=CONTROL
+SAMPLE t=269000 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=CONTROL
+tick 269 t=269037
+SAMPLE t=269500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+SAMPLE t=270000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+tick 270 t=270037
+SAMPLE t=270500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+SAMPLE t=271000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+tick 271 t=271037
+SAMPLE t=271500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+SAMPLE t=272000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+EVENT seq=177 t=272019 type=SERVICE_ON mode=SERVICE severity=INFO ax=0 ay=0 az=1000 adc=1000 metric=0
+tick 272 t=272037
+SAMPLE t=272500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=SERVICE
+SAMPLE t=273000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=SERVICE
+EVENT seq=178 t=273016 type=USER_NEAR mode=SERVICE severity=INFO ax=2000 ay=0 az=1000 adc=1000 metric=0
+EVENT seq=179 t=273016 type=BODY_SHOCK mode=SERVICE severity=INFO ax=2000 ay=0 az=1000 adc=1000 metric=4000000
+tick 273 t=273043
+SAMPLE t=273500 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=SERVICE
+SAMPLE t=274000 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=SERVICE
+tick 274 t=274037
+SAMPLE t=274500 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=SERVICE
+SAMPLE t=275000 ax=707 ay=0 az=707 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=SERVICE
+tick 275 t=275037
+SAMPLE t=275500 ax=707 ay=0 az=707 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=SERVICE
+EVENT seq=180 t=275516 type=BODY_MOVED mode=SERVICE severity=INFO ax=707 ay=0 az=707 adc=1000 metric=20
+SAMPLE t=276000 ax=707 ay=0 az=707 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=SERVICE
+tick 276 t=276037
+SAMPLE t=276500 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=SERVICE
+EVENT seq=181 t=276836 type=LIGHT_CHANGED mode=SERVICE severity=INFO ax=0 ay=0 az=1000 adc=4000 metric=3000
+SAMPLE t=277000 ax=0 ay=0 az=1000 adc=4000 pir=1 imu=OK ready=1 base_adc=1000 mode=SERVICE
+tick 277 t=277037
+SAMPLE t=277500 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=SERVICE
+SAMPLE t=278000 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=SERVICE
+tick 278 t=278037
+SAMPLE t=278500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=SERVICE
+SAMPLE t=279000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=SERVICE
+tick 279 t=279037
+SAMPLE t=279500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=SERVICE
+EVENT seq=182 t=279521 type=BASELINE_PENDING mode=SERVICE severity=INFO ax=0 ay=0 az=1000 adc=1000 metric=0
+SAMPLE t=280000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=0 base_adc=1000 mode=SERVICE
+tick 280 t=280037
+SAMPLE t=280500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=0 base_adc=1000 mode=SERVICE
+SAMPLE t=281000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=0 base_adc=1000 mode=SERVICE
+tick 281 t=281037
+EVENT seq=183 t=281039 type=BASELINE_PENDING mode=SERVICE severity=INFO ax=0 ay=0 az=1000 adc=1000 metric=0
+SAMPLE t=281500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=0 base_adc=1000 mode=SERVICE
+SAMPLE t=282000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=0 base_adc=1000 mode=SERVICE
+tick 282 t=282037
+SAMPLE t=282500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=0 base_adc=1000 mode=SERVICE
+SAMPLE t=283000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=0 base_adc=1000 mode=SERVICE
+tick 283 t=283037
+EVENT seq=184 t=283039 type=SERVICE_OFF mode=CONTROL severity=INFO ax=0 ay=0 az=1000 adc=1000 metric=0
+EVENT seq=185 t=283056 type=BASELINE_READY mode=CONTROL severity=INFO ax=0 ay=0 az=1000 adc=1000 metric=1000
+SAMPLE t=283500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+SAMPLE t=284000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+EVENT seq=186 t=284016 type=USER_NEAR mode=CONTROL severity=INFO ax=2000 ay=0 az=1000 adc=1000 metric=0
+EVENT seq=187 t=284016 type=BODY_SHOCK mode=CONTROL severity=WARN ax=2000 ay=0 az=1000 adc=1000 metric=4000000
+tick 284 t=284042
+SAMPLE t=284500 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=CONTROL
+SAMPLE t=285000 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=CONTROL
+tick 285 t=285037
+SAMPLE t=285500 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=CONTROL
+SAMPLE t=286000 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=CONTROL
+tick 286 t=286037
+SAMPLE t=286500 ax=707 ay=0 az=707 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=CONTROL
+SAMPLE t=287000 ax=707 ay=0 az=707 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=CONTROL
+EVENT seq=188 t=287016 type=BODY_MOVED mode=CONTROL severity=WARN ax=707 ay=0 az=707 adc=1000 metric=20
+tick 287 t=287038
+SAMPLE t=287500 ax=707 ay=0 az=707 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=CONTROL
+SAMPLE t=288000 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=CONTROL
+tick 288 t=288037
+EVENT seq=189 t=288336 type=LIGHT_CHANGED mode=CONTROL severity=WARN ax=0 ay=0 az=1000 adc=4000 metric=3000
+SAMPLE t=288500 ax=0 ay=0 az=1000 adc=4000 pir=1 imu=OK ready=1 base_adc=1000 mode=CONTROL
+SAMPLE t=289000 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=CONTROL
+tick 289 t=289037
+SAMPLE t=289500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+SAMPLE t=290000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+tick 290 t=290037
+SAMPLE t=290500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+SAMPLE t=291000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+tick 291 t=291037
+SAMPLE t=291500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+SAMPLE t=292000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+EVENT seq=190 t=292032 type=SERVICE_ON mode=SERVICE severity=INFO ax=0 ay=0 az=1000 adc=1000 metric=0
+tick 292 t=292044
+SAMPLE t=292500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=SERVICE
+SAMPLE t=293000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=SERVICE
+EVENT seq=191 t=293016 type=USER_NEAR mode=SERVICE severity=INFO ax=2000 ay=0 az=1000 adc=1000 metric=0
+EVENT seq=192 t=293016 type=BODY_SHOCK mode=SERVICE severity=INFO ax=2000 ay=0 az=1000 adc=1000 metric=4000000
+tick 293 t=293042
+SAMPLE t=293500 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=SERVICE
+SAMPLE t=294000 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=SERVICE
+tick 294 t=294038
+SAMPLE t=294500 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=SERVICE
+SAMPLE t=295000 ax=707 ay=0 az=707 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=SERVICE
+tick 295 t=295037
+SAMPLE t=295500 ax=707 ay=0 az=707 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=SERVICE
+EVENT seq=193 t=295516 type=BODY_MOVED mode=SERVICE severity=INFO ax=707 ay=0 az=707 adc=1000 metric=20
+SAMPLE t=296000 ax=707 ay=0 az=707 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=SERVICE
+tick 296 t=296037
+SAMPLE t=296500 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=SERVICE
+EVENT seq=194 t=296836 type=LIGHT_CHANGED mode=SERVICE severity=INFO ax=0 ay=0 az=1000 adc=4000 metric=3000
+SAMPLE t=297000 ax=0 ay=0 az=1000 adc=4000 pir=1 imu=OK ready=1 base_adc=1000 mode=SERVICE
+tick 297 t=297037
+SAMPLE t=297500 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=SERVICE
+SAMPLE t=298000 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=SERVICE
+tick 298 t=298037
+SAMPLE t=298500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=SERVICE
+SAMPLE t=299000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=SERVICE
+tick 299 t=299037
+SAMPLE t=299500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=SERVICE
+EVENT seq=195 t=299532 type=BASELINE_PENDING mode=SERVICE severity=INFO ax=0 ay=0 az=1000 adc=1000 metric=0
+SAMPLE t=300000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=0 base_adc=1000 mode=SERVICE
+TASK name=service priority=2 runtime_ms=17988 stack_free_words=235 state=0
+TASK name=journal priority=1 runtime_ms=121578 stack_free_words=25 state=1
+TASK name=IDLE priority=0 runtime_ms=126702 stack_free_words=59 state=1
+TASK name=sensors priority=3 runtime_ms=33764 stack_free_words=71 state=2
+OS t=300076 total_ms=300035 tick_hz=1000 ticks=300021 switches=1252219 heap_total=4800 free=856 min_free=856 msp_used=624 lock_timeout=0 range_errors=0
+HEALTH t=300094 slice_n=850171 slice_min_us=0 slice_avg_us=352 slice_max_us=21000 cmd_n=55 cmd_max_us=4000 event_age_ms=14 queue_drop=0 bus_flags=0 bus_pos=0
+tick 300 t=300113
+SAMPLE t=300500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=0 base_adc=1000 mode=SERVICE
+SAMPLE t=301000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=0 base_adc=1000 mode=SERVICE
+tick 301 t=301037
+EVENT seq=196 t=301039 type=BASELINE_PENDING mode=SERVICE severity=INFO ax=0 ay=0 az=1000 adc=1000 metric=0
+SAMPLE t=301500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=0 base_adc=1000 mode=SERVICE
+SAMPLE t=302000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=0 base_adc=1000 mode=SERVICE
+tick 302 t=302037
+SAMPLE t=302500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=0 base_adc=1000 mode=SERVICE
+SAMPLE t=303000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=0 base_adc=1000 mode=SERVICE
+EVENT seq=197 t=303032 type=SERVICE_OFF mode=CONTROL severity=INFO ax=0 ay=0 az=1000 adc=1000 metric=0
+tick 303 t=303045
+EVENT seq=198 t=303056 type=BASELINE_READY mode=CONTROL severity=INFO ax=0 ay=0 az=1000 adc=1000 metric=1000
+SAMPLE t=303500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+SAMPLE t=304000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+EVENT seq=199 t=304016 type=USER_NEAR mode=CONTROL severity=INFO ax=2000 ay=0 az=1000 adc=1000 metric=0
+EVENT seq=200 t=304016 type=BODY_SHOCK mode=CONTROL severity=WARN ax=2000 ay=0 az=1000 adc=1000 metric=4000000
+tick 304 t=304044
+SAMPLE t=304500 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=CONTROL
+SAMPLE t=305000 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=CONTROL
+tick 305 t=305037
+SAMPLE t=305500 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=CONTROL
+SAMPLE t=306000 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=CONTROL
+tick 306 t=306037
+SAMPLE t=306500 ax=707 ay=0 az=707 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=CONTROL
+SAMPLE t=307000 ax=707 ay=0 az=707 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=CONTROL
+EVENT seq=201 t=307016 type=BODY_MOVED mode=CONTROL severity=WARN ax=707 ay=0 az=707 adc=1000 metric=20
+tick 307 t=307037
+SAMPLE t=307500 ax=707 ay=0 az=707 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=CONTROL
+SAMPLE t=308000 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=CONTROL
+tick 308 t=308037
+EVENT seq=202 t=308336 type=LIGHT_CHANGED mode=CONTROL severity=WARN ax=0 ay=0 az=1000 adc=4000 metric=3000
+SAMPLE t=308500 ax=0 ay=0 az=1000 adc=4000 pir=1 imu=OK ready=1 base_adc=1000 mode=CONTROL
+SAMPLE t=309000 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=CONTROL
+tick 309 t=309037
+SAMPLE t=309500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+SAMPLE t=310000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+tick 310 t=310037
+SAMPLE t=310500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+SAMPLE t=311000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+tick 311 t=311037
+SAMPLE t=311500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+SAMPLE t=312000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+EVENT seq=203 t=312037 type=SERVICE_ON mode=SERVICE severity=INFO ax=0 ay=0 az=1000 adc=1000 metric=0
+tick 312 t=312050
+SAMPLE t=312500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=SERVICE
+SAMPLE t=313000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=SERVICE
+EVENT seq=204 t=313016 type=USER_NEAR mode=SERVICE severity=INFO ax=2000 ay=0 az=1000 adc=1000 metric=0
+EVENT seq=205 t=313016 type=BODY_SHOCK mode=SERVICE severity=INFO ax=2000 ay=0 az=1000 adc=1000 metric=4000000
+tick 313 t=313044
+SAMPLE t=313500 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=SERVICE
+SAMPLE t=314000 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=SERVICE
+tick 314 t=314037
+SAMPLE t=314500 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=SERVICE
+SAMPLE t=315000 ax=707 ay=0 az=707 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=SERVICE
+tick 315 t=315037
+SAMPLE t=315500 ax=707 ay=0 az=707 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=SERVICE
+EVENT seq=206 t=315516 type=BODY_MOVED mode=SERVICE severity=INFO ax=707 ay=0 az=707 adc=1000 metric=20
+SAMPLE t=316000 ax=707 ay=0 az=707 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=SERVICE
+tick 316 t=316037
+SAMPLE t=316500 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=SERVICE
+EVENT seq=207 t=316836 type=LIGHT_CHANGED mode=SERVICE severity=INFO ax=0 ay=0 az=1000 adc=4000 metric=3000
+SAMPLE t=317000 ax=0 ay=0 az=1000 adc=4000 pir=1 imu=OK ready=1 base_adc=1000 mode=SERVICE
+tick 317 t=317037
+SAMPLE t=317500 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=SERVICE
+SAMPLE t=318000 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=SERVICE
+tick 318 t=318037
+SAMPLE t=318500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=SERVICE
+SAMPLE t=319000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=SERVICE
+tick 319 t=319037
+SAMPLE t=319500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=SERVICE
+EVENT seq=208 t=319518 type=BASELINE_PENDING mode=SERVICE severity=INFO ax=0 ay=0 az=1000 adc=1000 metric=0
+SAMPLE t=320000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=0 base_adc=1000 mode=SERVICE
+tick 320 t=320037
+SAMPLE t=320500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=0 base_adc=1000 mode=SERVICE
+SAMPLE t=321000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=0 base_adc=1000 mode=SERVICE
+tick 321 t=321037
+EVENT seq=209 t=321039 type=BASELINE_PENDING mode=SERVICE severity=INFO ax=0 ay=0 az=1000 adc=1000 metric=0
+SAMPLE t=321500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=0 base_adc=1000 mode=SERVICE
+SAMPLE t=322000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=0 base_adc=1000 mode=SERVICE
+tick 322 t=322037
+SAMPLE t=322500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=0 base_adc=1000 mode=SERVICE
+SAMPLE t=323000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=0 base_adc=1000 mode=SERVICE
+EVENT seq=210 t=323028 type=SERVICE_OFF mode=CONTROL severity=INFO ax=0 ay=0 az=1000 adc=1000 metric=0
+tick 323 t=323041
+EVENT seq=211 t=323056 type=BASELINE_READY mode=CONTROL severity=INFO ax=0 ay=0 az=1000 adc=1000 metric=1000
+SAMPLE t=323500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+SAMPLE t=324000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+EVENT seq=212 t=324016 type=USER_NEAR mode=CONTROL severity=INFO ax=2000 ay=0 az=1000 adc=1000 metric=0
+EVENT seq=213 t=324016 type=BODY_SHOCK mode=CONTROL severity=WARN ax=2000 ay=0 az=1000 adc=1000 metric=4000000
+tick 324 t=324042
+SAMPLE t=324500 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=CONTROL
+SAMPLE t=325000 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=CONTROL
+tick 325 t=325037
+SAMPLE t=325500 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=CONTROL
+SAMPLE t=326000 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=CONTROL
+tick 326 t=326037
+SAMPLE t=326500 ax=707 ay=0 az=707 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=CONTROL
+SAMPLE t=327000 ax=707 ay=0 az=707 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=CONTROL
+EVENT seq=214 t=327016 type=BODY_MOVED mode=CONTROL severity=WARN ax=707 ay=0 az=707 adc=1000 metric=20
+tick 327 t=327037
+SAMPLE t=327500 ax=707 ay=0 az=707 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=CONTROL
+SAMPLE t=328000 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=CONTROL
+tick 328 t=328037
+EVENT seq=215 t=328336 type=LIGHT_CHANGED mode=CONTROL severity=WARN ax=0 ay=0 az=1000 adc=4000 metric=3000
+SAMPLE t=328500 ax=0 ay=0 az=1000 adc=4000 pir=1 imu=OK ready=1 base_adc=1000 mode=CONTROL
+SAMPLE t=329000 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=CONTROL
+tick 329 t=329037
+SAMPLE t=329500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+SAMPLE t=330000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+tick 330 t=330037
+SAMPLE t=330500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+SAMPLE t=331000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+tick 331 t=331037
+SAMPLE t=331500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+SAMPLE t=332000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+EVENT seq=216 t=332029 type=SERVICE_ON mode=SERVICE severity=INFO ax=0 ay=0 az=1000 adc=1000 metric=0
+tick 332 t=332041
+SAMPLE t=332500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=SERVICE
+SAMPLE t=333000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=SERVICE
+EVENT seq=217 t=333016 type=USER_NEAR mode=SERVICE severity=INFO ax=2000 ay=0 az=1000 adc=1000 metric=0
+EVENT seq=218 t=333016 type=BODY_SHOCK mode=SERVICE severity=INFO ax=2000 ay=0 az=1000 adc=1000 metric=4000000
+tick 333 t=333043
+SAMPLE t=333500 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=SERVICE
+SAMPLE t=334000 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=SERVICE
+tick 334 t=334037
+SAMPLE t=334500 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=SERVICE
+SAMPLE t=335000 ax=707 ay=0 az=707 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=SERVICE
+tick 335 t=335037
+SAMPLE t=335500 ax=707 ay=0 az=707 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=SERVICE
+EVENT seq=219 t=335516 type=BODY_MOVED mode=SERVICE severity=INFO ax=707 ay=0 az=707 adc=1000 metric=20
+SAMPLE t=336000 ax=707 ay=0 az=707 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=SERVICE
+tick 336 t=336037
+SAMPLE t=336500 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=SERVICE
+EVENT seq=220 t=336836 type=LIGHT_CHANGED mode=SERVICE severity=INFO ax=0 ay=0 az=1000 adc=4000 metric=3000
+SAMPLE t=337000 ax=0 ay=0 az=1000 adc=4000 pir=1 imu=OK ready=1 base_adc=1000 mode=SERVICE
+tick 337 t=337037
+SAMPLE t=337500 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=SERVICE
+SAMPLE t=338000 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=SERVICE
+tick 338 t=338037
+SAMPLE t=338500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=SERVICE
+SAMPLE t=339000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=SERVICE
+tick 339 t=339037
+SAMPLE t=339500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=SERVICE
+EVENT seq=221 t=339530 type=BASELINE_PENDING mode=SERVICE severity=INFO ax=0 ay=0 az=1000 adc=1000 metric=0
+SAMPLE t=340000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=0 base_adc=1000 mode=SERVICE
+tick 340 t=340037
+SAMPLE t=340500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=0 base_adc=1000 mode=SERVICE
+SAMPLE t=341000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=0 base_adc=1000 mode=SERVICE
+tick 341 t=341037
+EVENT seq=222 t=341039 type=BASELINE_PENDING mode=SERVICE severity=INFO ax=0 ay=0 az=1000 adc=1000 metric=0
+SAMPLE t=341500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=0 base_adc=1000 mode=SERVICE
+SAMPLE t=342000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=0 base_adc=1000 mode=SERVICE
+tick 342 t=342037
+SAMPLE t=342500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=0 base_adc=1000 mode=SERVICE
+SAMPLE t=343000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=0 base_adc=1000 mode=SERVICE
+EVENT seq=223 t=343022 type=SERVICE_OFF mode=CONTROL severity=INFO ax=0 ay=0 az=1000 adc=1000 metric=0
+tick 343 t=343038
+EVENT seq=224 t=343056 type=BASELINE_READY mode=CONTROL severity=INFO ax=0 ay=0 az=1000 adc=1000 metric=1000
+SAMPLE t=343500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+SAMPLE t=344000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+EVENT seq=225 t=344016 type=USER_NEAR mode=CONTROL severity=INFO ax=2000 ay=0 az=1000 adc=1000 metric=0
+EVENT seq=226 t=344016 type=BODY_SHOCK mode=CONTROL severity=WARN ax=2000 ay=0 az=1000 adc=1000 metric=4000000
+tick 344 t=344042
+SAMPLE t=344500 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=CONTROL
+SAMPLE t=345000 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=CONTROL
+tick 345 t=345037
+SAMPLE t=345500 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=CONTROL
+SAMPLE t=346000 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=CONTROL
+tick 346 t=346037
+SAMPLE t=346500 ax=707 ay=0 az=707 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=CONTROL
+SAMPLE t=347000 ax=707 ay=0 az=707 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=CONTROL
+EVENT seq=227 t=347016 type=BODY_MOVED mode=CONTROL severity=WARN ax=707 ay=0 az=707 adc=1000 metric=20
+tick 347 t=347037
+SAMPLE t=347500 ax=707 ay=0 az=707 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=CONTROL
+SAMPLE t=348000 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=CONTROL
+tick 348 t=348037
+EVENT seq=228 t=348336 type=LIGHT_CHANGED mode=CONTROL severity=WARN ax=0 ay=0 az=1000 adc=4000 metric=3000
+SAMPLE t=348500 ax=0 ay=0 az=1000 adc=4000 pir=1 imu=OK ready=1 base_adc=1000 mode=CONTROL
+SAMPLE t=349000 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=CONTROL
+tick 349 t=349037
+SAMPLE t=349500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+SAMPLE t=350000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+tick 350 t=350037
+SAMPLE t=350500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+SAMPLE t=351000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+tick 351 t=351037
+SAMPLE t=351500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+SAMPLE t=352000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+EVENT seq=229 t=352031 type=SERVICE_ON mode=SERVICE severity=INFO ax=0 ay=0 az=1000 adc=1000 metric=0
+tick 352 t=352045
+SAMPLE t=352500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=SERVICE
+SAMPLE t=353000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=SERVICE
+EVENT seq=230 t=353016 type=USER_NEAR mode=SERVICE severity=INFO ax=2000 ay=0 az=1000 adc=1000 metric=0
+EVENT seq=231 t=353016 type=BODY_SHOCK mode=SERVICE severity=INFO ax=2000 ay=0 az=1000 adc=1000 metric=4000000
+tick 353 t=353043
+SAMPLE t=353500 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=SERVICE
+SAMPLE t=354000 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=SERVICE
+tick 354 t=354037
+SAMPLE t=354500 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=SERVICE
+SAMPLE t=355000 ax=707 ay=0 az=707 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=SERVICE
+tick 355 t=355037
+SAMPLE t=355500 ax=707 ay=0 az=707 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=SERVICE
+EVENT seq=232 t=355516 type=BODY_MOVED mode=SERVICE severity=INFO ax=707 ay=0 az=707 adc=1000 metric=20
+SAMPLE t=356000 ax=707 ay=0 az=707 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=SERVICE
+tick 356 t=356037
+SAMPLE t=356500 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=SERVICE
+EVENT seq=233 t=356836 type=LIGHT_CHANGED mode=SERVICE severity=INFO ax=0 ay=0 az=1000 adc=4000 metric=3000
+SAMPLE t=357000 ax=0 ay=0 az=1000 adc=4000 pir=1 imu=OK ready=1 base_adc=1000 mode=SERVICE
+tick 357 t=357037
+SAMPLE t=357500 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=SERVICE
+SAMPLE t=358000 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=SERVICE
+tick 358 t=358037
+SAMPLE t=358500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=SERVICE
+SAMPLE t=359000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=SERVICE
+tick 359 t=359037
+SAMPLE t=359500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=SERVICE
+EVENT seq=234 t=359524 type=BASELINE_PENDING mode=SERVICE severity=INFO ax=0 ay=0 az=1000 adc=1000 metric=0
+SAMPLE t=360000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=0 base_adc=1000 mode=SERVICE
+TASK name=service priority=3 runtime_ms=21928 stack_free_words=235 state=0
+TASK name=journal priority=1 runtime_ms=145339 stack_free_words=25 state=1
+TASK name=IDLE priority=0 runtime_ms=152306 stack_free_words=59 state=1
+TASK name=sensors priority=3 runtime_ms=40453 stack_free_words=71 state=2
+OS t=360066 total_ms=360028 tick_hz=1000 ticks=360011 switches=1503289 heap_total=4800 free=856 min_free=856 msp_used=624 lock_timeout=0 range_errors=0
+HEALTH t=360085 slice_n=1019937 slice_min_us=0 slice_avg_us=353 slice_max_us=21000 cmd_n=66 cmd_max_us=4000 event_age_ms=14 queue_drop=0 bus_flags=0 bus_pos=0
+tick 360 t=360104
+SAMPLE t=360500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=0 base_adc=1000 mode=SERVICE
+SAMPLE t=361000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=0 base_adc=1000 mode=SERVICE
+tick 361 t=361037
+EVENT seq=235 t=361039 type=BASELINE_PENDING mode=SERVICE severity=INFO ax=0 ay=0 az=1000 adc=1000 metric=0
+SAMPLE t=361500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=0 base_adc=1000 mode=SERVICE
+SAMPLE t=362000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=0 base_adc=1000 mode=SERVICE
+tick 362 t=362037
+SAMPLE t=362500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=0 base_adc=1000 mode=SERVICE
+SAMPLE t=363000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=0 base_adc=1000 mode=SERVICE
+tick 363 t=363037
+EVENT seq=236 t=363042 type=SERVICE_OFF mode=CONTROL severity=INFO ax=0 ay=0 az=1000 adc=1000 metric=0
+EVENT seq=237 t=363056 type=BASELINE_READY mode=CONTROL severity=INFO ax=0 ay=0 az=1000 adc=1000 metric=1000
+SAMPLE t=363500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+SAMPLE t=364000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+EVENT seq=238 t=364016 type=USER_NEAR mode=CONTROL severity=INFO ax=2000 ay=0 az=1000 adc=1000 metric=0
+EVENT seq=239 t=364016 type=BODY_SHOCK mode=CONTROL severity=WARN ax=2000 ay=0 az=1000 adc=1000 metric=4000000
+tick 364 t=364043
+SAMPLE t=364500 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=CONTROL
+SAMPLE t=365000 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=CONTROL
+tick 365 t=365037
+SAMPLE t=365500 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=CONTROL
+SAMPLE t=366000 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=CONTROL
+tick 366 t=366037
+SAMPLE t=366500 ax=707 ay=0 az=707 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=CONTROL
+SAMPLE t=367000 ax=707 ay=0 az=707 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=CONTROL
+EVENT seq=240 t=367016 type=BODY_MOVED mode=CONTROL severity=WARN ax=707 ay=0 az=707 adc=1000 metric=20
+tick 367 t=367037
+SAMPLE t=367500 ax=707 ay=0 az=707 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=CONTROL
+SAMPLE t=368000 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=CONTROL
+tick 368 t=368037
+EVENT seq=241 t=368336 type=LIGHT_CHANGED mode=CONTROL severity=WARN ax=0 ay=0 az=1000 adc=4000 metric=3000
+SAMPLE t=368500 ax=0 ay=0 az=1000 adc=4000 pir=1 imu=OK ready=1 base_adc=1000 mode=CONTROL
+SAMPLE t=369000 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=CONTROL
+tick 369 t=369037
+SAMPLE t=369500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+SAMPLE t=370000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+tick 370 t=370037
+SAMPLE t=370500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+SAMPLE t=371000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+tick 371 t=371037
+SAMPLE t=371500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+SAMPLE t=372000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+EVENT seq=242 t=372037 type=SERVICE_ON mode=SERVICE severity=INFO ax=0 ay=0 az=1000 adc=1000 metric=0
+tick 372 t=372050
+SAMPLE t=372500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=SERVICE
+SAMPLE t=373000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=SERVICE
+EVENT seq=243 t=373016 type=USER_NEAR mode=SERVICE severity=INFO ax=2000 ay=0 az=1000 adc=1000 metric=0
+EVENT seq=244 t=373016 type=BODY_SHOCK mode=SERVICE severity=INFO ax=2000 ay=0 az=1000 adc=1000 metric=4000000
+tick 373 t=373044
+SAMPLE t=373500 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=SERVICE
+SAMPLE t=374000 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=SERVICE
+tick 374 t=374037
+SAMPLE t=374500 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=SERVICE
+SAMPLE t=375000 ax=707 ay=0 az=707 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=SERVICE
+tick 375 t=375037
+SAMPLE t=375500 ax=707 ay=0 az=707 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=SERVICE
+EVENT seq=245 t=375516 type=BODY_MOVED mode=SERVICE severity=INFO ax=707 ay=0 az=707 adc=1000 metric=20
+SAMPLE t=376000 ax=707 ay=0 az=707 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=SERVICE
+tick 376 t=376038
+SAMPLE t=376500 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=SERVICE
+EVENT seq=246 t=376836 type=LIGHT_CHANGED mode=SERVICE severity=INFO ax=0 ay=0 az=1000 adc=4000 metric=3000
+SAMPLE t=377000 ax=0 ay=0 az=1000 adc=4000 pir=1 imu=OK ready=1 base_adc=1000 mode=SERVICE
+tick 377 t=377037
+SAMPLE t=377500 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=SERVICE
+SAMPLE t=378000 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=SERVICE
+tick 378 t=378037
+SAMPLE t=378500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=SERVICE
+SAMPLE t=379000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=SERVICE
+tick 379 t=379037
+SAMPLE t=379500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=SERVICE
+EVENT seq=247 t=379528 type=BASELINE_PENDING mode=SERVICE severity=INFO ax=0 ay=0 az=1000 adc=1000 metric=0
+SAMPLE t=380000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=0 base_adc=1000 mode=SERVICE
+tick 380 t=380037
+SAMPLE t=380500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=0 base_adc=1000 mode=SERVICE
+SAMPLE t=381000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=0 base_adc=1000 mode=SERVICE
+tick 381 t=381037
+EVENT seq=248 t=381039 type=BASELINE_PENDING mode=SERVICE severity=INFO ax=0 ay=0 az=1000 adc=1000 metric=0
+SAMPLE t=381500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=0 base_adc=1000 mode=SERVICE
+SAMPLE t=382000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=0 base_adc=1000 mode=SERVICE
+tick 382 t=382037
+SAMPLE t=382500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=0 base_adc=1000 mode=SERVICE
+SAMPLE t=383000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=0 base_adc=1000 mode=SERVICE
+tick 383 t=383037
+EVENT seq=249 t=383046 type=SERVICE_OFF mode=CONTROL severity=INFO ax=0 ay=0 az=1000 adc=1000 metric=0
+EVENT seq=250 t=383056 type=BASELINE_READY mode=CONTROL severity=INFO ax=0 ay=0 az=1000 adc=1000 metric=1000
+SAMPLE t=383500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+SAMPLE t=384000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+EVENT seq=251 t=384016 type=USER_NEAR mode=CONTROL severity=INFO ax=2000 ay=0 az=1000 adc=1000 metric=0
+EVENT seq=252 t=384016 type=BODY_SHOCK mode=CONTROL severity=WARN ax=2000 ay=0 az=1000 adc=1000 metric=4000000
+tick 384 t=384043
+SAMPLE t=384500 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=CONTROL
+SAMPLE t=385000 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=CONTROL
+tick 385 t=385037
+SAMPLE t=385500 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=CONTROL
+SAMPLE t=386000 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=CONTROL
+tick 386 t=386037
+SAMPLE t=386500 ax=707 ay=0 az=707 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=CONTROL
+SAMPLE t=387000 ax=707 ay=0 az=707 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=CONTROL
+EVENT seq=253 t=387016 type=BODY_MOVED mode=CONTROL severity=WARN ax=707 ay=0 az=707 adc=1000 metric=20
+tick 387 t=387037
+SAMPLE t=387500 ax=707 ay=0 az=707 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=CONTROL
+SAMPLE t=388000 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=CONTROL
+tick 388 t=388037
+EVENT seq=254 t=388336 type=LIGHT_CHANGED mode=CONTROL severity=WARN ax=0 ay=0 az=1000 adc=4000 metric=3000
+SAMPLE t=388500 ax=0 ay=0 az=1000 adc=4000 pir=1 imu=OK ready=1 base_adc=1000 mode=CONTROL
+SAMPLE t=389000 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=CONTROL
+tick 389 t=389037
+SAMPLE t=389500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+SAMPLE t=390000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+tick 390 t=390037
+SAMPLE t=390500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+SAMPLE t=391000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+tick 391 t=391037
+SAMPLE t=391500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+SAMPLE t=392000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+EVENT seq=255 t=392020 type=SERVICE_ON mode=SERVICE severity=INFO ax=0 ay=0 az=1000 adc=1000 metric=0
+tick 392 t=392037
+SAMPLE t=392500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=SERVICE
+SAMPLE t=393000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=SERVICE
+EVENT seq=256 t=393016 type=USER_NEAR mode=SERVICE severity=INFO ax=2000 ay=0 az=1000 adc=1000 metric=0
+EVENT seq=257 t=393016 type=BODY_SHOCK mode=SERVICE severity=INFO ax=2000 ay=0 az=1000 adc=1000 metric=4000000
+tick 393 t=393044
+SAMPLE t=393500 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=SERVICE
+SAMPLE t=394000 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=SERVICE
+tick 394 t=394037
+SAMPLE t=394500 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=SERVICE
+SAMPLE t=395000 ax=707 ay=0 az=707 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=SERVICE
+tick 395 t=395037
+SAMPLE t=395500 ax=707 ay=0 az=707 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=SERVICE
+EVENT seq=258 t=395516 type=BODY_MOVED mode=SERVICE severity=INFO ax=707 ay=0 az=707 adc=1000 metric=20
+SAMPLE t=396000 ax=707 ay=0 az=707 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=SERVICE
+tick 396 t=396037
+SAMPLE t=396500 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=SERVICE
+EVENT seq=259 t=396836 type=LIGHT_CHANGED mode=SERVICE severity=INFO ax=0 ay=0 az=1000 adc=4000 metric=3000
+SAMPLE t=397000 ax=0 ay=0 az=1000 adc=4000 pir=1 imu=OK ready=1 base_adc=1000 mode=SERVICE
+tick 397 t=397037
+SAMPLE t=397500 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=SERVICE
+SAMPLE t=398000 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=SERVICE
+tick 398 t=398037
+SAMPLE t=398500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=SERVICE
+SAMPLE t=399000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=SERVICE
+tick 399 t=399037
+SAMPLE t=399500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=SERVICE
+EVENT seq=260 t=399531 type=BASELINE_PENDING mode=SERVICE severity=INFO ax=0 ay=0 az=1000 adc=1000 metric=0
+SAMPLE t=400000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=0 base_adc=1000 mode=SERVICE
+tick 400 t=400037
+SAMPLE t=400500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=0 base_adc=1000 mode=SERVICE
+SAMPLE t=401000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=0 base_adc=1000 mode=SERVICE
+tick 401 t=401037
+EVENT seq=261 t=401039 type=BASELINE_PENDING mode=SERVICE severity=INFO ax=0 ay=0 az=1000 adc=1000 metric=0
+SAMPLE t=401500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=0 base_adc=1000 mode=SERVICE
+SAMPLE t=402000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=0 base_adc=1000 mode=SERVICE
+tick 402 t=402037
+SAMPLE t=402500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=0 base_adc=1000 mode=SERVICE
+SAMPLE t=403000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=0 base_adc=1000 mode=SERVICE
+tick 403 t=403037
+EVENT seq=262 t=403040 type=SERVICE_OFF mode=CONTROL severity=INFO ax=0 ay=0 az=1000 adc=1000 metric=0
+EVENT seq=263 t=403056 type=BASELINE_READY mode=CONTROL severity=INFO ax=0 ay=0 az=1000 adc=1000 metric=1000
+SAMPLE t=403500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+SAMPLE t=404000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+EVENT seq=264 t=404016 type=USER_NEAR mode=CONTROL severity=INFO ax=2000 ay=0 az=1000 adc=1000 metric=0
+EVENT seq=265 t=404016 type=BODY_SHOCK mode=CONTROL severity=WARN ax=2000 ay=0 az=1000 adc=1000 metric=4000000
+tick 404 t=404043
+SAMPLE t=404500 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=CONTROL
+SAMPLE t=405000 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=CONTROL
+tick 405 t=405037
+SAMPLE t=405500 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=CONTROL
+SAMPLE t=406000 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=CONTROL
+tick 406 t=406037
+SAMPLE t=406500 ax=707 ay=0 az=707 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=CONTROL
+SAMPLE t=407000 ax=707 ay=0 az=707 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=CONTROL
+EVENT seq=266 t=407016 type=BODY_MOVED mode=CONTROL severity=WARN ax=707 ay=0 az=707 adc=1000 metric=20
+tick 407 t=407037
+SAMPLE t=407500 ax=707 ay=0 az=707 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=CONTROL
+SAMPLE t=408000 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=CONTROL
+tick 408 t=408037
+EVENT seq=267 t=408336 type=LIGHT_CHANGED mode=CONTROL severity=WARN ax=0 ay=0 az=1000 adc=4000 metric=3000
+SAMPLE t=408500 ax=0 ay=0 az=1000 adc=4000 pir=1 imu=OK ready=1 base_adc=1000 mode=CONTROL
+SAMPLE t=409000 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=CONTROL
+tick 409 t=409037
+SAMPLE t=409500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+SAMPLE t=410000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+tick 410 t=410037
+SAMPLE t=410500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+SAMPLE t=411000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+tick 411 t=411037
+SAMPLE t=411500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+SAMPLE t=412000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+EVENT seq=268 t=412024 type=SERVICE_ON mode=SERVICE severity=INFO ax=0 ay=0 az=1000 adc=1000 metric=0
+tick 412 t=412037
+SAMPLE t=412500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=SERVICE
+SAMPLE t=413000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=SERVICE
+EVENT seq=269 t=413016 type=USER_NEAR mode=SERVICE severity=INFO ax=2000 ay=0 az=1000 adc=1000 metric=0
+EVENT seq=270 t=413016 type=BODY_SHOCK mode=SERVICE severity=INFO ax=2000 ay=0 az=1000 adc=1000 metric=4000000
+tick 413 t=413043
+SAMPLE t=413500 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=SERVICE
+SAMPLE t=414000 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=SERVICE
+tick 414 t=414037
+SAMPLE t=414500 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=SERVICE
+SAMPLE t=415000 ax=707 ay=0 az=707 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=SERVICE
+tick 415 t=415037
+SAMPLE t=415500 ax=707 ay=0 az=707 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=SERVICE
+EVENT seq=271 t=415516 type=BODY_MOVED mode=SERVICE severity=INFO ax=707 ay=0 az=707 adc=1000 metric=20
+SAMPLE t=416000 ax=707 ay=0 az=707 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=SERVICE
+tick 416 t=416037
+SAMPLE t=416500 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=SERVICE
+EVENT seq=272 t=416836 type=LIGHT_CHANGED mode=SERVICE severity=INFO ax=0 ay=0 az=1000 adc=4000 metric=3000
+SAMPLE t=417000 ax=0 ay=0 az=1000 adc=4000 pir=1 imu=OK ready=1 base_adc=1000 mode=SERVICE
+tick 417 t=417037
+SAMPLE t=417500 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=SERVICE
+SAMPLE t=418000 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=SERVICE
+tick 418 t=418037
+SAMPLE t=418500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=SERVICE
+SAMPLE t=419000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=SERVICE
+tick 419 t=419037
+SAMPLE t=419500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=SERVICE
+EVENT seq=273 t=419526 type=BASELINE_PENDING mode=SERVICE severity=INFO ax=0 ay=0 az=1000 adc=1000 metric=0
+SAMPLE t=420000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=0 base_adc=1000 mode=SERVICE
+tick 420 t=420037
+TASK name=service priority=3 runtime_ms=25852 stack_free_words=233 state=0
+TASK name=journal priority=1 runtime_ms=169163 stack_free_words=25 state=1
+TASK name=IDLE priority=0 runtime_ms=177899 stack_free_words=59 state=1
+TASK name=sensors priority=3 runtime_ms=47129 stack_free_words=71 state=2
+OS t=420085 total_ms=420045 tick_hz=1000 ticks=420030 switches=1754522 heap_total=4800 free=856 min_free=856 msp_used=624 lock_timeout=0 range_errors=0
+HEALTH t=420103 slice_n=1189802 slice_min_us=0 slice_avg_us=353 slice_max_us=21000 cmd_n=77 cmd_max_us=4000 event_age_ms=14 queue_drop=0 bus_flags=0 bus_pos=0
+SAMPLE t=420500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=0 base_adc=1000 mode=SERVICE
+SAMPLE t=421000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=0 base_adc=1000 mode=SERVICE
+tick 421 t=421037
+EVENT seq=274 t=421039 type=BASELINE_PENDING mode=SERVICE severity=INFO ax=0 ay=0 az=1000 adc=1000 metric=0
+SAMPLE t=421500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=0 base_adc=1000 mode=SERVICE
+SAMPLE t=422000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=0 base_adc=1000 mode=SERVICE
+tick 422 t=422037
+SAMPLE t=422500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=0 base_adc=1000 mode=SERVICE
+SAMPLE t=423000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=0 base_adc=1000 mode=SERVICE
+EVENT seq=275 t=423033 type=SERVICE_OFF mode=CONTROL severity=INFO ax=0 ay=0 az=1000 adc=1000 metric=0
+tick 423 t=423046
+EVENT seq=276 t=423056 type=BASELINE_READY mode=CONTROL severity=INFO ax=0 ay=0 az=1000 adc=1000 metric=1000
+SAMPLE t=423500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+SAMPLE t=424000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+EVENT seq=277 t=424016 type=USER_NEAR mode=CONTROL severity=INFO ax=2000 ay=0 az=1000 adc=1000 metric=0
+EVENT seq=278 t=424016 type=BODY_SHOCK mode=CONTROL severity=WARN ax=2000 ay=0 az=1000 adc=1000 metric=4000000
+tick 424 t=424043
+SAMPLE t=424500 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=CONTROL
+SAMPLE t=425000 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=CONTROL
+tick 425 t=425037
+SAMPLE t=425500 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=CONTROL
+SAMPLE t=426000 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=CONTROL
+tick 426 t=426037
+SAMPLE t=426500 ax=707 ay=0 az=707 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=CONTROL
+SAMPLE t=427000 ax=707 ay=0 az=707 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=CONTROL
+EVENT seq=279 t=427016 type=BODY_MOVED mode=CONTROL severity=WARN ax=707 ay=0 az=707 adc=1000 metric=20
+tick 427 t=427037
+SAMPLE t=427500 ax=707 ay=0 az=707 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=CONTROL
+SAMPLE t=428000 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=CONTROL
+tick 428 t=428037
+EVENT seq=280 t=428336 type=LIGHT_CHANGED mode=CONTROL severity=WARN ax=0 ay=0 az=1000 adc=4000 metric=3000
+SAMPLE t=428500 ax=0 ay=0 az=1000 adc=4000 pir=1 imu=OK ready=1 base_adc=1000 mode=CONTROL
+SAMPLE t=429000 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=CONTROL
+tick 429 t=429037
+SAMPLE t=429500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+SAMPLE t=430000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+tick 430 t=430037
+SAMPLE t=430500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+SAMPLE t=431000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+tick 431 t=431037
+SAMPLE t=431500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+SAMPLE t=432000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+EVENT seq=281 t=432029 type=SERVICE_ON mode=SERVICE severity=INFO ax=0 ay=0 az=1000 adc=1000 metric=0
+tick 432 t=432041
+SAMPLE t=432500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=SERVICE
+SAMPLE t=433000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=SERVICE
+EVENT seq=282 t=433016 type=USER_NEAR mode=SERVICE severity=INFO ax=2000 ay=0 az=1000 adc=1000 metric=0
+EVENT seq=283 t=433016 type=BODY_SHOCK mode=SERVICE severity=INFO ax=2000 ay=0 az=1000 adc=1000 metric=4000000
+tick 433 t=433043
+SAMPLE t=433500 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=SERVICE
+SAMPLE t=434000 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=SERVICE
+tick 434 t=434037
+SAMPLE t=434500 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=SERVICE
+SAMPLE t=435000 ax=707 ay=0 az=707 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=SERVICE
+tick 435 t=435037
+SAMPLE t=435500 ax=707 ay=0 az=707 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=SERVICE
+EVENT seq=284 t=435516 type=BODY_MOVED mode=SERVICE severity=INFO ax=707 ay=0 az=707 adc=1000 metric=20
+SAMPLE t=436000 ax=707 ay=0 az=707 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=SERVICE
+tick 436 t=436037
+SAMPLE t=436500 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=SERVICE
+EVENT seq=285 t=436836 type=LIGHT_CHANGED mode=SERVICE severity=INFO ax=0 ay=0 az=1000 adc=4000 metric=3000
+SAMPLE t=437000 ax=0 ay=0 az=1000 adc=4000 pir=1 imu=OK ready=1 base_adc=1000 mode=SERVICE
+tick 437 t=437037
+SAMPLE t=437500 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=SERVICE
+SAMPLE t=438000 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=SERVICE
+tick 438 t=438037
+SAMPLE t=438500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=SERVICE
+SAMPLE t=439000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=SERVICE
+tick 439 t=439037
+SAMPLE t=439500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=SERVICE
+EVENT seq=286 t=439529 type=BASELINE_PENDING mode=SERVICE severity=INFO ax=0 ay=0 az=1000 adc=1000 metric=0
+SAMPLE t=440000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=0 base_adc=1000 mode=SERVICE
+tick 440 t=440037
+SAMPLE t=440500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=0 base_adc=1000 mode=SERVICE
+SAMPLE t=441000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=0 base_adc=1000 mode=SERVICE
+tick 441 t=441037
+EVENT seq=287 t=441039 type=BASELINE_PENDING mode=SERVICE severity=INFO ax=0 ay=0 az=1000 adc=1000 metric=0
+SAMPLE t=441500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=0 base_adc=1000 mode=SERVICE
+SAMPLE t=442000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=0 base_adc=1000 mode=SERVICE
+tick 442 t=442037
+SAMPLE t=442500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=0 base_adc=1000 mode=SERVICE
+SAMPLE t=443000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=0 base_adc=1000 mode=SERVICE
+EVENT seq=288 t=443030 type=SERVICE_OFF mode=CONTROL severity=INFO ax=0 ay=0 az=1000 adc=1000 metric=0
+tick 443 t=443043
+EVENT seq=289 t=443056 type=BASELINE_READY mode=CONTROL severity=INFO ax=0 ay=0 az=1000 adc=1000 metric=1000
+SAMPLE t=443500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+SAMPLE t=444000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+EVENT seq=290 t=444016 type=USER_NEAR mode=CONTROL severity=INFO ax=2000 ay=0 az=1000 adc=1000 metric=0
+EVENT seq=291 t=444016 type=BODY_SHOCK mode=CONTROL severity=WARN ax=2000 ay=0 az=1000 adc=1000 metric=4000000
+tick 444 t=444042
+SAMPLE t=444500 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=CONTROL
+SAMPLE t=445000 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=CONTROL
+tick 445 t=445037
+SAMPLE t=445500 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=CONTROL
+SAMPLE t=446000 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=CONTROL
+tick 446 t=446037
+SAMPLE t=446500 ax=707 ay=0 az=707 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=CONTROL
+SAMPLE t=447000 ax=707 ay=0 az=707 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=CONTROL
+EVENT seq=292 t=447016 type=BODY_MOVED mode=CONTROL severity=WARN ax=707 ay=0 az=707 adc=1000 metric=20
+tick 447 t=447037
+SAMPLE t=447500 ax=707 ay=0 az=707 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=CONTROL
+SAMPLE t=448000 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=CONTROL
+tick 448 t=448038
+EVENT seq=293 t=448336 type=LIGHT_CHANGED mode=CONTROL severity=WARN ax=0 ay=0 az=1000 adc=4000 metric=3000
+SAMPLE t=448500 ax=0 ay=0 az=1000 adc=4000 pir=1 imu=OK ready=1 base_adc=1000 mode=CONTROL
+SAMPLE t=449000 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=CONTROL
+tick 449 t=449037
+SAMPLE t=449500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+SAMPLE t=450000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+tick 450 t=450037
+SAMPLE t=450500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+SAMPLE t=451000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+tick 451 t=451037
+SAMPLE t=451500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+SAMPLE t=452000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+EVENT seq=294 t=452013 type=SERVICE_ON mode=SERVICE severity=INFO ax=0 ay=0 az=1000 adc=1000 metric=0
+tick 452 t=452038
+SAMPLE t=452500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=SERVICE
+SAMPLE t=453000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=SERVICE
+EVENT seq=295 t=453016 type=USER_NEAR mode=SERVICE severity=INFO ax=2000 ay=0 az=1000 adc=1000 metric=0
+EVENT seq=296 t=453016 type=BODY_SHOCK mode=SERVICE severity=INFO ax=2000 ay=0 az=1000 adc=1000 metric=4000000
+tick 453 t=453043
+SAMPLE t=453500 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=SERVICE
+SAMPLE t=454000 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=SERVICE
+tick 454 t=454037
+SAMPLE t=454500 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=SERVICE
+SAMPLE t=455000 ax=707 ay=0 az=707 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=SERVICE
+tick 455 t=455037
+SAMPLE t=455500 ax=707 ay=0 az=707 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=SERVICE
+EVENT seq=297 t=455516 type=BODY_MOVED mode=SERVICE severity=INFO ax=707 ay=0 az=707 adc=1000 metric=20
+SAMPLE t=456000 ax=707 ay=0 az=707 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=SERVICE
+tick 456 t=456037
+SAMPLE t=456500 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=SERVICE
+EVENT seq=298 t=456836 type=LIGHT_CHANGED mode=SERVICE severity=INFO ax=0 ay=0 az=1000 adc=4000 metric=3000
+SAMPLE t=457000 ax=0 ay=0 az=1000 adc=4000 pir=1 imu=OK ready=1 base_adc=1000 mode=SERVICE
+tick 457 t=457038
+SAMPLE t=457500 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=SERVICE
+SAMPLE t=458000 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=SERVICE
+tick 458 t=458037
+SAMPLE t=458500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=SERVICE
+SAMPLE t=459000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=SERVICE
+tick 459 t=459037
+SAMPLE t=459500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=SERVICE
+EVENT seq=299 t=459532 type=BASELINE_PENDING mode=SERVICE severity=INFO ax=0 ay=0 az=1000 adc=1000 metric=0
+SAMPLE t=460000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=0 base_adc=1000 mode=SERVICE
+tick 460 t=460037
+SAMPLE t=460500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=0 base_adc=1000 mode=SERVICE
+SAMPLE t=461000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=0 base_adc=1000 mode=SERVICE
+tick 461 t=461037
+EVENT seq=300 t=461044 type=BASELINE_PENDING mode=SERVICE severity=INFO ax=0 ay=0 az=1000 adc=1000 metric=0
+SAMPLE t=461500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=0 base_adc=1000 mode=SERVICE
+SAMPLE t=462000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=0 base_adc=1000 mode=SERVICE
+tick 462 t=462037
+SAMPLE t=462500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=0 base_adc=1000 mode=SERVICE
+SAMPLE t=463000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=0 base_adc=1000 mode=SERVICE
+EVENT seq=301 t=463031 type=SERVICE_OFF mode=CONTROL severity=INFO ax=0 ay=0 az=1000 adc=1000 metric=0
+tick 463 t=463044
+EVENT seq=302 t=463056 type=BASELINE_READY mode=CONTROL severity=INFO ax=0 ay=0 az=1000 adc=1000 metric=1000
+SAMPLE t=463500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+SAMPLE t=464000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+EVENT seq=303 t=464016 type=USER_NEAR mode=CONTROL severity=INFO ax=2000 ay=0 az=1000 adc=1000 metric=0
+EVENT seq=304 t=464016 type=BODY_SHOCK mode=CONTROL severity=WARN ax=2000 ay=0 az=1000 adc=1000 metric=4000000
+tick 464 t=464044
+SAMPLE t=464500 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=CONTROL
+SAMPLE t=465000 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=CONTROL
+tick 465 t=465037
+SAMPLE t=465500 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=CONTROL
+SAMPLE t=466000 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=CONTROL
+tick 466 t=466037
+SAMPLE t=466500 ax=707 ay=0 az=707 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=CONTROL
+SAMPLE t=467000 ax=707 ay=0 az=707 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=CONTROL
+EVENT seq=305 t=467016 type=BODY_MOVED mode=CONTROL severity=WARN ax=707 ay=0 az=707 adc=1000 metric=20
+tick 467 t=467037
+SAMPLE t=467500 ax=707 ay=0 az=707 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=CONTROL
+SAMPLE t=468000 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=CONTROL
+tick 468 t=468037
+EVENT seq=306 t=468336 type=LIGHT_CHANGED mode=CONTROL severity=WARN ax=0 ay=0 az=1000 adc=4000 metric=3000
+SAMPLE t=468500 ax=0 ay=0 az=1000 adc=4000 pir=1 imu=OK ready=1 base_adc=1000 mode=CONTROL
+SAMPLE t=469000 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=CONTROL
+tick 469 t=469037
+SAMPLE t=469500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+SAMPLE t=470000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+tick 470 t=470037
+SAMPLE t=470500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+SAMPLE t=471000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+tick 471 t=471037
+SAMPLE t=471500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+SAMPLE t=472000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+EVENT seq=307 t=472037 type=SERVICE_ON mode=SERVICE severity=INFO ax=0 ay=0 az=1000 adc=1000 metric=0
+tick 472 t=472050
+SAMPLE t=472500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=SERVICE
+SAMPLE t=473000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=SERVICE
+EVENT seq=308 t=473016 type=USER_NEAR mode=SERVICE severity=INFO ax=2000 ay=0 az=1000 adc=1000 metric=0
+EVENT seq=309 t=473016 type=BODY_SHOCK mode=SERVICE severity=INFO ax=2000 ay=0 az=1000 adc=1000 metric=4000000
+tick 473 t=473042
+SAMPLE t=473500 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=SERVICE
+SAMPLE t=474000 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=SERVICE
+tick 474 t=474037
+SAMPLE t=474500 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=SERVICE
+SAMPLE t=475000 ax=707 ay=0 az=707 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=SERVICE
+tick 475 t=475037
+SAMPLE t=475500 ax=707 ay=0 az=707 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=SERVICE
+EVENT seq=310 t=475516 type=BODY_MOVED mode=SERVICE severity=INFO ax=707 ay=0 az=707 adc=1000 metric=20
+SAMPLE t=476000 ax=707 ay=0 az=707 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=SERVICE
+tick 476 t=476037
+SAMPLE t=476500 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=SERVICE
+EVENT seq=311 t=476836 type=LIGHT_CHANGED mode=SERVICE severity=INFO ax=0 ay=0 az=1000 adc=4000 metric=3000
+SAMPLE t=477000 ax=0 ay=0 az=1000 adc=4000 pir=1 imu=OK ready=1 base_adc=1000 mode=SERVICE
+tick 477 t=477037
+SAMPLE t=477500 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=SERVICE
+SAMPLE t=478000 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=SERVICE
+tick 478 t=478037
+SAMPLE t=478500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=SERVICE
+SAMPLE t=479000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=SERVICE
+tick 479 t=479037
+SAMPLE t=479500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=SERVICE
+EVENT seq=312 t=479537 type=BASELINE_PENDING mode=SERVICE severity=INFO ax=0 ay=0 az=1000 adc=1000 metric=0
+SAMPLE t=480000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=0 base_adc=1000 mode=SERVICE
+TASK name=service priority=3 runtime_ms=29813 stack_free_words=233 state=0
+TASK name=journal priority=1 runtime_ms=192825 stack_free_words=25 state=1
+TASK name=IDLE priority=0 runtime_ms=203657 stack_free_words=59 state=1
+TASK name=sensors priority=3 runtime_ms=53742 stack_free_words=71 state=2
+OS t=480077 total_ms=480039 tick_hz=1000 ticks=480022 switches=2005421 heap_total=4800 free=856 min_free=856 msp_used=624 lock_timeout=0 range_errors=0
+HEALTH t=480097 slice_n=1359569 slice_min_us=0 slice_avg_us=353 slice_max_us=21000 cmd_n=88 cmd_max_us=4000 event_age_ms=14 queue_drop=0 bus_flags=0 bus_pos=0
+tick 480 t=480116
+SAMPLE t=480500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=0 base_adc=1000 mode=SERVICE
+SAMPLE t=481000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=0 base_adc=1000 mode=SERVICE
+tick 481 t=481037
+EVENT seq=313 t=481044 type=BASELINE_PENDING mode=SERVICE severity=INFO ax=0 ay=0 az=1000 adc=1000 metric=0
+SAMPLE t=481500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=0 base_adc=1000 mode=SERVICE
+SAMPLE t=482000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=0 base_adc=1000 mode=SERVICE
+tick 482 t=482037
+SAMPLE t=482500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=0 base_adc=1000 mode=SERVICE
+SAMPLE t=483000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=0 base_adc=1000 mode=SERVICE
+tick 483 t=483037
+EVENT seq=314 t=483045 type=SERVICE_OFF mode=CONTROL severity=INFO ax=0 ay=0 az=1000 adc=1000 metric=0
+EVENT seq=315 t=483056 type=BASELINE_READY mode=CONTROL severity=INFO ax=0 ay=0 az=1000 adc=1000 metric=1000
+SAMPLE t=483500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+SAMPLE t=484000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+EVENT seq=316 t=484016 type=USER_NEAR mode=CONTROL severity=INFO ax=2000 ay=0 az=1000 adc=1000 metric=0
+EVENT seq=317 t=484016 type=BODY_SHOCK mode=CONTROL severity=WARN ax=2000 ay=0 az=1000 adc=1000 metric=4000000
+tick 484 t=484043
+SAMPLE t=484500 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=CONTROL
+SAMPLE t=485000 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=CONTROL
+tick 485 t=485037
+SAMPLE t=485500 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=CONTROL
+SAMPLE t=486000 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=CONTROL
+tick 486 t=486037
+SAMPLE t=486500 ax=707 ay=0 az=707 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=CONTROL
+SAMPLE t=487000 ax=707 ay=0 az=707 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=CONTROL
+EVENT seq=318 t=487016 type=BODY_MOVED mode=CONTROL severity=WARN ax=707 ay=0 az=707 adc=1000 metric=20
+tick 487 t=487038
+SAMPLE t=487500 ax=707 ay=0 az=707 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=CONTROL
+SAMPLE t=488000 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=CONTROL
+tick 488 t=488037
+EVENT seq=319 t=488336 type=LIGHT_CHANGED mode=CONTROL severity=WARN ax=0 ay=0 az=1000 adc=4000 metric=3000
+SAMPLE t=488500 ax=0 ay=0 az=1000 adc=4000 pir=1 imu=OK ready=1 base_adc=1000 mode=CONTROL
+SAMPLE t=489000 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=CONTROL
+tick 489 t=489037
+SAMPLE t=489500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+SAMPLE t=490000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+tick 490 t=490037
+SAMPLE t=490500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+SAMPLE t=491000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+tick 491 t=491037
+SAMPLE t=491500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+SAMPLE t=492000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+EVENT seq=320 t=492011 type=SERVICE_ON mode=SERVICE severity=INFO ax=0 ay=0 az=1000 adc=1000 metric=0
+tick 492 t=492037
+SAMPLE t=492500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=SERVICE
+SAMPLE t=493000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=SERVICE
+EVENT seq=321 t=493016 type=USER_NEAR mode=SERVICE severity=INFO ax=2000 ay=0 az=1000 adc=1000 metric=0
+EVENT seq=322 t=493016 type=BODY_SHOCK mode=SERVICE severity=INFO ax=2000 ay=0 az=1000 adc=1000 metric=4000000
+tick 493 t=493041
+SAMPLE t=493500 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=SERVICE
+SAMPLE t=494000 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=SERVICE
+tick 494 t=494037
+SAMPLE t=494500 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=SERVICE
+SAMPLE t=495000 ax=707 ay=0 az=707 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=SERVICE
+tick 495 t=495037
+SAMPLE t=495500 ax=707 ay=0 az=707 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=SERVICE
+EVENT seq=323 t=495516 type=BODY_MOVED mode=SERVICE severity=INFO ax=707 ay=0 az=707 adc=1000 metric=20
+SAMPLE t=496000 ax=707 ay=0 az=707 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=SERVICE
+tick 496 t=496037
+SAMPLE t=496500 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=SERVICE
+EVENT seq=324 t=496836 type=LIGHT_CHANGED mode=SERVICE severity=INFO ax=0 ay=0 az=1000 adc=4000 metric=3000
+SAMPLE t=497000 ax=0 ay=0 az=1000 adc=4000 pir=1 imu=OK ready=1 base_adc=1000 mode=SERVICE
+tick 497 t=497037
+SAMPLE t=497500 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=SERVICE
+SAMPLE t=498000 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=SERVICE
+tick 498 t=498037
+SAMPLE t=498500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=SERVICE
+SAMPLE t=499000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=SERVICE
+tick 499 t=499037
+SAMPLE t=499500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=SERVICE
+EVENT seq=325 t=499548 type=BASELINE_PENDING mode=SERVICE severity=INFO ax=0 ay=0 az=1000 adc=1000 metric=0
+SAMPLE t=500000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=0 base_adc=1000 mode=SERVICE
+tick 500 t=500037
+SAMPLE t=500500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=0 base_adc=1000 mode=SERVICE
+SAMPLE t=501000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=0 base_adc=1000 mode=SERVICE
+tick 501 t=501037
+EVENT seq=326 t=501044 type=BASELINE_PENDING mode=SERVICE severity=INFO ax=0 ay=0 az=1000 adc=1000 metric=0
+SAMPLE t=501500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=0 base_adc=1000 mode=SERVICE
+SAMPLE t=502000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=0 base_adc=1000 mode=SERVICE
+tick 502 t=502037
+SAMPLE t=502500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=0 base_adc=1000 mode=SERVICE
+SAMPLE t=503000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=0 base_adc=1000 mode=SERVICE
+EVENT seq=327 t=503022 type=SERVICE_OFF mode=CONTROL severity=INFO ax=0 ay=0 az=1000 adc=1000 metric=0
+tick 503 t=503037
+EVENT seq=328 t=503056 type=BASELINE_READY mode=CONTROL severity=INFO ax=0 ay=0 az=1000 adc=1000 metric=1000
+SAMPLE t=503500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+SAMPLE t=504000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+EVENT seq=329 t=504016 type=USER_NEAR mode=CONTROL severity=INFO ax=2000 ay=0 az=1000 adc=1000 metric=0
+EVENT seq=330 t=504016 type=BODY_SHOCK mode=CONTROL severity=WARN ax=2000 ay=0 az=1000 adc=1000 metric=4000000
+tick 504 t=504043
+SAMPLE t=504500 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=CONTROL
+SAMPLE t=505000 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=CONTROL
+tick 505 t=505037
+SAMPLE t=505500 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=CONTROL
+SAMPLE t=506000 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=CONTROL
+tick 506 t=506037
+SAMPLE t=506500 ax=707 ay=0 az=707 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=CONTROL
+SAMPLE t=507000 ax=707 ay=0 az=707 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=CONTROL
+EVENT seq=331 t=507016 type=BODY_MOVED mode=CONTROL severity=WARN ax=707 ay=0 az=707 adc=1000 metric=20
+tick 507 t=507038
+SAMPLE t=507500 ax=707 ay=0 az=707 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=CONTROL
+SAMPLE t=508000 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=CONTROL
+tick 508 t=508037
+EVENT seq=332 t=508336 type=LIGHT_CHANGED mode=CONTROL severity=WARN ax=0 ay=0 az=1000 adc=4000 metric=3000
+SAMPLE t=508500 ax=0 ay=0 az=1000 adc=4000 pir=1 imu=OK ready=1 base_adc=1000 mode=CONTROL
+SAMPLE t=509000 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=CONTROL
+tick 509 t=509037
+SAMPLE t=509500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+SAMPLE t=510000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+tick 510 t=510037
+SAMPLE t=510500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+SAMPLE t=511000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+tick 511 t=511037
+SAMPLE t=511500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+SAMPLE t=512000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+EVENT seq=333 t=512017 type=SERVICE_ON mode=SERVICE severity=INFO ax=0 ay=0 az=1000 adc=1000 metric=0
+tick 512 t=512038
+SAMPLE t=512500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=SERVICE
+SAMPLE t=513000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=SERVICE
+EVENT seq=334 t=513016 type=USER_NEAR mode=SERVICE severity=INFO ax=2000 ay=0 az=1000 adc=1000 metric=0
+EVENT seq=335 t=513016 type=BODY_SHOCK mode=SERVICE severity=INFO ax=2000 ay=0 az=1000 adc=1000 metric=4000000
+tick 513 t=513044
+SAMPLE t=513500 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=SERVICE
+SAMPLE t=514000 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=SERVICE
+tick 514 t=514038
+SAMPLE t=514500 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=SERVICE
+SAMPLE t=515000 ax=707 ay=0 az=707 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=SERVICE
+tick 515 t=515037
+SAMPLE t=515500 ax=707 ay=0 az=707 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=SERVICE
+EVENT seq=336 t=515516 type=BODY_MOVED mode=SERVICE severity=INFO ax=707 ay=0 az=707 adc=1000 metric=20
+SAMPLE t=516000 ax=707 ay=0 az=707 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=SERVICE
+tick 516 t=516037
+SAMPLE t=516500 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=SERVICE
+EVENT seq=337 t=516836 type=LIGHT_CHANGED mode=SERVICE severity=INFO ax=0 ay=0 az=1000 adc=4000 metric=3000
+SAMPLE t=517000 ax=0 ay=0 az=1000 adc=4000 pir=1 imu=OK ready=1 base_adc=1000 mode=SERVICE
+tick 517 t=517037
+SAMPLE t=517500 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=SERVICE
+SAMPLE t=518000 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=SERVICE
+tick 518 t=518037
+SAMPLE t=518500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=SERVICE
+SAMPLE t=519000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=SERVICE
+tick 519 t=519037
+SAMPLE t=519500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=SERVICE
+EVENT seq=338 t=519523 type=BASELINE_PENDING mode=SERVICE severity=INFO ax=0 ay=0 az=1000 adc=1000 metric=0
+SAMPLE t=520000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=0 base_adc=1000 mode=SERVICE
+tick 520 t=520037
+SAMPLE t=520500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=0 base_adc=1000 mode=SERVICE
+SAMPLE t=521000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=0 base_adc=1000 mode=SERVICE
+tick 521 t=521037
+EVENT seq=339 t=521044 type=BASELINE_PENDING mode=SERVICE severity=INFO ax=0 ay=0 az=1000 adc=1000 metric=0
+SAMPLE t=521500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=0 base_adc=1000 mode=SERVICE
+SAMPLE t=522000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=0 base_adc=1000 mode=SERVICE
+tick 522 t=522037
+SAMPLE t=522500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=0 base_adc=1000 mode=SERVICE
+SAMPLE t=523000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=0 base_adc=1000 mode=SERVICE
+EVENT seq=340 t=523031 type=SERVICE_OFF mode=CONTROL severity=INFO ax=0 ay=0 az=1000 adc=1000 metric=0
+tick 523 t=523044
+EVENT seq=341 t=523056 type=BASELINE_READY mode=CONTROL severity=INFO ax=0 ay=0 az=1000 adc=1000 metric=1000
+SAMPLE t=523500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+SAMPLE t=524000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+EVENT seq=342 t=524016 type=USER_NEAR mode=CONTROL severity=INFO ax=2000 ay=0 az=1000 adc=1000 metric=0
+EVENT seq=343 t=524016 type=BODY_SHOCK mode=CONTROL severity=WARN ax=2000 ay=0 az=1000 adc=1000 metric=4000000
+tick 524 t=524041
+SAMPLE t=524500 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=CONTROL
+SAMPLE t=525000 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=CONTROL
+tick 525 t=525038
+SAMPLE t=525500 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=CONTROL
+SAMPLE t=526000 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=CONTROL
+tick 526 t=526037
+SAMPLE t=526500 ax=707 ay=0 az=707 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=CONTROL
+SAMPLE t=527000 ax=707 ay=0 az=707 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=CONTROL
+EVENT seq=344 t=527016 type=BODY_MOVED mode=CONTROL severity=WARN ax=707 ay=0 az=707 adc=1000 metric=20
+tick 527 t=527037
+SAMPLE t=527500 ax=707 ay=0 az=707 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=CONTROL
+SAMPLE t=528000 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=CONTROL
+tick 528 t=528038
+EVENT seq=345 t=528336 type=LIGHT_CHANGED mode=CONTROL severity=WARN ax=0 ay=0 az=1000 adc=4000 metric=3000
+SAMPLE t=528500 ax=0 ay=0 az=1000 adc=4000 pir=1 imu=OK ready=1 base_adc=1000 mode=CONTROL
+SAMPLE t=529000 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=CONTROL
+tick 529 t=529037
+SAMPLE t=529500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+SAMPLE t=530000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+tick 530 t=530037
+SAMPLE t=530500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+SAMPLE t=531000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+tick 531 t=531037
+SAMPLE t=531500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+SAMPLE t=532000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+tick 532 t=532037
+EVENT seq=346 t=532057 type=SERVICE_ON mode=SERVICE severity=INFO ax=0 ay=0 az=1000 adc=1000 metric=0
+SAMPLE t=532500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=SERVICE
+SAMPLE t=533000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=SERVICE
+EVENT seq=347 t=533016 type=USER_NEAR mode=SERVICE severity=INFO ax=2000 ay=0 az=1000 adc=1000 metric=0
+EVENT seq=348 t=533016 type=BODY_SHOCK mode=SERVICE severity=INFO ax=2000 ay=0 az=1000 adc=1000 metric=4000000
+tick 533 t=533043
+SAMPLE t=533500 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=SERVICE
+SAMPLE t=534000 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=SERVICE
+tick 534 t=534037
+SAMPLE t=534500 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=SERVICE
+SAMPLE t=535000 ax=707 ay=0 az=707 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=SERVICE
+tick 535 t=535037
+SAMPLE t=535500 ax=707 ay=0 az=707 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=SERVICE
+EVENT seq=349 t=535516 type=BODY_MOVED mode=SERVICE severity=INFO ax=707 ay=0 az=707 adc=1000 metric=20
+SAMPLE t=536000 ax=707 ay=0 az=707 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=SERVICE
+tick 536 t=536037
+SAMPLE t=536500 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=SERVICE
+EVENT seq=350 t=536836 type=LIGHT_CHANGED mode=SERVICE severity=INFO ax=0 ay=0 az=1000 adc=4000 metric=3000
+SAMPLE t=537000 ax=0 ay=0 az=1000 adc=4000 pir=1 imu=OK ready=1 base_adc=1000 mode=SERVICE
+tick 537 t=537037
+SAMPLE t=537500 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=SERVICE
+SAMPLE t=538000 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=SERVICE
+tick 538 t=538037
+SAMPLE t=538500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=SERVICE
+SAMPLE t=539000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=SERVICE
+tick 539 t=539037
+SAMPLE t=539500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=SERVICE
+EVENT seq=351 t=539530 type=BASELINE_PENDING mode=SERVICE severity=INFO ax=0 ay=0 az=1000 adc=1000 metric=0
+SAMPLE t=540000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=0 base_adc=1000 mode=SERVICE
+TASK name=service priority=2 runtime_ms=33683 stack_free_words=233 state=0
+TASK name=journal priority=1 runtime_ms=217122 stack_free_words=25 state=1
+TASK name=IDLE priority=0 runtime_ms=228825 stack_free_words=59 state=1
+TASK name=sensors priority=3 runtime_ms=60392 stack_free_words=71 state=2
+OS t=540061 total_ms=540025 tick_hz=1000 ticks=540006 switches=2257121 heap_total=4800 free=856 min_free=856 msp_used=624 lock_timeout=0 range_errors=0
+HEALTH t=540079 slice_n=1529294 slice_min_us=0 slice_avg_us=353 slice_max_us=21000 cmd_n=99 cmd_max_us=4000 event_age_ms=14 queue_drop=0 bus_flags=0 bus_pos=0
+tick 540 t=540098
+SAMPLE t=540500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=0 base_adc=1000 mode=SERVICE
+SAMPLE t=541000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=0 base_adc=1000 mode=SERVICE
+tick 541 t=541037
+EVENT seq=352 t=541044 type=BASELINE_PENDING mode=SERVICE severity=INFO ax=0 ay=0 az=1000 adc=1000 metric=0
+SAMPLE t=541500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=0 base_adc=1000 mode=SERVICE
+SAMPLE t=542000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=0 base_adc=1000 mode=SERVICE
+tick 542 t=542037
+SAMPLE t=542500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=0 base_adc=1000 mode=SERVICE
+SAMPLE t=543000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=0 base_adc=1000 mode=SERVICE
+EVENT seq=353 t=543030 type=SERVICE_OFF mode=CONTROL severity=INFO ax=0 ay=0 az=1000 adc=1000 metric=0
+tick 543 t=543044
+EVENT seq=354 t=543056 type=BASELINE_READY mode=CONTROL severity=INFO ax=0 ay=0 az=1000 adc=1000 metric=1000
+SAMPLE t=543500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+SAMPLE t=544000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+EVENT seq=355 t=544016 type=USER_NEAR mode=CONTROL severity=INFO ax=2000 ay=0 az=1000 adc=1000 metric=0
+EVENT seq=356 t=544016 type=BODY_SHOCK mode=CONTROL severity=WARN ax=2000 ay=0 az=1000 adc=1000 metric=4000000
+tick 544 t=544043
+SAMPLE t=544500 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=CONTROL
+SAMPLE t=545000 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=CONTROL
+tick 545 t=545037
+SAMPLE t=545500 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=CONTROL
+SAMPLE t=546000 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=CONTROL
+tick 546 t=546037
+SAMPLE t=546500 ax=707 ay=0 az=707 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=CONTROL
+SAMPLE t=547000 ax=707 ay=0 az=707 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=CONTROL
+EVENT seq=357 t=547016 type=BODY_MOVED mode=CONTROL severity=WARN ax=707 ay=0 az=707 adc=1000 metric=20
+tick 547 t=547038
+SAMPLE t=547500 ax=707 ay=0 az=707 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=CONTROL
+SAMPLE t=548000 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=CONTROL
+tick 548 t=548037
+EVENT seq=358 t=548336 type=LIGHT_CHANGED mode=CONTROL severity=WARN ax=0 ay=0 az=1000 adc=4000 metric=3000
+SAMPLE t=548500 ax=0 ay=0 az=1000 adc=4000 pir=1 imu=OK ready=1 base_adc=1000 mode=CONTROL
+SAMPLE t=549000 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=CONTROL
+tick 549 t=549037
+SAMPLE t=549500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+SAMPLE t=550000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+tick 550 t=550037
+SAMPLE t=550500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+SAMPLE t=551000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+tick 551 t=551037
+SAMPLE t=551500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+SAMPLE t=552000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+tick 552 t=552037
+EVENT seq=359 t=552039 type=SERVICE_ON mode=SERVICE severity=INFO ax=0 ay=0 az=1000 adc=1000 metric=0
+SAMPLE t=552500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=SERVICE
+SAMPLE t=553000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=SERVICE
+EVENT seq=360 t=553016 type=USER_NEAR mode=SERVICE severity=INFO ax=2000 ay=0 az=1000 adc=1000 metric=0
+EVENT seq=361 t=553016 type=BODY_SHOCK mode=SERVICE severity=INFO ax=2000 ay=0 az=1000 adc=1000 metric=4000000
+tick 553 t=553043
+SAMPLE t=553500 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=SERVICE
+SAMPLE t=554000 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=SERVICE
+tick 554 t=554037
+SAMPLE t=554500 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=SERVICE
+SAMPLE t=555000 ax=707 ay=0 az=707 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=SERVICE
+tick 555 t=555037
+SAMPLE t=555500 ax=707 ay=0 az=707 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=SERVICE
+EVENT seq=362 t=555516 type=BODY_MOVED mode=SERVICE severity=INFO ax=707 ay=0 az=707 adc=1000 metric=20
+SAMPLE t=556000 ax=707 ay=0 az=707 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=SERVICE
+tick 556 t=556037
+SAMPLE t=556500 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=SERVICE
+EVENT seq=363 t=556836 type=LIGHT_CHANGED mode=SERVICE severity=INFO ax=0 ay=0 az=1000 adc=4000 metric=3000
+SAMPLE t=557000 ax=0 ay=0 az=1000 adc=4000 pir=1 imu=OK ready=1 base_adc=1000 mode=SERVICE
+tick 557 t=557037
+SAMPLE t=557500 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=SERVICE
+SAMPLE t=558000 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=SERVICE
+tick 558 t=558037
+SAMPLE t=558500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=SERVICE
+SAMPLE t=559000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=SERVICE
+tick 559 t=559037
+SAMPLE t=559500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=SERVICE
+EVENT seq=364 t=559525 type=BASELINE_PENDING mode=SERVICE severity=INFO ax=0 ay=0 az=1000 adc=1000 metric=0
+SAMPLE t=560000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=0 base_adc=1000 mode=SERVICE
+tick 560 t=560037
+SAMPLE t=560500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=0 base_adc=1000 mode=SERVICE
+SAMPLE t=561000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=0 base_adc=1000 mode=SERVICE
+tick 561 t=561037
+EVENT seq=365 t=561044 type=BASELINE_PENDING mode=SERVICE severity=INFO ax=0 ay=0 az=1000 adc=1000 metric=0
+SAMPLE t=561500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=0 base_adc=1000 mode=SERVICE
+SAMPLE t=562000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=0 base_adc=1000 mode=SERVICE
+tick 562 t=562037
+SAMPLE t=562500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=0 base_adc=1000 mode=SERVICE
+SAMPLE t=563000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=0 base_adc=1000 mode=SERVICE
+tick 563 t=563037
+EVENT seq=366 t=563044 type=SERVICE_OFF mode=CONTROL severity=INFO ax=0 ay=0 az=1000 adc=1000 metric=0
+EVENT seq=367 t=563056 type=BASELINE_READY mode=CONTROL severity=INFO ax=0 ay=0 az=1000 adc=1000 metric=1000
+SAMPLE t=563500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+SAMPLE t=564000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+EVENT seq=368 t=564016 type=USER_NEAR mode=CONTROL severity=INFO ax=2000 ay=0 az=1000 adc=1000 metric=0
+EVENT seq=369 t=564016 type=BODY_SHOCK mode=CONTROL severity=WARN ax=2000 ay=0 az=1000 adc=1000 metric=4000000
+tick 564 t=564043
+SAMPLE t=564500 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=CONTROL
+SAMPLE t=565000 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=CONTROL
+tick 565 t=565037
+SAMPLE t=565500 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=CONTROL
+SAMPLE t=566000 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=CONTROL
+tick 566 t=566037
+SAMPLE t=566500 ax=707 ay=0 az=707 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=CONTROL
+SAMPLE t=567000 ax=707 ay=0 az=707 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=CONTROL
+EVENT seq=370 t=567016 type=BODY_MOVED mode=CONTROL severity=WARN ax=707 ay=0 az=707 adc=1000 metric=20
+tick 567 t=567038
+SAMPLE t=567500 ax=707 ay=0 az=707 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=CONTROL
+SAMPLE t=568000 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=CONTROL
+tick 568 t=568037
+EVENT seq=371 t=568336 type=LIGHT_CHANGED mode=CONTROL severity=WARN ax=0 ay=0 az=1000 adc=4000 metric=3000
+SAMPLE t=568500 ax=0 ay=0 az=1000 adc=4000 pir=1 imu=OK ready=1 base_adc=1000 mode=CONTROL
+SAMPLE t=569000 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=CONTROL
+tick 569 t=569037
+SAMPLE t=569500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+SAMPLE t=570000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+tick 570 t=570037
+SAMPLE t=570500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+SAMPLE t=571000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+tick 571 t=571037
+SAMPLE t=571500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+SAMPLE t=572000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+EVENT seq=372 t=572037 type=SERVICE_ON mode=SERVICE severity=INFO ax=0 ay=0 az=1000 adc=1000 metric=0
+tick 572 t=572049
+SAMPLE t=572500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=SERVICE
+SAMPLE t=573000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=SERVICE
+EVENT seq=373 t=573016 type=USER_NEAR mode=SERVICE severity=INFO ax=2000 ay=0 az=1000 adc=1000 metric=0
+EVENT seq=374 t=573016 type=BODY_SHOCK mode=SERVICE severity=INFO ax=2000 ay=0 az=1000 adc=1000 metric=4000000
+tick 573 t=573043
+SAMPLE t=573500 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=SERVICE
+SAMPLE t=574000 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=SERVICE
+tick 574 t=574037
+SAMPLE t=574500 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=SERVICE
+SAMPLE t=575000 ax=707 ay=0 az=707 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=SERVICE
+tick 575 t=575037
+SAMPLE t=575500 ax=707 ay=0 az=707 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=SERVICE
+EVENT seq=375 t=575516 type=BODY_MOVED mode=SERVICE severity=INFO ax=707 ay=0 az=707 adc=1000 metric=20
+SAMPLE t=576000 ax=707 ay=0 az=707 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=SERVICE
+tick 576 t=576037
+SAMPLE t=576500 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=SERVICE
+EVENT seq=376 t=576836 type=LIGHT_CHANGED mode=SERVICE severity=INFO ax=0 ay=0 az=1000 adc=4000 metric=3000
+SAMPLE t=577000 ax=0 ay=0 az=1000 adc=4000 pir=1 imu=OK ready=1 base_adc=1000 mode=SERVICE
+tick 577 t=577037
+SAMPLE t=577500 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=SERVICE
+SAMPLE t=578000 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=SERVICE
+tick 578 t=578037
+SAMPLE t=578500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=SERVICE
+SAMPLE t=579000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=SERVICE
+tick 579 t=579037
+SAMPLE t=579500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=SERVICE
+EVENT seq=377 t=579527 type=BASELINE_PENDING mode=SERVICE severity=INFO ax=0 ay=0 az=1000 adc=1000 metric=0
+SAMPLE t=580000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=0 base_adc=1000 mode=SERVICE
+tick 580 t=580037
+SAMPLE t=580500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=0 base_adc=1000 mode=SERVICE
+SAMPLE t=581000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=0 base_adc=1000 mode=SERVICE
+tick 581 t=581037
+EVENT seq=378 t=581044 type=BASELINE_PENDING mode=SERVICE severity=INFO ax=0 ay=0 az=1000 adc=1000 metric=0
+SAMPLE t=581500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=0 base_adc=1000 mode=SERVICE
+SAMPLE t=582000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=0 base_adc=1000 mode=SERVICE
+tick 582 t=582037
+SAMPLE t=582500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=0 base_adc=1000 mode=SERVICE
+SAMPLE t=583000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=0 base_adc=1000 mode=SERVICE
+EVENT seq=379 t=583021 type=SERVICE_OFF mode=CONTROL severity=INFO ax=0 ay=0 az=1000 adc=1000 metric=0
+tick 583 t=583036
+EVENT seq=380 t=583056 type=BASELINE_READY mode=CONTROL severity=INFO ax=0 ay=0 az=1000 adc=1000 metric=1000
+SAMPLE t=583500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+SAMPLE t=584000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+EVENT seq=381 t=584016 type=USER_NEAR mode=CONTROL severity=INFO ax=2000 ay=0 az=1000 adc=1000 metric=0
+EVENT seq=382 t=584016 type=BODY_SHOCK mode=CONTROL severity=WARN ax=2000 ay=0 az=1000 adc=1000 metric=4000000
+tick 584 t=584043
+SAMPLE t=584500 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=CONTROL
+SAMPLE t=585000 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=CONTROL
+tick 585 t=585037
+SAMPLE t=585500 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=CONTROL
+SAMPLE t=586000 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=CONTROL
+tick 586 t=586037
+SAMPLE t=586500 ax=707 ay=0 az=707 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=CONTROL
+SAMPLE t=587000 ax=707 ay=0 az=707 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=CONTROL
+EVENT seq=383 t=587016 type=BODY_MOVED mode=CONTROL severity=WARN ax=707 ay=0 az=707 adc=1000 metric=20
+tick 587 t=587037
+SAMPLE t=587500 ax=707 ay=0 az=707 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=CONTROL
+SAMPLE t=588000 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=CONTROL
+tick 588 t=588037
+EVENT seq=384 t=588336 type=LIGHT_CHANGED mode=CONTROL severity=WARN ax=0 ay=0 az=1000 adc=4000 metric=3000
+SAMPLE t=588500 ax=0 ay=0 az=1000 adc=4000 pir=1 imu=OK ready=1 base_adc=1000 mode=CONTROL
+SAMPLE t=589000 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=CONTROL
+tick 589 t=589037
+SAMPLE t=589500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+SAMPLE t=590000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+tick 590 t=590037
+SAMPLE t=590500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+SAMPLE t=591000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+tick 591 t=591037
+SAMPLE t=591500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+SAMPLE t=592000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+EVENT seq=385 t=592030 type=SERVICE_ON mode=SERVICE severity=INFO ax=0 ay=0 az=1000 adc=1000 metric=0
+tick 592 t=592043
+SAMPLE t=592500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=SERVICE
+SAMPLE t=593000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=SERVICE
+EVENT seq=386 t=593016 type=USER_NEAR mode=SERVICE severity=INFO ax=2000 ay=0 az=1000 adc=1000 metric=0
+EVENT seq=387 t=593016 type=BODY_SHOCK mode=SERVICE severity=INFO ax=2000 ay=0 az=1000 adc=1000 metric=4000000
+tick 593 t=593043
+SAMPLE t=593500 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=SERVICE
+SAMPLE t=594000 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=SERVICE
+tick 594 t=594037
+SAMPLE t=594500 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=SERVICE
+SAMPLE t=595000 ax=707 ay=0 az=707 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=SERVICE
+tick 595 t=595037
+SAMPLE t=595500 ax=707 ay=0 az=707 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=SERVICE
+EVENT seq=388 t=595516 type=BODY_MOVED mode=SERVICE severity=INFO ax=707 ay=0 az=707 adc=1000 metric=20
+SAMPLE t=596000 ax=707 ay=0 az=707 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=SERVICE
+tick 596 t=596037
+SAMPLE t=596500 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=SERVICE
+EVENT seq=389 t=596836 type=LIGHT_CHANGED mode=SERVICE severity=INFO ax=0 ay=0 az=1000 adc=4000 metric=3000
+SAMPLE t=597000 ax=0 ay=0 az=1000 adc=4000 pir=1 imu=OK ready=1 base_adc=1000 mode=SERVICE
+tick 597 t=597037
+SAMPLE t=597500 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=SERVICE
+SAMPLE t=598000 ax=0 ay=0 az=1000 adc=1000 pir=1 imu=OK ready=1 base_adc=1000 mode=SERVICE
+tick 598 t=598037
+SAMPLE t=598500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=SERVICE
+SAMPLE t=599000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=SERVICE
+tick 599 t=599037
+SAMPLE t=599500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=SERVICE
+EVENT seq=390 t=599530 type=BASELINE_PENDING mode=SERVICE severity=INFO ax=0 ay=0 az=1000 adc=1000 metric=0
+SAMPLE t=600000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=0 base_adc=1000 mode=SERVICE
+TASK name=service priority=3 runtime_ms=37600 stack_free_words=233 state=0
+TASK name=journal priority=1 runtime_ms=241145 stack_free_words=25 state=1
+TASK name=IDLE priority=0 runtime_ms=254261 stack_free_words=59 state=1
+TASK name=sensors priority=3 runtime_ms=67026 stack_free_words=71 state=2
+OS t=600070 total_ms=600034 tick_hz=1000 ticks=600015 switches=2508593 heap_total=4800 free=856 min_free=856 msp_used=624 lock_timeout=0 range_errors=0
+HEALTH t=600089 slice_n=1699103 slice_min_us=0 slice_avg_us=353 slice_max_us=21000 cmd_n=110 cmd_max_us=4000 event_age_ms=14 queue_drop=0 bus_flags=0 bus_pos=0
+tick 600 t=600108
+SAMPLE t=600500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=0 base_adc=1000 mode=SERVICE
+SAMPLE t=601000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=0 base_adc=1000 mode=SERVICE
+tick 601 t=601037
+EVENT seq=391 t=601044 type=BASELINE_PENDING mode=SERVICE severity=INFO ax=0 ay=0 az=1000 adc=1000 metric=0
+SAMPLE t=601500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=0 base_adc=1000 mode=SERVICE
+SAMPLE t=602000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=0 base_adc=1000 mode=SERVICE
+tick 602 t=602037
+SAMPLE t=602500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=0 base_adc=1000 mode=SERVICE
+SAMPLE t=603000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=0 base_adc=1000 mode=SERVICE
+tick 603 t=603037
+EVENT seq=392 t=603056 type=BASELINE_READY mode=SERVICE severity=INFO ax=0 ay=0 az=1000 adc=1000 metric=1000
+SAMPLE t=603500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=SERVICE
+SAMPLE t=604000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=SERVICE
+tick 604 t=604037
+SAMPLE t=604500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=SERVICE
+SAMPLE t=605000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=SERVICE
+STAT name=command n=503182 min_us=18 avg_us=19 max_us=2865 jitter_min_ms=0 jitter_max_ms=8 skipped=101817 late=44450
+STAT name=pir n=30250 min_us=17 avg_us=18 max_us=72 jitter_min_ms=-2 jitter_max_ms=2 skipped=0 late=0
+STAT name=adc n=12100 min_us=77 avg_us=79 max_us=184 jitter_min_ms=-2 jitter_max_ms=2 skipped=0 late=0
+STAT name=imu n=30251 min_us=1730 avg_us=1732 max_us=2024 jitter_min_ms=-2 jitter_max_ms=2 skipped=0 late=0
+STAT name=policy n=121006 min_us=46 avg_us=147 max_us=1084 jitter_min_ms=-4 jitter_max_ms=4 skipped=4 late=2
+STAT name=audit n=477919 min_us=16 avg_us=30 max_us=4999 jitter_min_ms=0 jitter_max_ms=9 skipped=127141 late=64549
+STAT name=heartbeat n=605 min_us=20 avg_us=21 max_us=38 jitter_min_ms=-2 jitter_max_ms=2 skipped=0 late=0
+STAT name=output n=503232 min_us=18 avg_us=43 max_us=2574 jitter_min_ms=0 jitter_max_ms=7 skipped=101857 late=45674
+SYSTEM foreground_permille=155 stack_used=624 heap_peak=0 range_errors=0 cpu=freertos
+tick 605 t=605148
+SAMPLE t=605500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=SERVICE
+SAMPLE t=606000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=SERVICE
+tick 606 t=606037
+SAMPLE t=606500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=SERVICE
+SAMPLE t=607000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=SERVICE
+HEALTH t=607025 slice_n=1718701 slice_min_us=0 slice_avg_us=353 slice_max_us=21000 cmd_n=112 cmd_max_us=4000 event_age_ms=14 queue_drop=0 bus_flags=0 bus_pos=0
+tick 607 t=607044
+SAMPLE t=607500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=SERVICE
+SAMPLE t=608000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=SERVICE
+EVENT seq=393 t=608033 type=COMMAND_REJECTED mode=SERVICE severity=INFO ax=0 ay=0 az=1000 adc=1000 metric=1
+tick 608 t=608046
+SAMPLE t=608500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=SERVICE
+SAMPLE t=609000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=SERVICE
+tick 609 t=609037
+SAMPLE t=609500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=SERVICE
+SAMPLE t=610000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=SERVICE
+EVENT seq=394 t=610019 type=USER_NEAR mode=SERVICE severity=INFO ax=0 ay=0 az=1000 adc=1000 metric=0
+HEALTH t=610032 slice_n=1727122 slice_min_us=0 slice_avg_us=353 slice_max_us=21000 cmd_n=113 cmd_max_us=4000 event_age_ms=14 queue_drop=0 bus_flags=32768 bus_pos=257
+EVENT seq=395 t=610019 type=SENSOR_ERROR mode=SERVICE severity=ERROR ax=0 ay=0 az=1000 adc=1000 metric=2
+tick 610 t=610063
+EVENT seq=396 t=610384 type=LIGHT_CHANGED mode=SERVICE severity=INFO ax=0 ay=0 az=1000 adc=4000 metric=3000
+SAMPLE t=610500 ax=0 ay=0 az=1000 adc=4000 pir=1 imu=TIMEOUT ready=1 base_adc=1000 mode=SERVICE
+SAMPLE t=611000 ax=0 ay=0 az=1000 adc=4000 pir=1 imu=TIMEOUT ready=1 base_adc=1000 mode=SERVICE
+tick 611 t=611034
+SAMPLE t=611500 ax=0 ay=0 az=1000 adc=4000 pir=1 imu=TIMEOUT ready=1 base_adc=1000 mode=SERVICE
+SAMPLE t=612000 ax=0 ay=0 az=1000 adc=4000 pir=1 imu=TIMEOUT ready=1 base_adc=1000 mode=SERVICE
+tick 612 t=612034
+SAMPLE t=612500 ax=0 ay=0 az=1000 adc=4000 pir=1 imu=TIMEOUT ready=1 base_adc=1000 mode=SERVICE
+SAMPLE t=613000 ax=0 ay=0 az=1000 adc=4000 pir=1 imu=TIMEOUT ready=1 base_adc=1000 mode=SERVICE
+tick 613 t=613034
+SAMPLE t=613500 ax=0 ay=0 az=1000 adc=4000 pir=1 imu=TIMEOUT ready=1 base_adc=1000 mode=SERVICE
+SAMPLE t=614000 ax=0 ay=0 az=1000 adc=4000 pir=1 imu=TIMEOUT ready=1 base_adc=1000 mode=SERVICE
+EVENT seq=397 t=614024 type=SENSOR_RECOVERED mode=SERVICE severity=INFO ax=0 ay=0 az=1000 adc=4000 metric=0
+tick 614 t=614039
+SAMPLE t=614500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=SERVICE
+SAMPLE t=615000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=SERVICE
+tick 615 t=615034
+SAMPLE t=615500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=SERVICE
+SAMPLE t=616000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=SERVICE
+TASK name=service priority=3 runtime_ms=38568 stack_free_words=233 state=0
+TASK name=journal priority=1 runtime_ms=247080 stack_free_words=25 state=1
+TASK name=IDLE priority=0 runtime_ms=261960 stack_free_words=59 state=1
+TASK name=sensors priority=3 runtime_ms=68419 stack_free_words=71 state=2
+OS t=616067 total_ms=616029 tick_hz=1000 ticks=616012 switches=2576493 heap_total=4800 free=856 min_free=856 msp_used=624 lock_timeout=0 range_errors=0
+tick 616 t=616087
+SAMPLE t=616500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=SERVICE
+SAMPLE t=617000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=SERVICE
+RXDIAG bytes=1130 errors=0 drop=0 armfail=0 retry=0 pending=0 recorded=0 first=0 state=0 err=0 dispatch=0 line=tasks ore=0
+tick 617 t=617041
+SAMPLE t=617500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=SERVICE
+SAMPLE t=618000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=SERVICE
+AUDIT gen=65 committed=64 near=61 shock=60 moved=60 light=61 errors=1 service_changes=60 busy=1 dirty=1 failed=1 invalid=0 coalesced=237
+tick 618 t=618050
+SAMPLE t=618500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=SERVICE
+SAMPLE t=619000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=SERVICE
+tick 619 t=619034
+SAMPLE t=619500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=SERVICE
+SAMPLE t=620000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=SERVICE
+EXPORT slot=0 ok=1 data=4b4741330100000000000000000000000000000000000000000000000100000009000000d60b00000000000000000000e8030000f3d22423334d4f43ccb2b0bc
+EXPORT slot=1 ok=1 data=4b4741330200000001000000000000000000000000000000000000000100000000000000b00f00000000000000000000e803000001b3ce57334d4f43ccb2b0bc
+EXPORT slot=2 ok=1 data=4b4741330300000001000000010000000000000000000000000000000100000001000000b00f000000093d0000000000e8030000d1c11c46334d4f43ccb2b0bc
+EXPORT slot=3 ok=1 data=4b4741330400000001000000010000000100000000000000000000000100000002000000681b00001400000000000000e8030000e77f270c334d4f43ccb2b0bc
+EXPORT slot=4 ok=1 data=4b474133050000000100000001000000010000000100000000000000010000000300000090200000b80b000000000000e803000087152d19334d4f43ccb2b0bc
+EXPORT slot=5 ok=1 data=4b47413306000000010000000100000001000000010000000000000002000000080000000e2f00000000000001000000e80300002f5c2a66334d4f43ccb2b0bc
+EXPORT slot=6 ok=1 data=4b4741330700000002000000010000000100000001000000000000000200000000000000d83200000000000001000000e8030000d08f61c7334d4f43ccb2b0bc
+EXPORT slot=7 ok=1 data=4b4741330800000002000000020000000100000001000000000000000200000001000000d832000000093d0001000000e8030000a6d511e8334d4f43ccb2b0bc
+EXPORT slot=8 ok=1 data=4b47413309000000020000000200000002000000010000000000000002000000020000009c3c00001400000001000000e8030000c84c8be0334d4f43ccb2b0bc
+EXPORT slot=9 ok=1 data=4b4741330a00000002000000020000000200000002000000000000000200000003000000c4410000b80b000001000000e803000003cbe415334d4f43ccb2b0bc
+EXPORT slot=10 ok=1 data=4b4741330b00000002000000020000000200000002000000000000000300000009000000f55900000000000000000000e8030000bccd97b7334d4f43ccb2b0bc
+EXPORT slot=11 ok=1 data=4b4741330c00000003000000020000000200000002000000000000000300000000000000d05d00000000000000000000e8030000365d0c32334d4f43ccb2b0bc
+EXPORT slot=12 ok=1 data=4b4741330d00000003000000030000000200000002000000000000000300000001000000d05d000000093d0000000000e8030000e62fde23334d4f43ccb2b0bc
+EXPORT slot=13 ok=1 data=4b4741330e00000003000000030000000300000002000000000000000300000002000000886900001400000000000000e8030000caf11a4b334d4f43ccb2b0bc
+EXPORT slot=14 ok=1 data=4b4741330f00000003000000030000000300000003000000000000000300000003000000b06e0000b80b000000000000e80300009188c1a5334d4f43ccb2b0bc
+EXPORT slot=15 ok=1 data=4b47413310000000030000000300000003000000030000000000000004000000080000001e7d00000000000001000000e8030000bd3e8aee334d4f43ccb2b0bc
+EXPORT slot=16 ok=1 data=4b4741331100000004000000030000000300000003000000000000000400000000000000f88000000000000001000000e803000071fcc01a334d4f43ccb2b0bc
+EXPORT slot=17 ok=1 data=4b4741331200000004000000040000000300000003000000000000000400000001000000f880000000093d0001000000e803000009360825334d4f43ccb2b0bc
+EXPORT slot=18 ok=1 data=4b4741331300000004000000040000000400000003000000000000000400000002000000bc8a00001400000001000000e80300009392be9f334d4f43ccb2b0bc
+EXPORT slot=19 ok=1 data=4b4741331400000004000000040000000400000004000000000000000400000003000000e48f0000b80b000001000000e803000029aa4924334d4f43ccb2b0bc
+EXPORT slot=20 ok=1 data=4b474133150000000400000004000000040000000400000000000000050000000900000021a800000000000000000000e8030000b0dcbf49334d4f43ccb2b0bc
+EXPORT slot=21 ok=1 data=4b4741331600000005000000040000000400000004000000000000000500000000000000f0ab00000000000000000000e80300003ae248f6334d4f43ccb2b0bc
+EXPORT slot=22 ok=1 data=4b4741331700000005000000050000000400000004000000000000000500000001000000f0ab000000093d0000000000e8030000ea909ae7334d4f43ccb2b0bc
+EXPORT slot=23 ok=1 data=4b4741331800000005000000050000000500000004000000000000000500000002000000a8b700001400000000000000e80300000e6f2b08334d4f43ccb2b0bc
+EXPORT slot=24 ok=1 data=4b4741331900000005000000050000000500000005000000000000000500000003000000d0bc0000b80b000000000000e80300004b497b8d334d4f43ccb2b0bc
+EXPORT slot=25 ok=1 data=4b4741331a000000050000000500000005000000050000000000000006000000080000003dcb00000000000001000000e8030000231107cd334d4f43ccb2b0bc
+EXPORT slot=26 ok=1 data=4b4741331b0000000600000005000000050000000500000000000000060000000000000018cf00000000000001000000e8030000e3a00ff4334d4f43ccb2b0bc
+EXPORT slot=27 ok=1 data=4b4741331c0000000600000006000000050000000500000000000000060000000100000018cf000000093d0001000000e8030000349a81ed334d4f43ccb2b0bc
+EXPORT slot=28 ok=1 data=4b4741331d00000006000000060000000600000005000000000000000600000002000000dcd800001400000001000000e80300008e66f68b334d4f43ccb2b0bc
+EXPORT slot=29 ok=1 data=4b4741331e0000000600000006000000060000000600000000000000060000000300000004de0000b80b000001000000e8030000e370ccfa334d4f43ccb2b0bc
+EXPORT slot=30 ok=1 data=4b4741331f0000000600000006000000060000000600000000000000070000000900000041f600000000000000000000e803000013284f9f334d4f43ccb2b0bc
+EXPORT slot=31 ok=1 data=4b474133200000000700000006000000060000000600000000000000070000000000000010fa00000000000000000000e8030000e7a8f15e334d4f43ccb2b0bc
+EXPORT slot=32 ok=1 data=4b474133210000000700000007000000060000000600000000000000070000000100000010fa000000093d0000000000e803000037da234f334d4f43ccb2b0bc
+EXPORT slot=33 ok=1 data=4b4741332200000007000000070000000700000006000000000000000700000002000000c80501001400000000000000e8030000a1259dbc334d4f43ccb2b0bc
+EXPORT slot=34 ok=1 data=4b4741332300000007000000070000000700000007000000000000000700000003000000f00a0100b80b000000000000e80300007d90cf9d334d4f43ccb2b0bc
+EXPORT slot=35 ok=1 data=4b4741332400000007000000070000000700000007000000000000000800000008000000671901000000000001000000e803000031f0e873334d4f43ccb2b0bc
+EXPORT slot=36 ok=1 data=4b4741332500000008000000070000000700000007000000000000000800000000000000381d01000000000001000000e80300001d6ca543334d4f43ccb2b0bc
+EXPORT slot=37 ok=1 data=4b4741332600000008000000080000000700000007000000000000000800000001000000381d010000093d0001000000e80300009a271e06334d4f43ccb2b0bc
+EXPORT slot=38 ok=1 data=4b4741332700000008000000080000000800000007000000000000000800000002000000fc2601001400000001000000e8030000e3a5a9e5334d4f43ccb2b0bc
+EXPORT slot=39 ok=1 data=4b4741332800000008000000080000000800000008000000000000000800000003000000242c0100b80b000001000000e8030000c5e7c183334d4f43ccb2b0bc
+EXPORT slot=40 ok=1 data=4b4741332900000008000000080000000800000008000000000000000900000009000000444401000000000000000000e80300002362df41334d4f43ccb2b0bc
+EXPORT slot=41 ok=1 data=4b4741332a00000009000000080000000800000008000000000000000900000000000000304801000000000000000000e8030000abd43b9b334d4f43ccb2b0bc
+EXPORT slot=42 ok=1 data=4b4741332b000000090000000900000008000000080000000000000009000000010000003048010000093d0000000000e80300007ba6e98a334d4f43ccb2b0bc
+EXPORT slot=43 ok=1 data=4b4741332c00000009000000090000000900000008000000000000000900000002000000e85301001400000000000000e8030000d0db5a94334d4f43ccb2b0bc
+EXPORT slot=44 ok=1 data=4b4741332d0000000900000009000000090000000900000000000000090000000300000010590100b80b000000000000e803000089cb0cf4334d4f43ccb2b0bc
+EXPORT slot=45 ok=1 data=4b4741332e00000009000000090000000900000009000000000000000a00000008000000716701000000000001000000e8030000cfc126f3334d4f43ccb2b0bc
+EXPORT slot=46 ok=1 data=4b4741332f0000000a000000090000000900000009000000000000000a00000000000000586b01000000000001000000e8030000406f85a2334d4f43ccb2b0bc
+EXPORT slot=47 ok=1 data=4b474133300000000a0000000a0000000900000009000000000000000a00000001000000586b010000093d0001000000e803000074f409e0334d4f43ccb2b0bc
+EXPORT slot=48 ok=1 data=4b474133310000000a0000000a0000000a00000009000000000000000a000000020000001c7501001400000001000000e803000055f2f1ac334d4f43ccb2b0bc
+EXPORT slot=49 ok=1 data=4b474133320000000a0000000a0000000a0000000a000000000000000a00000003000000447a0100b80b000001000000e8030000a31e44f7334d4f43ccb2b0bc
+EXPORT slot=50 ok=1 data=4b474133330000000a0000000a0000000a0000000a000000000000000b000000090000007d9201000000000000000000e803000044adff6e334d4f43ccb2b0bc
+EXPORT slot=51 ok=1 data=4b474133340000000b0000000a0000000a0000000a000000000000000b00000000000000509601000000000000000000e803000081a27798334d4f43ccb2b0bc
+EXPORT slot=52 ok=1 data=4b474133350000000b0000000b0000000a0000000a000000000000000b000000010000005096010000093d0000000000e803000051d0a589334d4f43ccb2b0bc
+EXPORT slot=53 ok=1 data=4b474133360000000b0000000b0000000b0000000a000000000000000b0000000200000008a201001400000000000000e80300007d0e61e1334d4f43ccb2b0bc
+EXPORT slot=54 ok=1 data=4b474133370000000b0000000b0000000b0000000b000000000000000b0000000300000030a70100b80b000000000000e8030000b7c63ca7334d4f43ccb2b0bc
+EXPORT slot=55 ok=1 data=4b474133380000000b0000000b0000000b0000000b000000000000000c00000008000000adb501000000000001000000e8030000209ba0e0334d4f43ccb2b0bc
+EXPORT slot=56 ok=1 data=4b474133390000000c0000000b0000000b0000000b000000000000000c0000000000000078b901000000000001000000e803000002591a3d334d4f43ccb2b0bc
+EXPORT slot=57 ok=1 data=4b4741333a0000000c0000000c0000000b0000000b000000000000000c0000000100000078b9010000093d0001000000e80300007a93d202334d4f43ccb2b0bc
+EXPORT slot=58 ok=1 data=4b4741333b0000000c0000000c0000000c0000000b000000000000000c000000020000003cc301001400000001000000e80300004ced38be334d4f43ccb2b0bc
+EXPORT slot=59 ok=1 data=4b4741333c0000000c0000000c0000000c0000000c000000000000000c0000000300000064c80100b80b000001000000e803000083cdbce8334d4f43ccb2b0bc
+EXPORT slot=60 ok=1 data=4b4741333d0000000c0000000c0000000c0000000c000000000000000d0000000900000088e001000000000000000000e8030000240d861b334d4f43ccb2b0bc
+EXPORT slot=61 ok=1 data=4b4741333e0000000d0000000c0000000c0000000c000000000000000d0000000000000070e401000000000000000000e8030000174934f5334d4f43ccb2b0bc
+EXPORT slot=62 ok=1 data=4b4741333f0000000d0000000d0000000c0000000c000000000000000d0000000100000070e4010000093d0000000000e8030000c73be6e4334d4f43ccb2b0bc
+EXPORT slot=63 ok=1 data=4b474133400000000d0000000d0000000d0000000c000000000000000d0000000200000028f001001400000000000000e80300002b48591e334d4f43ccb2b0bc
+tick 621 t=621315
+SAMPLE t=621317 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=SERVICE
+SAMPLE t=621817 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=SERVICE
+tick 622 t=622034
+SAMPLE t=622317 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=SERVICE
+SAMPLE t=622817 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=SERVICE
+tick 623 t=623035
+SAMPLE t=623317 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=SERVICE
+SAMPLE t=623817 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=SERVICE
+tick 624 t=624034
+SAMPLE t=624317 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=SERVICE
+SAMPLE t=624818 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=SERVICE
+tick 625 t=625035
+SAMPLE t=625318 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=SERVICE
+SAMPLE t=625818 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=SERVICE
+HEALTH t=625857 slice_n=1771898 slice_min_us=0 slice_avg_us=353 slice_max_us=21000 cmd_n=121 cmd_max_us=4000 event_age_ms=32 queue_drop=0 bus_flags=32768 bus_pos=257
+TASK name=service priority=2 runtime_ms=39645 stack_free_words=233 state=0
+TASK name=journal priority=1 runtime_ms=253343 stack_free_words=25 state=1
+TASK name=IDLE priority=0 runtime_ms=263157 stack_free_words=59 state=1
+TASK name=sensors priority=3 runtime_ms=69716 stack_free_words=71 state=2
+OS t=625916 total_ms=625864 tick_hz=1000 ticks=625861 switches=2619433 heap_total=4800 free=856 min_free=856 msp_used=624 lock_timeout=0 range_errors=0
+RXDIAG bytes=1189 errors=0 drop=0 armfail=0 retry=0 pending=0 recorded=0 first=0 state=0 err=0 dispatch=0 line=tasks ore=0
+AUDIT gen=65 committed=64 near=61 shock=60 moved=60 light=61 errors=1 service_changes=60 busy=1 dirty=1 failed=1 invalid=0 coalesced=237
+STAT name=command n=520364 min_us=18 avg_us=19 max_us=2953 jitter_min_ms=0 jitter_max_ms=8 skipped=105569 late=46398
+STAT name=pir n=31297 min_us=17 avg_us=18 max_us=72 jitter_min_ms=-4 jitter_max_ms=4 skipped=0 late=0
+STAT name=adc n=12519 min_us=77 avg_us=79 max_us=186 jitter_min_ms=-3 jitter_max_ms=3 skipped=0 late=0
+STAT name=imu n=31102 min_us=1727 avg_us=1733 max_us=5094 jitter_min_ms=-2 jitter_max_ms=2 skipped=0 late=0
+STAT name=policy n=125188 min_us=46 avg_us=147 max_us=1084 jitter_min_ms=-4 jitter_max_ms=5 skipped=9 late=7
+STAT name=audit n=494515 min_us=16 avg_us=29 max_us=4999 jitter_min_ms=0 jitter_max_ms=9 skipped=131484 late=66785
+STAT name=heartbeat n=626 min_us=20 avg_us=21 max_us=38 jitter_min_ms=-2 jitter_max_ms=2 skipped=0 late=0
+STAT name=output n=520414 min_us=18 avg_us=43 max_us=3901 jitter_min_ms=0 jitter_max_ms=7 skipped=105611 late=47378
+SYSTEM foreground_permille=174 stack_used=624 heap_peak=0 range_errors=0 cpu=freertos
+tick 626 t=626087
+SAMPLE t=626318 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=SERVICE
+SAMPLE t=626818 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=SERVICE
+tick 627 t=627034
+SAMPLE t=627318 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=SERVICE
+SAMPLE t=627818 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=SERVICE
+tick 628 t=628034
+SAMPLE t=628318 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=SERVICE
+SAMPLE t=628818 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=SERVICE
+tick 629 t=629034
+SAMPLE t=629318 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=SERVICE
+SAMPLE t=629818 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=SERVICE
+tick 630 t=630034
+SAMPLE t=630318 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=SERVICE
+SAMPLE t=630818 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=SERVICE
+tick 631 t=631034
+SAMPLE t=631318 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=SERVICE
+SAMPLE t=631818 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=SERVICE
+tick 632 t=632034
+SAMPLE t=632318 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=SERVICE
+SAMPLE t=632818 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=SERVICE
+tick 633 t=633034
+SAMPLE t=633318 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=SERVICE
+SAMPLE t=633818 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=SERVICE
+tick 634 t=634034
+SAMPLE t=634318 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=SERVICE
+SAMPLE t=634818 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=SERVICE
+tick 635 t=635034
+SAMPLE t=635318 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=SERVICE
+SAMPLE t=635818 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=SERVICE

@@ -1,0 +1,43 @@
+{
+  "state": "diagnostic_captured",
+  "valid": true,
+  "scenario": "os-mutex",
+  "identity": {
+    "name": "os-mutex",
+    "scenario": "mutex",
+    "rtos": true,
+    "created_utc": "2026-11-15T13:38:41.270312+00:00",
+    "sha256": {
+      "diagram.json": "50c779d10a8ca884f67ed33a4e18c8158939ad5306ad39b74f1f0839c3624f5a",
+      "firmware.elf": "9dba4fe5b4101c737abb33dbd164e8ec83ece02c258936e510f50df9211d0c28",
+      "firmware.hex": "865fe0af4b7630a1d8b2331342b15513568146f388772c30d199d7db4eb31b3d",
+      "wokwi.toml": "dc017fe8abc2b1457bfedb24081e4c8b369f0cf0bcbb7bcc74a8d4f1362c4f6b",
+      "chips/pirfixture.chip.wasm": "06f8ebc42bb962d42a0a7a789afde0fb3492742ab28727c8f7078cf2968d3058",
+      "chips/pirfixture.chip.c": "c83cad41e3dea79d7d6263a3a51bfcc175cde1b7c36d4929e260549fc881f63a",
+      "chips/pirfixture.chip.json": "618ca4e61bbbd32da6757cc6e34a47de2d48a9c921ee9a6a174fd45fdfbcf3a4",
+      ".vscode/settings.json": "e0ebb0fd046633b54d09769134525ef002f6fc18e544699b47059b560c14443a"
+    },
+    "analyzer_method": "singleprimary; newunrunconfig; secondaryexportlimit reusedfromENV15Nov"
+  },
+  "started_utc": "2026-11-17T13:36:13.784012+00:00",
+  "collector_sha256": "c212569759ab1c2e64177f1c97e50444e119466f30b0cd600276a65908aa4a5f",
+  "scenario_sha256": "c1ad6797a65378de551edaa435526fc2ec878e55c6465ef6800204e0a49963c1",
+  "prior_segments": [],
+  "first_mcu_ms": null,
+  "last_mcu_ms": null,
+  "elapsed_mcu_ms": 0,
+  "samples": 0,
+  "boots": 1,
+  "max_sample_gap_ms": 0,
+  "sent_actions": 0,
+  "finished_utc": "2026-11-17T13:36:53.558124+00:00",
+  "scope": "simulator UART; native VCD and FR analysis remain separate",
+  "uart.raw_sha256": "e0f6984149b0ec038baf83dc5b6cafd773bafdd3c5dc5338a476b40cea442ee7",
+  "events.jsonl_sha256": "1e58a5c201de8940ff2853a79f644a23ec3cd740692ab04b8b905a70c4c4fb2a",
+  "native_vcd": {
+    "path": "native.vcd",
+    "sha256": "f4360eaa03b324d80b211054e47e156f44ebb6fad3bdab9bf4b1f3ba527f9034",
+    "bytes": 3369157
+  },
+  "native_stop_saved_utc": "2026-11-17T13:38:11.115989+00:00"
+}

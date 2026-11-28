@@ -1,0 +1,50 @@
+{
+  "state": "incomplete",
+  "valid": false,
+  "scenario": "S2",
+  "identity": {
+    "name": "rtos-P825-S2",
+    "scenario": "S2",
+    "rtos": true,
+    "created_utc": "2026-11-24T22:01:33.261892+00:00",
+    "sha256": {
+      "diagram.json": "d7fceaa47e6691c7835dc4b9788fb3e4f0da4c8276f45af7e7fec9660d5ab94d",
+      "firmware.elf": "8dadadbfd5404180b5669ceb791800b136b16ed417cb67d7bd764c81d5a5d50a",
+      "firmware.hex": "7e7ecc440c8e121b581fb29af1c7c2ae104e9ee780471a485fbc60add6391e71",
+      "wokwi.toml": "21d9708fa64a219b95136aa3d27c54a8d6e0312ca027e3753dae405e13df7ce4",
+      "chips/pirfixture.chip.wasm": "06f8ebc42bb962d42a0a7a789afde0fb3492742ab28727c8f7078cf2968d3058",
+      "chips/pirfixture.chip.c": "c83cad41e3dea79d7d6263a3a51bfcc175cde1b7c36d4929e260549fc881f63a",
+      "chips/pirfixture.chip.json": "618ca4e61bbbd32da6757cc6e34a47de2d48a9c921ee9a6a174fd45fdfbcf3a4",
+      ".vscode/settings.json": "e0ebb0fd046633b54d09769134525ef002f6fc18e544699b47059b560c14443a"
+    },
+    "derived_from": "rtos-ore24-S2",
+    "instrumentation": "SeparateOREcounteraddedidenticallybothversions; originalinterfacesprefixpreserved; newELFidentitiesrequireownchecks",
+    "comparison_day": "2026-11-25",
+    "comparison_timezone": "Europe/Kyiv",
+    "candidate": "P7H1UART1tickpoll andP8RXNEIRQ, pendingrequiredloadchecks; notfrozen",
+    "source_stand": "rtos-P825-S2",
+    "copied_for_run": "rtos-P825-S2-frozen-01"
+  },
+  "started_utc": "2026-11-25T01:43:54.439410+00:00",
+  "collector_sha256": "8131f3a5d8f4f5cca62db3be8ab77e878bfe1f07f32a332e2395d7f04343656c",
+  "scenario_sha256": "cb93fef2381b31557f03f7abcf4413931f64de18138922cec3cc26550b9e0868",
+  "reason": "MCU interval shorter than3600000ms",
+  "prior_segments": [],
+  "large_sample_gap_failures": [],
+  "bounded_sample_continuity": true,
+  "first_mcu_ms": 500,
+  "last_mcu_ms": 1862072,
+  "elapsed_mcu_ms": 1861572,
+  "samples": 3712,
+  "boots": 1,
+  "max_sample_gap_ms": 1377,
+  "sent_actions": 55,
+  "finished_utc": "2026-11-25T02:15:29.582061+00:00",
+  "scope": "simulator UART; native VCD and FR analysis remain separate",
+  "uart.raw_sha256": "cf42c4b6b81f965eccba26699e0c69f4cd1d9aefbeb907bdb9e7c241bdc03f5c",
+  "events.jsonl_sha256": "cc7274874ae0dd55bd829ccf8ec50ea241b6e6e1a3f100f4a3e6361922a8b631",
+  "native_vcd": {
+    "sha256": "cecffa7d900ca08b0bdb6bf9b4b49008485ebb13c3cf4074b0c26d56c24c0e51",
+    "bytes": 51803183
+  }
+}

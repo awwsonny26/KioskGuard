@@ -1,0 +1,19 @@
+{
+  "name": "os-queue",
+  "scenario": "queue",
+  "rtos": true,
+  "created_utc": "2026-11-15T16:07:23.573177+00:00",
+  "sha256": {
+    "diagram.json": "50c779d10a8ca884f67ed33a4e18c8158939ad5306ad39b74f1f0839c3624f5a",
+    "firmware.elf": "c9267e3e7d639fcfa3875fb8fc17d5bd95938008acfe20803cbf7826325082c2",
+    "firmware.hex": "f7b3d918c800b7cef0719528d8db92b6e4d68fb809f4ef705d814596e465af1b",
+    "wokwi.toml": "dc017fe8abc2b1457bfedb24081e4c8b369f0cf0bcbb7bcc74a8d4f1362c4f6b",
+    "chips/pirfixture.chip.wasm": "06f8ebc42bb962d42a0a7a789afde0fb3492742ab28727c8f7078cf2968d3058",
+    "chips/pirfixture.chip.c": "c83cad41e3dea79d7d6263a3a51bfcc175cde1b7c36d4929e260549fc881f63a",
+    "chips/pirfixture.chip.json": "618ca4e61bbbd32da6757cc6e34a47de2d48a9c921ee9a6a174fd45fdfbcf3a4",
+    ".vscode/settings.json": "e0ebb0fd046633b54d09769134525ef002f6fc18e544699b47059b560c14443a",
+    "os_diagnostic.c": "018d3ea488a80193840d499d2e5265382aee4fd13016c62928d1c9b7d4c354a5"
+  },
+  "analyzer_method": "singleprimary; newunrunconfig; secondaryexportlimit reusedfromENV15Nov",
+  "queue_method": "high produces100 immediately, low consumer waits50ms beforedraining; fullsend has10ms timeout"
+}

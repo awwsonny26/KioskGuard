@@ -1,0 +1,2018 @@
+{
+  "source_raw_sha256": "78d057b07f3bfaf23631dd591003c4616cb9ae8d476683d7580201bbdb2e4017",
+  "source_vcd_sha256": "255930bec9f8a2dab8205e2ed11849a920427832866639deea48314c9a750a23",
+  "run_complete": true,
+  "elapsed_mcu_ms": 635321,
+  "native_full_raw_coverage": true,
+  "native_missing_raw_lines": 0,
+  "service_commands": 60,
+  "service_unpaired": 0,
+  "service_full_ack_ms": {
+    "n": 60,
+    "min_ms": 11.5013,
+    "avg_ms": 12.78666125,
+    "max_ms": 16.525025
+  },
+  "service_pairs": [
+    {
+      "command_end_ns": 3026139081,
+      "command": "service off",
+      "latency_ms": 11.5013
+    },
+    {
+      "command_end_ns": 12034349006,
+      "command": "service on",
+      "latency_ms": 11.54685
+    },
+    {
+      "command_end_ns": 23026245906,
+      "command": "service off",
+      "latency_ms": 12.287525
+    },
+    {
+      "command_end_ns": 32034449331,
+      "command": "service on",
+      "latency_ms": 11.620625
+    },
+    {
+      "command_end_ns": 43017949931,
+      "command": "service off",
+      "latency_ms": 12.9742
+    },
+    {
+      "command_end_ns": 52042955731,
+      "command": "service on",
+      "latency_ms": 11.6925
+    },
+    {
+      "command_end_ns": 63034051906,
+      "command": "service off",
+      "latency_ms": 11.920125
+    },
+    {
+      "command_end_ns": 72042855556,
+      "command": "service on",
+      "latency_ms": 11.78865
+    },
+    {
+      "command_end_ns": 83034863931,
+      "command": "service off",
+      "latency_ms": 14.415725
+    },
+    {
+      "command_end_ns": 92034876031,
+      "command": "service on",
+      "latency_ms": 11.62605
+    },
+    {
+      "command_end_ns": 103026376931,
+      "command": "service off",
+      "latency_ms": 11.991475
+    },
+    {
+      "command_end_ns": 112043178181,
+      "command": "service on",
+      "latency_ms": 12.26685
+    },
+    {
+      "command_end_ns": 123035177331,
+      "command": "service off",
+      "latency_ms": 14.67735
+    },
+    {
+      "command_end_ns": 132034986681,
+      "command": "service on",
+      "latency_ms": 16.11055
+    },
+    {
+      "command_end_ns": 143035185931,
+      "command": "service off",
+      "latency_ms": 15.902225
+    },
+    {
+      "command_end_ns": 152035089031,
+      "command": "service on",
+      "latency_ms": 16.525025
+    },
+    {
+      "command_end_ns": 163026993681,
+      "command": "service off",
+      "latency_ms": 12.75665
+    },
+    {
+      "command_end_ns": 172025508531,
+      "command": "service on",
+      "latency_ms": 12.816925
+    },
+    {
+      "command_end_ns": 183018106406,
+      "command": "service off",
+      "latency_ms": 12.267275
+    },
+    {
+      "command_end_ns": 192027109831,
+      "command": "service on",
+      "latency_ms": 12.851025
+    },
+    {
+      "command_end_ns": 203035506056,
+      "command": "service off",
+      "latency_ms": 12.66865
+    },
+    {
+      "command_end_ns": 212018808581,
+      "command": "service on",
+      "latency_ms": 12.738775
+    },
+    {
+      "command_end_ns": 223025704656,
+      "command": "service off",
+      "latency_ms": 12.796675
+    },
+    {
+      "command_end_ns": 232027304481,
+      "command": "service on",
+      "latency_ms": 12.9069
+    },
+    {
+      "command_end_ns": 243035698031,
+      "command": "service off",
+      "latency_ms": 13.505825
+    },
+    {
+      "command_end_ns": 252035598431,
+      "command": "service on",
+      "latency_ms": 12.278775
+    },
+    {
+      "command_end_ns": 263034693881,
+      "command": "service off",
+      "latency_ms": 13.943875
+    },
+    {
+      "command_end_ns": 272034395481,
+      "command": "service on",
+      "latency_ms": 12.9737
+    },
+    {
+      "command_end_ns": 283027592106,
+      "command": "service off",
+      "latency_ms": 12.14515
+    },
+    {
+      "command_end_ns": 292026596456,
+      "command": "service on",
+      "latency_ms": 11.970825
+    },
+    {
+      "command_end_ns": 303027593656,
+      "command": "service off",
+      "latency_ms": 12.18865
+    },
+    {
+      "command_end_ns": 312019298456,
+      "command": "service on",
+      "latency_ms": 12.2425
+    },
+    {
+      "command_end_ns": 323019507156,
+      "command": "service off",
+      "latency_ms": 12.241475
+    },
+    {
+      "command_end_ns": 332027820081,
+      "command": "service on",
+      "latency_ms": 11.881925
+    },
+    {
+      "command_end_ns": 343019629781,
+      "command": "service off",
+      "latency_ms": 12.501425
+    },
+    {
+      "command_end_ns": 352027836906,
+      "command": "service on",
+      "latency_ms": 11.852225
+    },
+    {
+      "command_end_ns": 363011340781,
+      "command": "service off",
+      "latency_ms": 13.24585
+    },
+    {
+      "command_end_ns": 372027947981,
+      "command": "service on",
+      "latency_ms": 11.917825
+    },
+    {
+      "command_end_ns": 383036252056,
+      "command": "service off",
+      "latency_ms": 12.015575
+    },
+    {
+      "command_end_ns": 392028155306,
+      "command": "service on",
+      "latency_ms": 12.702075
+    },
+    {
+      "command_end_ns": 403011950956,
+      "command": "service off",
+      "latency_ms": 12.807075
+    },
+    {
+      "command_end_ns": 412036555956,
+      "command": "service on",
+      "latency_ms": 11.88595
+    },
+    {
+      "command_end_ns": 423020056531,
+      "command": "service off",
+      "latency_ms": 12.013775
+    },
+    {
+      "command_end_ns": 432019958631,
+      "command": "service on",
+      "latency_ms": 13.03385
+    },
+    {
+      "command_end_ns": 443036752506,
+      "command": "service off",
+      "latency_ms": 12.470525
+    },
+    {
+      "command_end_ns": 452011753631,
+      "command": "service on",
+      "latency_ms": 12.751775
+    },
+    {
+      "command_end_ns": 463027953006,
+      "command": "service off",
+      "latency_ms": 16.437475
+    },
+    {
+      "command_end_ns": 472028656331,
+      "command": "service on",
+      "latency_ms": 14.140825
+    },
+    {
+      "command_end_ns": 483020159006,
+      "command": "service off",
+      "latency_ms": 12.028325
+    },
+    {
+      "command_end_ns": 492011668031,
+      "command": "service on",
+      "latency_ms": 12.21785
+    },
+    {
+      "command_end_ns": 503020468056,
+      "command": "service off",
+      "latency_ms": 12.155
+    },
+    {
+      "command_end_ns": 512020374431,
+      "command": "service on",
+      "latency_ms": 13.023175
+    },
+    {
+      "command_end_ns": 523028336806,
+      "command": "service off",
+      "latency_ms": 14.973925
+    },
+    {
+      "command_end_ns": 532012073406,
+      "command": "service on",
+      "latency_ms": 12.1421
+    },
+    {
+      "command_end_ns": 543012270131,
+      "command": "service off",
+      "latency_ms": 12.575175
+    },
+    {
+      "command_end_ns": 552020571306,
+      "command": "service on",
+      "latency_ms": 12.9161
+    },
+    {
+      "command_end_ns": 563020666056,
+      "command": "service off",
+      "latency_ms": 12.78045
+    },
+    {
+      "command_end_ns": 572020666131,
+      "command": "service on",
+      "latency_ms": 12.410875
+    },
+    {
+      "command_end_ns": 583020660356,
+      "command": "service off",
+      "latency_ms": 12.165925
+    },
+    {
+      "command_end_ns": 592029061356,
+      "command": "service on",
+      "latency_ms": 12.01195
+    }
+  ],
+  "service_pairing_limit": "Ordered matching is only a valid response-latency claim when RX/queue counters and unmatched commands show no loss. Under overload it is descriptive, not proof of correct response identity.",
+  "event_fields_complete": true,
+  "event_seq_strict": true,
+  "event_counts": {
+    "BASELINE_PENDING": 61,
+    "BASELINE_READY": 31,
+    "BODY_MOVED": 60,
+    "BODY_SHOCK": 60,
+    "COMMAND_REJECTED": 1,
+    "LIGHT_CHANGED": 61,
+    "SENSOR_ERROR": 1,
+    "SENSOR_RECOVERED": 1,
+    "SERVICE_OFF": 30,
+    "SERVICE_ON": 30,
+    "USER_NEAR": 61
+  },
+  "rejects": [
+    {
+      "seq": "393",
+      "t": "608014",
+      "type": "COMMAND_REJECTED",
+      "mode": "SERVICE",
+      "severity": "INFO",
+      "ax": "0",
+      "ay": "0",
+      "az": "1000",
+      "adc": "1000",
+      "metric": "1"
+    }
+  ],
+  "sensor_transitions": [
+    {
+      "seq": "395",
+      "t": "610020",
+      "type": "SENSOR_ERROR",
+      "mode": "SERVICE",
+      "severity": "ERROR",
+      "ax": "0",
+      "ay": "0",
+      "az": "1000",
+      "adc": "1000",
+      "metric": "2"
+    },
+    {
+      "seq": "397",
+      "t": "614025",
+      "type": "SENSOR_RECOVERED",
+      "mode": "SERVICE",
+      "severity": "INFO",
+      "ax": "0",
+      "ay": "0",
+      "az": "1000",
+      "adc": "4000",
+      "metric": "0"
+    }
+  ],
+  "baseline_transitions": [
+    {
+      "seq": "1",
+      "t": "55",
+      "type": "BASELINE_PENDING",
+      "mode": "CONTROL",
+      "severity": "INFO",
+      "ax": "0",
+      "ay": "0",
+      "az": "1000",
+      "adc": "1000",
+      "metric": "0"
+    },
+    {
+      "seq": "2",
+      "t": "2077",
+      "type": "BASELINE_READY",
+      "mode": "CONTROL",
+      "severity": "INFO",
+      "ax": "0",
+      "ay": "0",
+      "az": "1000",
+      "adc": "1000",
+      "metric": "1000"
+    },
+    {
+      "seq": "13",
+      "t": "19531",
+      "type": "BASELINE_PENDING",
+      "mode": "SERVICE",
+      "severity": "INFO",
+      "ax": "0",
+      "ay": "0",
+      "az": "1000",
+      "adc": "1000",
+      "metric": "0"
+    },
+    {
+      "seq": "14",
+      "t": "21037",
+      "type": "BASELINE_PENDING",
+      "mode": "SERVICE",
+      "severity": "INFO",
+      "ax": "0",
+      "ay": "0",
+      "az": "1000",
+      "adc": "1000",
+      "metric": "0"
+    },
+    {
+      "seq": "16",
+      "t": "23037",
+      "type": "BASELINE_READY",
+      "mode": "CONTROL",
+      "severity": "INFO",
+      "ax": "0",
+      "ay": "0",
+      "az": "1000",
+      "adc": "1000",
+      "metric": "1000"
+    },
+    {
+      "seq": "26",
+      "t": "39533",
+      "type": "BASELINE_PENDING",
+      "mode": "SERVICE",
+      "severity": "INFO",
+      "ax": "0",
+      "ay": "0",
+      "az": "1000",
+      "adc": "1000",
+      "metric": "0"
+    },
+    {
+      "seq": "27",
+      "t": "41036",
+      "type": "BASELINE_PENDING",
+      "mode": "SERVICE",
+      "severity": "INFO",
+      "ax": "0",
+      "ay": "0",
+      "az": "1000",
+      "adc": "1000",
+      "metric": "0"
+    },
+    {
+      "seq": "29",
+      "t": "43037",
+      "type": "BASELINE_READY",
+      "mode": "CONTROL",
+      "severity": "INFO",
+      "ax": "0",
+      "ay": "0",
+      "az": "1000",
+      "adc": "1000",
+      "metric": "1000"
+    },
+    {
+      "seq": "39",
+      "t": "59541",
+      "type": "BASELINE_PENDING",
+      "mode": "SERVICE",
+      "severity": "INFO",
+      "ax": "0",
+      "ay": "0",
+      "az": "1000",
+      "adc": "1000",
+      "metric": "0"
+    },
+    {
+      "seq": "40",
+      "t": "61036",
+      "type": "BASELINE_PENDING",
+      "mode": "SERVICE",
+      "severity": "INFO",
+      "ax": "0",
+      "ay": "0",
+      "az": "1000",
+      "adc": "1000",
+      "metric": "0"
+    },
+    {
+      "seq": "42",
+      "t": "63038",
+      "type": "BASELINE_READY",
+      "mode": "CONTROL",
+      "severity": "INFO",
+      "ax": "0",
+      "ay": "0",
+      "az": "1000",
+      "adc": "1000",
+      "metric": "1000"
+    },
+    {
+      "seq": "52",
+      "t": "79534",
+      "type": "BASELINE_PENDING",
+      "mode": "SERVICE",
+      "severity": "INFO",
+      "ax": "0",
+      "ay": "0",
+      "az": "1000",
+      "adc": "1000",
+      "metric": "0"
+    },
+    {
+      "seq": "53",
+      "t": "81036",
+      "type": "BASELINE_PENDING",
+      "mode": "SERVICE",
+      "severity": "INFO",
+      "ax": "0",
+      "ay": "0",
+      "az": "1000",
+      "adc": "1000",
+      "metric": "0"
+    },
+    {
+      "seq": "55",
+      "t": "83036",
+      "type": "BASELINE_READY",
+      "mode": "CONTROL",
+      "severity": "INFO",
+      "ax": "0",
+      "ay": "0",
+      "az": "1000",
+      "adc": "1000",
+      "metric": "1000"
+    },
+    {
+      "seq": "65",
+      "t": "99534",
+      "type": "BASELINE_PENDING",
+      "mode": "SERVICE",
+      "severity": "INFO",
+      "ax": "0",
+      "ay": "0",
+      "az": "1000",
+      "adc": "1000",
+      "metric": "0"
+    },
+    {
+      "seq": "66",
+      "t": "101036",
+      "type": "BASELINE_PENDING",
+      "mode": "SERVICE",
+      "severity": "INFO",
+      "ax": "0",
+      "ay": "0",
+      "az": "1000",
+      "adc": "1000",
+      "metric": "0"
+    },
+    {
+      "seq": "68",
+      "t": "103037",
+      "type": "BASELINE_READY",
+      "mode": "CONTROL",
+      "severity": "INFO",
+      "ax": "0",
+      "ay": "0",
+      "az": "1000",
+      "adc": "1000",
+      "metric": "1000"
+    },
+    {
+      "seq": "78",
+      "t": "119543",
+      "type": "BASELINE_PENDING",
+      "mode": "SERVICE",
+      "severity": "INFO",
+      "ax": "0",
+      "ay": "0",
+      "az": "1000",
+      "adc": "1000",
+      "metric": "0"
+    },
+    {
+      "seq": "79",
+      "t": "121037",
+      "type": "BASELINE_PENDING",
+      "mode": "SERVICE",
+      "severity": "INFO",
+      "ax": "0",
+      "ay": "0",
+      "az": "1000",
+      "adc": "1000",
+      "metric": "0"
+    },
+    {
+      "seq": "81",
+      "t": "123038",
+      "type": "BASELINE_READY",
+      "mode": "CONTROL",
+      "severity": "INFO",
+      "ax": "0",
+      "ay": "0",
+      "az": "1000",
+      "adc": "1000",
+      "metric": "1000"
+    },
+    {
+      "seq": "91",
+      "t": "139527",
+      "type": "BASELINE_PENDING",
+      "mode": "SERVICE",
+      "severity": "INFO",
+      "ax": "0",
+      "ay": "0",
+      "az": "1000",
+      "adc": "1000",
+      "metric": "0"
+    },
+    {
+      "seq": "92",
+      "t": "141040",
+      "type": "BASELINE_PENDING",
+      "mode": "SERVICE",
+      "severity": "INFO",
+      "ax": "0",
+      "ay": "0",
+      "az": "1000",
+      "adc": "1000",
+      "metric": "0"
+    },
+    {
+      "seq": "94",
+      "t": "143076",
+      "type": "BASELINE_READY",
+      "mode": "CONTROL",
+      "severity": "INFO",
+      "ax": "0",
+      "ay": "0",
+      "az": "1000",
+      "adc": "1000",
+      "metric": "1000"
+    },
+    {
+      "seq": "104",
+      "t": "159544",
+      "type": "BASELINE_PENDING",
+      "mode": "SERVICE",
+      "severity": "INFO",
+      "ax": "0",
+      "ay": "0",
+      "az": "1000",
+      "adc": "1000",
+      "metric": "0"
+    },
+    {
+      "seq": "105",
+      "t": "161037",
+      "type": "BASELINE_PENDING",
+      "mode": "SERVICE",
+      "severity": "INFO",
+      "ax": "0",
+      "ay": "0",
+      "az": "1000",
+      "adc": "1000",
+      "metric": "0"
+    },
+    {
+      "seq": "107",
+      "t": "163040",
+      "type": "BASELINE_READY",
+      "mode": "CONTROL",
+      "severity": "INFO",
+      "ax": "0",
+      "ay": "0",
+      "az": "1000",
+      "adc": "1000",
+      "metric": "1000"
+    },
+    {
+      "seq": "117",
+      "t": "179511",
+      "type": "BASELINE_PENDING",
+      "mode": "SERVICE",
+      "severity": "INFO",
+      "ax": "0",
+      "ay": "0",
+      "az": "1000",
+      "adc": "1000",
+      "metric": "0"
+    },
+    {
+      "seq": "118",
+      "t": "181040",
+      "type": "BASELINE_PENDING",
+      "mode": "SERVICE",
+      "severity": "INFO",
+      "ax": "0",
+      "ay": "0",
+      "az": "1000",
+      "adc": "1000",
+      "metric": "0"
+    },
+    {
+      "seq": "120",
+      "t": "183057",
+      "type": "BASELINE_READY",
+      "mode": "CONTROL",
+      "severity": "INFO",
+      "ax": "0",
+      "ay": "0",
+      "az": "1000",
+      "adc": "1000",
+      "metric": "1000"
+    },
+    {
+      "seq": "130",
+      "t": "199519",
+      "type": "BASELINE_PENDING",
+      "mode": "SERVICE",
+      "severity": "INFO",
+      "ax": "0",
+      "ay": "0",
+      "az": "1000",
+      "adc": "1000",
+      "metric": "0"
+    },
+    {
+      "seq": "131",
+      "t": "201040",
+      "type": "BASELINE_PENDING",
+      "mode": "SERVICE",
+      "severity": "INFO",
+      "ax": "0",
+      "ay": "0",
+      "az": "1000",
+      "adc": "1000",
+      "metric": "0"
+    },
+    {
+      "seq": "133",
+      "t": "203057",
+      "type": "BASELINE_READY",
+      "mode": "CONTROL",
+      "severity": "INFO",
+      "ax": "0",
+      "ay": "0",
+      "az": "1000",
+      "adc": "1000",
+      "metric": "1000"
+    },
+    {
+      "seq": "143",
+      "t": "219512",
+      "type": "BASELINE_PENDING",
+      "mode": "SERVICE",
+      "severity": "INFO",
+      "ax": "0",
+      "ay": "0",
+      "az": "1000",
+      "adc": "1000",
+      "metric": "0"
+    },
+    {
+      "seq": "144",
+      "t": "221040",
+      "type": "BASELINE_PENDING",
+      "mode": "SERVICE",
+      "severity": "INFO",
+      "ax": "0",
+      "ay": "0",
+      "az": "1000",
+      "adc": "1000",
+      "metric": "0"
+    },
+    {
+      "seq": "146",
+      "t": "223057",
+      "type": "BASELINE_READY",
+      "mode": "CONTROL",
+      "severity": "INFO",
+      "ax": "0",
+      "ay": "0",
+      "az": "1000",
+      "adc": "1000",
+      "metric": "1000"
+    },
+    {
+      "seq": "156",
+      "t": "239529",
+      "type": "BASELINE_PENDING",
+      "mode": "SERVICE",
+      "severity": "INFO",
+      "ax": "0",
+      "ay": "0",
+      "az": "1000",
+      "adc": "1000",
+      "metric": "0"
+    },
+    {
+      "seq": "157",
+      "t": "241040",
+      "type": "BASELINE_PENDING",
+      "mode": "SERVICE",
+      "severity": "INFO",
+      "ax": "0",
+      "ay": "0",
+      "az": "1000",
+      "adc": "1000",
+      "metric": "0"
+    },
+    {
+      "seq": "159",
+      "t": "243056",
+      "type": "BASELINE_READY",
+      "mode": "CONTROL",
+      "severity": "INFO",
+      "ax": "0",
+      "ay": "0",
+      "az": "1000",
+      "adc": "1000",
+      "metric": "1000"
+    },
+    {
+      "seq": "169",
+      "t": "259530",
+      "type": "BASELINE_PENDING",
+      "mode": "SERVICE",
+      "severity": "INFO",
+      "ax": "0",
+      "ay": "0",
+      "az": "1000",
+      "adc": "1000",
+      "metric": "0"
+    },
+    {
+      "seq": "170",
+      "t": "261040",
+      "type": "BASELINE_PENDING",
+      "mode": "SERVICE",
+      "severity": "INFO",
+      "ax": "0",
+      "ay": "0",
+      "az": "1000",
+      "adc": "1000",
+      "metric": "0"
+    },
+    {
+      "seq": "172",
+      "t": "263056",
+      "type": "BASELINE_READY",
+      "mode": "CONTROL",
+      "severity": "INFO",
+      "ax": "0",
+      "ay": "0",
+      "az": "1000",
+      "adc": "1000",
+      "metric": "1000"
+    },
+    {
+      "seq": "182",
+      "t": "279522",
+      "type": "BASELINE_PENDING",
+      "mode": "SERVICE",
+      "severity": "INFO",
+      "ax": "0",
+      "ay": "0",
+      "az": "1000",
+      "adc": "1000",
+      "metric": "0"
+    },
+    {
+      "seq": "183",
+      "t": "281040",
+      "type": "BASELINE_PENDING",
+      "mode": "SERVICE",
+      "severity": "INFO",
+      "ax": "0",
+      "ay": "0",
+      "az": "1000",
+      "adc": "1000",
+      "metric": "0"
+    },
+    {
+      "seq": "185",
+      "t": "283056",
+      "type": "BASELINE_READY",
+      "mode": "CONTROL",
+      "severity": "INFO",
+      "ax": "0",
+      "ay": "0",
+      "az": "1000",
+      "adc": "1000",
+      "metric": "1000"
+    },
+    {
+      "seq": "195",
+      "t": "299532",
+      "type": "BASELINE_PENDING",
+      "mode": "SERVICE",
+      "severity": "INFO",
+      "ax": "0",
+      "ay": "0",
+      "az": "1000",
+      "adc": "1000",
+      "metric": "0"
+    },
+    {
+      "seq": "196",
+      "t": "301040",
+      "type": "BASELINE_PENDING",
+      "mode": "SERVICE",
+      "severity": "INFO",
+      "ax": "0",
+      "ay": "0",
+      "az": "1000",
+      "adc": "1000",
+      "metric": "0"
+    },
+    {
+      "seq": "198",
+      "t": "303056",
+      "type": "BASELINE_READY",
+      "mode": "CONTROL",
+      "severity": "INFO",
+      "ax": "0",
+      "ay": "0",
+      "az": "1000",
+      "adc": "1000",
+      "metric": "1000"
+    },
+    {
+      "seq": "208",
+      "t": "319532",
+      "type": "BASELINE_PENDING",
+      "mode": "SERVICE",
+      "severity": "INFO",
+      "ax": "0",
+      "ay": "0",
+      "az": "1000",
+      "adc": "1000",
+      "metric": "0"
+    },
+    {
+      "seq": "209",
+      "t": "321040",
+      "type": "BASELINE_PENDING",
+      "mode": "SERVICE",
+      "severity": "INFO",
+      "ax": "0",
+      "ay": "0",
+      "az": "1000",
+      "adc": "1000",
+      "metric": "0"
+    },
+    {
+      "seq": "211",
+      "t": "323056",
+      "type": "BASELINE_READY",
+      "mode": "CONTROL",
+      "severity": "INFO",
+      "ax": "0",
+      "ay": "0",
+      "az": "1000",
+      "adc": "1000",
+      "metric": "1000"
+    },
+    {
+      "seq": "221",
+      "t": "339532",
+      "type": "BASELINE_PENDING",
+      "mode": "SERVICE",
+      "severity": "INFO",
+      "ax": "0",
+      "ay": "0",
+      "az": "1000",
+      "adc": "1000",
+      "metric": "0"
+    },
+    {
+      "seq": "222",
+      "t": "341040",
+      "type": "BASELINE_PENDING",
+      "mode": "SERVICE",
+      "severity": "INFO",
+      "ax": "0",
+      "ay": "0",
+      "az": "1000",
+      "adc": "1000",
+      "metric": "0"
+    },
+    {
+      "seq": "224",
+      "t": "343056",
+      "type": "BASELINE_READY",
+      "mode": "CONTROL",
+      "severity": "INFO",
+      "ax": "0",
+      "ay": "0",
+      "az": "1000",
+      "adc": "1000",
+      "metric": "1000"
+    },
+    {
+      "seq": "234",
+      "t": "359533",
+      "type": "BASELINE_PENDING",
+      "mode": "SERVICE",
+      "severity": "INFO",
+      "ax": "0",
+      "ay": "0",
+      "az": "1000",
+      "adc": "1000",
+      "metric": "0"
+    },
+    {
+      "seq": "235",
+      "t": "361040",
+      "type": "BASELINE_PENDING",
+      "mode": "SERVICE",
+      "severity": "INFO",
+      "ax": "0",
+      "ay": "0",
+      "az": "1000",
+      "adc": "1000",
+      "metric": "0"
+    },
+    {
+      "seq": "237",
+      "t": "363056",
+      "type": "BASELINE_READY",
+      "mode": "CONTROL",
+      "severity": "INFO",
+      "ax": "0",
+      "ay": "0",
+      "az": "1000",
+      "adc": "1000",
+      "metric": "1000"
+    },
+    {
+      "seq": "247",
+      "t": "379533",
+      "type": "BASELINE_PENDING",
+      "mode": "SERVICE",
+      "severity": "INFO",
+      "ax": "0",
+      "ay": "0",
+      "az": "1000",
+      "adc": "1000",
+      "metric": "0"
+    },
+    {
+      "seq": "248",
+      "t": "381045",
+      "type": "BASELINE_PENDING",
+      "mode": "SERVICE",
+      "severity": "INFO",
+      "ax": "0",
+      "ay": "0",
+      "az": "1000",
+      "adc": "1000",
+      "metric": "0"
+    },
+    {
+      "seq": "250",
+      "t": "383080",
+      "type": "BASELINE_READY",
+      "mode": "CONTROL",
+      "severity": "INFO",
+      "ax": "0",
+      "ay": "0",
+      "az": "1000",
+      "adc": "1000",
+      "metric": "1000"
+    },
+    {
+      "seq": "260",
+      "t": "399525",
+      "type": "BASELINE_PENDING",
+      "mode": "SERVICE",
+      "severity": "INFO",
+      "ax": "0",
+      "ay": "0",
+      "az": "1000",
+      "adc": "1000",
+      "metric": "0"
+    },
+    {
+      "seq": "261",
+      "t": "401045",
+      "type": "BASELINE_PENDING",
+      "mode": "SERVICE",
+      "severity": "INFO",
+      "ax": "0",
+      "ay": "0",
+      "az": "1000",
+      "adc": "1000",
+      "metric": "0"
+    },
+    {
+      "seq": "263",
+      "t": "403060",
+      "type": "BASELINE_READY",
+      "mode": "CONTROL",
+      "severity": "INFO",
+      "ax": "0",
+      "ay": "0",
+      "az": "1000",
+      "adc": "1000",
+      "metric": "1000"
+    },
+    {
+      "seq": "273",
+      "t": "419534",
+      "type": "BASELINE_PENDING",
+      "mode": "SERVICE",
+      "severity": "INFO",
+      "ax": "0",
+      "ay": "0",
+      "az": "1000",
+      "adc": "1000",
+      "metric": "0"
+    },
+    {
+      "seq": "274",
+      "t": "421045",
+      "type": "BASELINE_PENDING",
+      "mode": "SERVICE",
+      "severity": "INFO",
+      "ax": "0",
+      "ay": "0",
+      "az": "1000",
+      "adc": "1000",
+      "metric": "0"
+    },
+    {
+      "seq": "276",
+      "t": "423056",
+      "type": "BASELINE_READY",
+      "mode": "CONTROL",
+      "severity": "INFO",
+      "ax": "0",
+      "ay": "0",
+      "az": "1000",
+      "adc": "1000",
+      "metric": "1000"
+    },
+    {
+      "seq": "286",
+      "t": "439535",
+      "type": "BASELINE_PENDING",
+      "mode": "SERVICE",
+      "severity": "INFO",
+      "ax": "0",
+      "ay": "0",
+      "az": "1000",
+      "adc": "1000",
+      "metric": "0"
+    },
+    {
+      "seq": "287",
+      "t": "441045",
+      "type": "BASELINE_PENDING",
+      "mode": "SERVICE",
+      "severity": "INFO",
+      "ax": "0",
+      "ay": "0",
+      "az": "1000",
+      "adc": "1000",
+      "metric": "0"
+    },
+    {
+      "seq": "289",
+      "t": "443057",
+      "type": "BASELINE_READY",
+      "mode": "CONTROL",
+      "severity": "INFO",
+      "ax": "0",
+      "ay": "0",
+      "az": "1000",
+      "adc": "1000",
+      "metric": "1000"
+    },
+    {
+      "seq": "299",
+      "t": "459519",
+      "type": "BASELINE_PENDING",
+      "mode": "SERVICE",
+      "severity": "INFO",
+      "ax": "0",
+      "ay": "0",
+      "az": "1000",
+      "adc": "1000",
+      "metric": "0"
+    },
+    {
+      "seq": "300",
+      "t": "461045",
+      "type": "BASELINE_PENDING",
+      "mode": "SERVICE",
+      "severity": "INFO",
+      "ax": "0",
+      "ay": "0",
+      "az": "1000",
+      "adc": "1000",
+      "metric": "0"
+    },
+    {
+      "seq": "302",
+      "t": "463056",
+      "type": "BASELINE_READY",
+      "mode": "CONTROL",
+      "severity": "INFO",
+      "ax": "0",
+      "ay": "0",
+      "az": "1000",
+      "adc": "1000",
+      "metric": "1000"
+    },
+    {
+      "seq": "312",
+      "t": "479519",
+      "type": "BASELINE_PENDING",
+      "mode": "SERVICE",
+      "severity": "INFO",
+      "ax": "0",
+      "ay": "0",
+      "az": "1000",
+      "adc": "1000",
+      "metric": "0"
+    },
+    {
+      "seq": "313",
+      "t": "481045",
+      "type": "BASELINE_PENDING",
+      "mode": "SERVICE",
+      "severity": "INFO",
+      "ax": "0",
+      "ay": "0",
+      "az": "1000",
+      "adc": "1000",
+      "metric": "0"
+    },
+    {
+      "seq": "315",
+      "t": "483056",
+      "type": "BASELINE_READY",
+      "mode": "CONTROL",
+      "severity": "INFO",
+      "ax": "0",
+      "ay": "0",
+      "az": "1000",
+      "adc": "1000",
+      "metric": "1000"
+    },
+    {
+      "seq": "325",
+      "t": "499528",
+      "type": "BASELINE_PENDING",
+      "mode": "SERVICE",
+      "severity": "INFO",
+      "ax": "0",
+      "ay": "0",
+      "az": "1000",
+      "adc": "1000",
+      "metric": "0"
+    },
+    {
+      "seq": "326",
+      "t": "501045",
+      "type": "BASELINE_PENDING",
+      "mode": "SERVICE",
+      "severity": "INFO",
+      "ax": "0",
+      "ay": "0",
+      "az": "1000",
+      "adc": "1000",
+      "metric": "0"
+    },
+    {
+      "seq": "328",
+      "t": "503056",
+      "type": "BASELINE_READY",
+      "mode": "CONTROL",
+      "severity": "INFO",
+      "ax": "0",
+      "ay": "0",
+      "az": "1000",
+      "adc": "1000",
+      "metric": "1000"
+    },
+    {
+      "seq": "338",
+      "t": "519520",
+      "type": "BASELINE_PENDING",
+      "mode": "SERVICE",
+      "severity": "INFO",
+      "ax": "0",
+      "ay": "0",
+      "az": "1000",
+      "adc": "1000",
+      "metric": "0"
+    },
+    {
+      "seq": "339",
+      "t": "521045",
+      "type": "BASELINE_PENDING",
+      "mode": "SERVICE",
+      "severity": "INFO",
+      "ax": "0",
+      "ay": "0",
+      "az": "1000",
+      "adc": "1000",
+      "metric": "0"
+    },
+    {
+      "seq": "341",
+      "t": "523056",
+      "type": "BASELINE_READY",
+      "mode": "CONTROL",
+      "severity": "INFO",
+      "ax": "0",
+      "ay": "0",
+      "az": "1000",
+      "adc": "1000",
+      "metric": "1000"
+    },
+    {
+      "seq": "351",
+      "t": "539529",
+      "type": "BASELINE_PENDING",
+      "mode": "SERVICE",
+      "severity": "INFO",
+      "ax": "0",
+      "ay": "0",
+      "az": "1000",
+      "adc": "1000",
+      "metric": "0"
+    },
+    {
+      "seq": "352",
+      "t": "541045",
+      "type": "BASELINE_PENDING",
+      "mode": "SERVICE",
+      "severity": "INFO",
+      "ax": "0",
+      "ay": "0",
+      "az": "1000",
+      "adc": "1000",
+      "metric": "0"
+    },
+    {
+      "seq": "354",
+      "t": "543076",
+      "type": "BASELINE_READY",
+      "mode": "CONTROL",
+      "severity": "INFO",
+      "ax": "0",
+      "ay": "0",
+      "az": "1000",
+      "adc": "1000",
+      "metric": "1000"
+    },
+    {
+      "seq": "364",
+      "t": "559530",
+      "type": "BASELINE_PENDING",
+      "mode": "SERVICE",
+      "severity": "INFO",
+      "ax": "0",
+      "ay": "0",
+      "az": "1000",
+      "adc": "1000",
+      "metric": "0"
+    },
+    {
+      "seq": "365",
+      "t": "561045",
+      "type": "BASELINE_PENDING",
+      "mode": "SERVICE",
+      "severity": "INFO",
+      "ax": "0",
+      "ay": "0",
+      "az": "1000",
+      "adc": "1000",
+      "metric": "0"
+    },
+    {
+      "seq": "367",
+      "t": "563060",
+      "type": "BASELINE_READY",
+      "mode": "CONTROL",
+      "severity": "INFO",
+      "ax": "0",
+      "ay": "0",
+      "az": "1000",
+      "adc": "1000",
+      "metric": "1000"
+    },
+    {
+      "seq": "377",
+      "t": "579514",
+      "type": "BASELINE_PENDING",
+      "mode": "SERVICE",
+      "severity": "INFO",
+      "ax": "0",
+      "ay": "0",
+      "az": "1000",
+      "adc": "1000",
+      "metric": "0"
+    },
+    {
+      "seq": "378",
+      "t": "581045",
+      "type": "BASELINE_PENDING",
+      "mode": "SERVICE",
+      "severity": "INFO",
+      "ax": "0",
+      "ay": "0",
+      "az": "1000",
+      "adc": "1000",
+      "metric": "0"
+    },
+    {
+      "seq": "380",
+      "t": "583056",
+      "type": "BASELINE_READY",
+      "mode": "CONTROL",
+      "severity": "INFO",
+      "ax": "0",
+      "ay": "0",
+      "az": "1000",
+      "adc": "1000",
+      "metric": "1000"
+    },
+    {
+      "seq": "390",
+      "t": "599531",
+      "type": "BASELINE_PENDING",
+      "mode": "SERVICE",
+      "severity": "INFO",
+      "ax": "0",
+      "ay": "0",
+      "az": "1000",
+      "adc": "1000",
+      "metric": "0"
+    },
+    {
+      "seq": "391",
+      "t": "601045",
+      "type": "BASELINE_PENDING",
+      "mode": "SERVICE",
+      "severity": "INFO",
+      "ax": "0",
+      "ay": "0",
+      "az": "1000",
+      "adc": "1000",
+      "metric": "0"
+    },
+    {
+      "seq": "392",
+      "t": "603056",
+      "type": "BASELINE_READY",
+      "mode": "SERVICE",
+      "severity": "INFO",
+      "ax": "0",
+      "ay": "0",
+      "az": "1000",
+      "adc": "1000",
+      "metric": "1000"
+    }
+  ],
+  "exports": [
+    {
+      "start_ns": 620033139225,
+      "end_ns": 621306795606,
+      "slots": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63
+      ],
+      "ok": true,
+      "complete": true,
+      "duration_ms": 1273.656381,
+      "pir_stimuli_during": [],
+      "event_lines_during": 0
+    }
+  ],
+  "export_duration_ms": {
+    "n": 1,
+    "min_ms": 1273.656381,
+    "avg_ms": 1273.656381,
+    "max_ms": 1273.656381
+  },
+  "commit_latency_ms": {
+    "n": 64,
+    "min_ms": 8,
+    "avg_ms": 13.203125,
+    "max_ms": 30,
+    "p99_ms": 30
+  },
+  "audit_failure_observations": [
+    {
+      "gen": "65",
+      "committed": "64",
+      "near": "61",
+      "shock": "60",
+      "moved": "60",
+      "light": "61",
+      "errors": "1",
+      "service_changes": "60",
+      "busy": "1",
+      "dirty": "1",
+      "failed": "1",
+      "invalid": "0",
+      "coalesced": "237"
+    },
+    {
+      "gen": "65",
+      "committed": "64",
+      "near": "61",
+      "shock": "60",
+      "moved": "60",
+      "light": "61",
+      "errors": "1",
+      "service_changes": "60",
+      "busy": "1",
+      "dirty": "1",
+      "failed": "1",
+      "invalid": "0",
+      "coalesced": "237"
+    }
+  ],
+  "RXDIAG": [
+    {
+      "bytes": "1130",
+      "errors": "0",
+      "drop": "0",
+      "armfail": "0",
+      "retry": "0",
+      "pending": "0",
+      "recorded": "0",
+      "first": "0",
+      "state": "0",
+      "err": "0",
+      "dispatch": "0",
+      "line": "tasks",
+      "ore": "0"
+    },
+    {
+      "bytes": "1183",
+      "errors": "0",
+      "drop": "0",
+      "armfail": "0",
+      "retry": "0",
+      "pending": "0",
+      "recorded": "0",
+      "first": "0",
+      "state": "0",
+      "err": "0",
+      "dispatch": "2",
+      "line": "audit",
+      "ore": "0"
+    }
+  ],
+  "HEALTH": [
+    {
+      "t": "60034",
+      "loop_n": "866711",
+      "loop_min_us": "0",
+      "loop_avg_us": "69",
+      "loop_max_us": "20000",
+      "cmd_n": "11",
+      "cmd_max_us": "1000",
+      "event_age_ms": "21",
+      "queue_drop": "0"
+    },
+    {
+      "t": "120027",
+      "loop_n": "1733547",
+      "loop_min_us": "0",
+      "loop_avg_us": "69",
+      "loop_max_us": "20000",
+      "cmd_n": "22",
+      "cmd_max_us": "1000",
+      "event_age_ms": "21",
+      "queue_drop": "0"
+    },
+    {
+      "t": "180019",
+      "loop_n": "2601667",
+      "loop_min_us": "0",
+      "loop_avg_us": "69",
+      "loop_max_us": "20000",
+      "cmd_n": "33",
+      "cmd_max_us": "3000",
+      "event_age_ms": "21",
+      "queue_drop": "0"
+    },
+    {
+      "t": "240012",
+      "loop_n": "3469836",
+      "loop_min_us": "0",
+      "loop_avg_us": "69",
+      "loop_max_us": "20000",
+      "cmd_n": "44",
+      "cmd_max_us": "3000",
+      "event_age_ms": "21",
+      "queue_drop": "0"
+    },
+    {
+      "t": "300023",
+      "loop_n": "4338242",
+      "loop_min_us": "0",
+      "loop_avg_us": "69",
+      "loop_max_us": "20000",
+      "cmd_n": "55",
+      "cmd_max_us": "3000",
+      "event_age_ms": "21",
+      "queue_drop": "0"
+    },
+    {
+      "t": "360034",
+      "loop_n": "5206597",
+      "loop_min_us": "0",
+      "loop_avg_us": "69",
+      "loop_max_us": "20000",
+      "cmd_n": "66",
+      "cmd_max_us": "3000",
+      "event_age_ms": "21",
+      "queue_drop": "0"
+    },
+    {
+      "t": "420027",
+      "loop_n": "6074652",
+      "loop_min_us": "0",
+      "loop_avg_us": "69",
+      "loop_max_us": "20000",
+      "cmd_n": "77",
+      "cmd_max_us": "3000",
+      "event_age_ms": "21",
+      "queue_drop": "0"
+    },
+    {
+      "t": "480045",
+      "loop_n": "6943245",
+      "loop_min_us": "0",
+      "loop_avg_us": "69",
+      "loop_max_us": "20000",
+      "cmd_n": "88",
+      "cmd_max_us": "3000",
+      "event_age_ms": "21",
+      "queue_drop": "0"
+    },
+    {
+      "t": "540046",
+      "loop_n": "7811579",
+      "loop_min_us": "0",
+      "loop_avg_us": "69",
+      "loop_max_us": "20000",
+      "cmd_n": "99",
+      "cmd_max_us": "3000",
+      "event_age_ms": "21",
+      "queue_drop": "0"
+    },
+    {
+      "t": "600040",
+      "loop_n": "8679794",
+      "loop_min_us": "0",
+      "loop_avg_us": "69",
+      "loop_max_us": "20000",
+      "cmd_n": "110",
+      "cmd_max_us": "3000",
+      "event_age_ms": "21",
+      "queue_drop": "0"
+    },
+    {
+      "t": "607040",
+      "loop_n": "8781137",
+      "loop_min_us": "0",
+      "loop_avg_us": "69",
+      "loop_max_us": "20000",
+      "cmd_n": "112",
+      "cmd_max_us": "3000",
+      "event_age_ms": "21",
+      "queue_drop": "0"
+    },
+    {
+      "t": "616031",
+      "loop_n": "8918529",
+      "loop_min_us": "0",
+      "loop_avg_us": "69",
+      "loop_max_us": "20000",
+      "cmd_n": "114",
+      "cmd_max_us": "3000",
+      "event_age_ms": "21",
+      "queue_drop": "0"
+    },
+    {
+      "t": "625857",
+      "loop_n": "9054224",
+      "loop_min_us": "0",
+      "loop_avg_us": "69",
+      "loop_max_us": "20000",
+      "cmd_n": "119",
+      "cmd_max_us": "3000",
+      "event_age_ms": "21",
+      "queue_drop": "0"
+    }
+  ],
+  "limitations": "1ms timestamps; native full UART line is output response. Synthetic FR schedule limits are in FR.result.json. Flash readback failure remains a failed persistent-journal requirement.",
+  "SDA_clamp": {
+    "configured_ms": [
+      610000,
+      614000
+    ],
+    "samples": [
+      {
+        "t": "609000",
+        "ax": "0",
+        "ay": "0",
+        "az": "1000",
+        "adc": "1000",
+        "pir": "0",
+        "imu": "OK",
+        "ready": "1",
+        "base_adc": "1000",
+        "mode": "SERVICE"
+      },
+      {
+        "t": "609500",
+        "ax": "0",
+        "ay": "0",
+        "az": "1000",
+        "adc": "1000",
+        "pir": "0",
+        "imu": "OK",
+        "ready": "1",
+        "base_adc": "1000",
+        "mode": "SERVICE"
+      },
+      {
+        "t": "610000",
+        "ax": "0",
+        "ay": "0",
+        "az": "1000",
+        "adc": "1000",
+        "pir": "0",
+        "imu": "OK",
+        "ready": "1",
+        "base_adc": "1000",
+        "mode": "SERVICE"
+      },
+      {
+        "t": "610500",
+        "ax": "0",
+        "ay": "0",
+        "az": "1000",
+        "adc": "4000",
+        "pir": "1",
+        "imu": "TIMEOUT",
+        "ready": "1",
+        "base_adc": "1000",
+        "mode": "SERVICE"
+      },
+      {
+        "t": "611000",
+        "ax": "0",
+        "ay": "0",
+        "az": "1000",
+        "adc": "4000",
+        "pir": "1",
+        "imu": "TIMEOUT",
+        "ready": "1",
+        "base_adc": "1000",
+        "mode": "SERVICE"
+      },
+      {
+        "t": "611500",
+        "ax": "0",
+        "ay": "0",
+        "az": "1000",
+        "adc": "4000",
+        "pir": "1",
+        "imu": "TIMEOUT",
+        "ready": "1",
+        "base_adc": "1000",
+        "mode": "SERVICE"
+      },
+      {
+        "t": "612000",
+        "ax": "0",
+        "ay": "0",
+        "az": "1000",
+        "adc": "4000",
+        "pir": "1",
+        "imu": "TIMEOUT",
+        "ready": "1",
+        "base_adc": "1000",
+        "mode": "SERVICE"
+      },
+      {
+        "t": "612500",
+        "ax": "0",
+        "ay": "0",
+        "az": "1000",
+        "adc": "4000",
+        "pir": "1",
+        "imu": "TIMEOUT",
+        "ready": "1",
+        "base_adc": "1000",
+        "mode": "SERVICE"
+      },
+      {
+        "t": "613000",
+        "ax": "0",
+        "ay": "0",
+        "az": "1000",
+        "adc": "4000",
+        "pir": "1",
+        "imu": "TIMEOUT",
+        "ready": "1",
+        "base_adc": "1000",
+        "mode": "SERVICE"
+      },
+      {
+        "t": "613500",
+        "ax": "0",
+        "ay": "0",
+        "az": "1000",
+        "adc": "4000",
+        "pir": "1",
+        "imu": "TIMEOUT",
+        "ready": "1",
+        "base_adc": "1000",
+        "mode": "SERVICE"
+      },
+      {
+        "t": "614000",
+        "ax": "0",
+        "ay": "0",
+        "az": "1000",
+        "adc": "4000",
+        "pir": "1",
+        "imu": "TIMEOUT",
+        "ready": "1",
+        "base_adc": "1000",
+        "mode": "SERVICE"
+      },
+      {
+        "t": "614500",
+        "ax": "0",
+        "ay": "0",
+        "az": "1000",
+        "adc": "1000",
+        "pir": "0",
+        "imu": "OK",
+        "ready": "1",
+        "base_adc": "1000",
+        "mode": "SERVICE"
+      },
+      {
+        "t": "615000",
+        "ax": "0",
+        "ay": "0",
+        "az": "1000",
+        "adc": "1000",
+        "pir": "0",
+        "imu": "OK",
+        "ready": "1",
+        "base_adc": "1000",
+        "mode": "SERVICE"
+      },
+      {
+        "t": "615500",
+        "ax": "0",
+        "ay": "0",
+        "az": "1000",
+        "adc": "1000",
+        "pir": "0",
+        "imu": "OK",
+        "ready": "1",
+        "base_adc": "1000",
+        "mode": "SERVICE"
+      },
+      {
+        "t": "616000",
+        "ax": "0",
+        "ay": "0",
+        "az": "1000",
+        "adc": "1000",
+        "pir": "0",
+        "imu": "OK",
+        "ready": "1",
+        "base_adc": "1000",
+        "mode": "SERVICE"
+      }
+    ],
+    "events": [
+      {
+        "seq": "394",
+        "t": "610020",
+        "type": "USER_NEAR",
+        "mode": "SERVICE",
+        "severity": "INFO",
+        "ax": "0",
+        "ay": "0",
+        "az": "1000",
+        "adc": "1000",
+        "metric": "0"
+      },
+      {
+        "seq": "395",
+        "t": "610020",
+        "type": "SENSOR_ERROR",
+        "mode": "SERVICE",
+        "severity": "ERROR",
+        "ax": "0",
+        "ay": "0",
+        "az": "1000",
+        "adc": "1000",
+        "metric": "2"
+      },
+      {
+        "seq": "396",
+        "t": "610340",
+        "type": "LIGHT_CHANGED",
+        "mode": "SERVICE",
+        "severity": "INFO",
+        "ax": "0",
+        "ay": "0",
+        "az": "1000",
+        "adc": "4000",
+        "metric": "3000"
+      },
+      {
+        "seq": "397",
+        "t": "614025",
+        "type": "SENSOR_RECOVERED",
+        "mode": "SERVICE",
+        "severity": "INFO",
+        "ax": "0",
+        "ay": "0",
+        "az": "1000",
+        "adc": "4000",
+        "metric": "0"
+      }
+    ]
+  }
+}

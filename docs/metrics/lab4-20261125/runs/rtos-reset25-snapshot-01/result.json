@@ -1,0 +1,52 @@
+{
+  "state": "incomplete",
+  "valid": false,
+  "scenario": "reset",
+  "identity": {
+    "name": "rtos-P825-reset-snapshot",
+    "scenario": "reset",
+    "rtos": true,
+    "created_utc": "2026-11-24T22:01:33.237336+00:00",
+    "sha256": {
+      "diagram.json": "580a438d19af26dbea35eae26b57ee19b8296da5ab24578e6b06557b6d616381",
+      "firmware.elf": "8dadadbfd5404180b5669ceb791800b136b16ed417cb67d7bd764c81d5a5d50a",
+      "firmware.hex": "7e7ecc440c8e121b581fb29af1c7c2ae104e9ee780471a485fbc60add6391e71",
+      "wokwi.toml": "bb6ec85d75d422bc1d84b0726953fe3fe3ed45ff9e290e101ff6b17d1fd750f9",
+      "chips/pirfixture.chip.wasm": "06f8ebc42bb962d42a0a7a789afde0fb3492742ab28727c8f7078cf2968d3058",
+      "chips/pirfixture.chip.c": "c83cad41e3dea79d7d6263a3a51bfcc175cde1b7c36d4929e260549fc881f63a",
+      "chips/pirfixture.chip.json": "618ca4e61bbbd32da6757cc6e34a47de2d48a9c921ee9a6a174fd45fdfbcf3a4",
+      ".vscode/settings.json": "e0ebb0fd046633b54d09769134525ef002f6fc18e544699b47059b560c14443a"
+    },
+    "analyzer_method": "singleprimary; newunrunconfig; secondaryexportlimit reusedfromENV15Nov",
+    "derived_from": "rtos-ore24-reset",
+    "instrumentation": "SeparateOREcounteraddedidenticallybothversions; originalinterfacesprefixpreserved; newELFidentitiesrequireownchecks",
+    "comparison_day": "2026-11-25",
+    "comparison_timezone": "Europe/Kyiv",
+    "candidate": "P7H1UART1tickpoll andP8RXNEIRQ, pendingrequiredloadchecks; notfrozen",
+    "diagnostic": "One read-only snapshot after UART silence following SYSRESETREQ; no post-attach timing claim",
+    "source_stand": "rtos-P825-reset-snapshot",
+    "copied_for_run": "rtos-reset25-snapshot-01"
+  },
+  "started_utc": "2026-11-25T00:20:34.386314+00:00",
+  "collector_sha256": "8131f3a5d8f4f5cca62db3be8ab77e878bfe1f07f32a332e2395d7f04343656c",
+  "scenario_sha256": "cf5ab420abd7439abb17299f50567a9e603a1ba389bed52015ca9f1452a73506",
+  "reason": "No UART progress for30hostseconds",
+  "prior_segments": [],
+  "large_sample_gap_failures": [],
+  "bounded_sample_continuity": true,
+  "first_mcu_ms": 500,
+  "last_mcu_ms": 15500,
+  "elapsed_mcu_ms": 15000,
+  "samples": 31,
+  "boots": 1,
+  "max_sample_gap_ms": 500,
+  "sent_actions": 6,
+  "finished_utc": "2026-11-25T00:21:22.868269+00:00",
+  "scope": "simulator UART; native VCD and FR analysis remain separate",
+  "uart.raw_sha256": "3f735739f386d6b25f80c17126e4c36d7e8afdc581a74900c2359fcd4f958612",
+  "events.jsonl_sha256": "bd918bb7ad02509108fb944b03a95948f00578563c81a5c182f7891ad6b7faa5",
+  "native_vcd": {
+    "sha256": "3c4a96569117e6862c4c4f5519a15ee4a68d899a6d0d1b261e365a4f423dc6b8",
+    "bytes": 501148
+  }
+}

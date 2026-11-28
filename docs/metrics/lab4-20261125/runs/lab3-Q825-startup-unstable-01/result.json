@@ -1,0 +1,51 @@
+{
+  "state": "captured_pending_native_vcd",
+  "valid": true,
+  "scenario": "startup-unstable",
+  "identity": {
+    "name": "lab3-Q825-startup-unstable",
+    "scenario": "startup-unstable",
+    "rtos": false,
+    "created_utc": "2026-11-24T22:01:33.210177+00:00",
+    "sha256": {
+      "diagram.json": "b3320a039829afe445642c2879e08e738c42f10440b7b32ef69727327a96b404",
+      "firmware.elf": "f590fce01599ede617ef5132aa32283ace665a380d6b937c8135ce19d3eff636",
+      "firmware.hex": "c1baf73c85e6c7d3720fb77d90125a5f478987a5cb59fee7263ad936d8c963b8",
+      "wokwi.toml": "02fca82977fa088a7417431ff4a73eaef1ed1d0cef68d8bde50ef52b364826df",
+      "chips/kginputs.chip.wasm": "2146a88bfc7b508b7d25f7176e989d5c5c94c049894b45611b32223560d4456b",
+      "chips/kginputs.chip.c": "47bd6be80cd2bd1ceca092991541495bb9978dc3c4a7d97bfaf845a618a20ef2",
+      "chips/kginputs.chip.json": "d6172ba95a98085a0544458e8e34ac18309cc8848bde3659d07ceed3bf2ae9c7",
+      ".vscode/settings.json": "8cf7d5968a4c42d756f24e2adb43d228e603b7634161444f045d99756385f067"
+    },
+    "analyzer_method": "singleprimary; newunrunconfig; secondaryexportlimit reusedfromENV15Nov",
+    "stimulus": "±45deg unitgravity every100ms until3000ms, thenrest1g",
+    "derived_from": "lab3-P825-startup-unstable",
+    "instrumentation": "SeparateOREcounteraddedidenticallybothversions; originalinterfacesprefixpreserved; newELFidentitiesrequireownchecks",
+    "comparison_day": "2026-11-25",
+    "comparison_timezone": "Europe/Kyiv",
+    "candidate": "Q1baselineRXNEIRQ; currentpairedshortsrequired; notfrozen",
+    "source_stand": "lab3-Q825-startup-unstable",
+    "copied_for_run": "lab3-Q825-startup-unstable-01"
+  },
+  "started_utc": "2026-11-25T00:04:28.554763+00:00",
+  "collector_sha256": "2a6240b514f13fb8d7f24acfc9e335cdc0800f4a4a72e5ee83add8b621ca1334",
+  "scenario_sha256": "ce606958379de1fe321585394e340b488b823ae48bae88cc223cd526e8074a0c",
+  "prior_segments": [],
+  "large_sample_gap_failures": [],
+  "bounded_sample_continuity": true,
+  "first_mcu_ms": 500,
+  "last_mcu_ms": 25500,
+  "elapsed_mcu_ms": 25000,
+  "samples": 51,
+  "boots": 1,
+  "max_sample_gap_ms": 500,
+  "sent_actions": 3,
+  "finished_utc": "2026-11-25T00:04:56.350048+00:00",
+  "scope": "simulator UART; native VCD and FR analysis remain separate",
+  "uart.raw_sha256": "61e45cd35f967737fa4b72b5549993587d77315d6b11502a9694680f09f4ca0d",
+  "events.jsonl_sha256": "1b1a0ff46fc3c50838c6f2397f3a63fdcfa00f981e5b5c57d79d7671a21f31fb",
+  "native_vcd": {
+    "sha256": "5391da7b2b139edbcb085b600020ed74fc87e7683e01b843ee0547554eb006f0",
+    "bytes": 5717300
+  }
+}

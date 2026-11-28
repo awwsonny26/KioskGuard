@@ -1,0 +1,21 @@
+{
+  "utc": "2026-11-24T16:42:43.702259+00:00",
+  "source_stand": "os-stack160-off",
+  "collector_state": "incomplete",
+  "collector_valid": false,
+  "MCUms": 0,
+  "UART_crosscheck": {
+    "raw_lines": 2,
+    "native_decoded_lines": 2,
+    "missing_raw_lines_in_vcd": [],
+    "missing_count": 0
+  },
+  "ELF_SHA256": "6fe4880319513d87064f84d565eafb5f930e3a0f9043f7e30f89a78fc517d7df",
+  "VCD_SHA256": "9aa576bfc5773f22f049f3cc9a703df41f2f2fede9dff4384b3199c88ec2daad",
+  "ownedStop_export_verified": true,
+  "OS_verified": null,
+  "records": [
+    "STACK begin words=160 check=0"
+  ],
+  "done": null
+}

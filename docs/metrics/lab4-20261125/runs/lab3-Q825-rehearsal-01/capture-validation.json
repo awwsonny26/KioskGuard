@@ -1,0 +1,18 @@
+{
+  "utc": "2026-11-25T00:33:01.124343+00:00",
+  "source_stand": "lab3-Q825-rehearsal",
+  "collector_state": "captured_pending_native_vcd",
+  "collector_valid": true,
+  "MCUms": 250328,
+  "UART_crosscheck": {
+    "raw_lines": 877,
+    "native_decoded_lines": 879,
+    "missing_raw_lines_in_vcd": [],
+    "missing_count": 0,
+    "exact_line_missing_count": 0,
+    "initial_RFC_suffix": null
+  },
+  "ELF_SHA256": "f590fce01599ede617ef5132aa32283ace665a380d6b937c8135ce19d3eff636",
+  "VCD_SHA256": "c839291f07efe27bdc1c8127ee93d3736572784c78d201b936c0aee0e53dac11",
+  "ownedStop_export_verified": true
+}

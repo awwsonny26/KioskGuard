@@ -1,0 +1,18 @@
+{
+  "utc": "2026-11-25T00:28:04.864148+00:00",
+  "source_stand": "rtos-P825-powercut-32",
+  "collector_state": "captured_pending_native_vcd",
+  "collector_valid": true,
+  "MCUms": 30323,
+  "UART_crosscheck": {
+    "raw_lines": 209,
+    "native_decoded_lines": 211,
+    "missing_raw_lines_in_vcd": [],
+    "missing_count": 0,
+    "exact_line_missing_count": 0,
+    "initial_RFC_suffix": null
+  },
+  "ELF_SHA256": "8dadadbfd5404180b5669ceb791800b136b16ed417cb67d7bd764c81d5a5d50a",
+  "VCD_SHA256": "c8a5b5ec6ed89bb5eebdda888113767df1b079a60a2819f2a87f3d74df8ab326",
+  "ownedStop_export_verified": true
+}

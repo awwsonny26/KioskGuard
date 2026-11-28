@@ -1,0 +1,766 @@
+{
+  "ELF_SHA256": "e955c7e2372e5c2ca4b8cb7a023c6167fcd6982ababbe4bb62d93d39481921ee",
+  "VCD_SHA256": "b547e13298c6f9a47a2b869ca72d01f0f2b8cd2cde2f70fcd73ed1b1f0a41536",
+  "raw_SHA256": "fcde56378d4773dc1eb985b21006bfd98340b6d4c2e639a1e75abb6f180d8adf",
+  "window_ns": [
+    512040250,
+    455644895625
+  ],
+  "rows": [
+    {
+      "rise_ns": 3742028275,
+      "fall_ns": 8742028275,
+      "markers": 0,
+      "events": 1,
+      "policy_us": null,
+      "uart_complete_us": 39943.431,
+      "export_start_ns": 3555368100,
+      "export_end_ns": 4850856356,
+      "in_export": true,
+      "deadline_met": true
+    },
+    {
+      "rise_ns": 12491167600,
+      "fall_ns": 17491167600,
+      "markers": 0,
+      "events": 1,
+      "policy_us": null,
+      "uart_complete_us": 30731.006,
+      "export_start_ns": 12394779425,
+      "export_end_ns": 13690673181,
+      "in_export": true,
+      "deadline_met": true
+    },
+    {
+      "rise_ns": 20821312225,
+      "fall_ns": 25821312225,
+      "markers": 0,
+      "events": 1,
+      "policy_us": null,
+      "uart_complete_us": 32994.131,
+      "export_start_ns": 20747254150,
+      "export_end_ns": 22050498006,
+      "in_export": true,
+      "deadline_met": true
+    },
+    {
+      "rise_ns": 29183802825,
+      "fall_ns": 34183802825,
+      "markers": 0,
+      "events": 1,
+      "policy_us": null,
+      "uart_complete_us": 30241.981,
+      "export_start_ns": 29106587775,
+      "export_end_ns": 30410439981,
+      "in_export": true,
+      "deadline_met": true
+    },
+    {
+      "rise_ns": 38128163200,
+      "fall_ns": 43128163200,
+      "markers": 0,
+      "events": 1,
+      "policy_us": null,
+      "uart_complete_us": 33273.306,
+      "export_start_ns": 37986197025,
+      "export_end_ns": 39290139856,
+      "in_export": true,
+      "deadline_met": true
+    },
+    {
+      "rise_ns": 46510906875,
+      "fall_ns": 51510906875,
+      "markers": 0,
+      "events": 1,
+      "policy_us": null,
+      "uart_complete_us": 22770.331,
+      "export_start_ns": 46346720825,
+      "export_end_ns": 47649964681,
+      "in_export": true,
+      "deadline_met": true
+    },
+    {
+      "rise_ns": 54873304525,
+      "fall_ns": 59873304525,
+      "markers": 0,
+      "events": 1,
+      "policy_us": null,
+      "uart_complete_us": 20208.281,
+      "export_start_ns": 54706261425,
+      "export_end_ns": 56009906656,
+      "in_export": true,
+      "deadline_met": true
+    },
+    {
+      "rise_ns": 63204326825,
+      "fall_ns": 68204326825,
+      "markers": 0,
+      "events": 1,
+      "policy_us": null,
+      "uart_complete_us": 29018.506,
+      "export_start_ns": 63065880750,
+      "export_end_ns": 64369619856,
+      "in_export": true,
+      "deadline_met": true
+    },
+    {
+      "rise_ns": 72123693600,
+      "fall_ns": 77123693600,
+      "markers": 0,
+      "events": 1,
+      "policy_us": null,
+      "uart_complete_us": 37038.231,
+      "export_start_ns": 71925620425,
+      "export_end_ns": 73229446006,
+      "in_export": true,
+      "deadline_met": true
+    },
+    {
+      "rise_ns": 80304230675,
+      "fall_ns": 85304230675,
+      "markers": 0,
+      "events": 1,
+      "policy_us": null,
+      "uart_complete_us": 36332.081,
+      "export_start_ns": 80273250500,
+      "export_end_ns": 81569261531,
+      "in_export": true,
+      "deadline_met": true
+    },
+    {
+      "rise_ns": 88777009325,
+      "fall_ns": 93777009325,
+      "markers": 0,
+      "events": 1,
+      "policy_us": null,
+      "uart_complete_us": 15777.206,
+      "export_start_ns": 88625348275,
+      "export_end_ns": 89929097831,
+      "in_export": true,
+      "deadline_met": true
+    },
+    {
+      "rise_ns": 97643335725,
+      "fall_ns": 102643335725,
+      "markers": 0,
+      "events": 1,
+      "policy_us": null,
+      "uart_complete_us": 29287.106,
+      "export_start_ns": 97485163675,
+      "export_end_ns": 98788900256,
+      "in_export": true,
+      "deadline_met": true
+    },
+    {
+      "rise_ns": 106018368675,
+      "fall_ns": 111018368675,
+      "markers": 0,
+      "events": 1,
+      "policy_us": null,
+      "uart_complete_us": 21772.156,
+      "export_start_ns": 105844894525,
+      "export_end_ns": 107148175756,
+      "in_export": true,
+      "deadline_met": true
+    },
+    {
+      "rise_ns": 114400010150,
+      "fall_ns": 119400010150,
+      "markers": 0,
+      "events": 1,
+      "policy_us": null,
+      "uart_complete_us": 32376.081,
+      "export_start_ns": 114204815100,
+      "export_end_ns": 115500381306,
+      "in_export": true,
+      "deadline_met": true
+    },
+    {
+      "rise_ns": 122667380025,
+      "fall_ns": 127667380025,
+      "markers": 0,
+      "events": 1,
+      "policy_us": null,
+      "uart_complete_us": 24827.281,
+      "export_start_ns": 122544752850,
+      "export_end_ns": 123840193656,
+      "in_export": true,
+      "deadline_met": true
+    },
+    {
+      "rise_ns": 131578367475,
+      "fall_ns": 136578367475,
+      "markers": 0,
+      "events": 1,
+      "policy_us": null,
+      "uart_complete_us": 33657.456,
+      "export_start_ns": 131384457425,
+      "export_end_ns": 132680023881,
+      "in_export": true,
+      "deadline_met": true
+    },
+    {
+      "rise_ns": 139897340850,
+      "fall_ns": 144897340850,
+      "markers": 0,
+      "events": 1,
+      "policy_us": null,
+      "uart_complete_us": 14505.631,
+      "export_start_ns": 139712431675,
+      "export_end_ns": 141019842981,
+      "in_export": true,
+      "deadline_met": true
+    },
+    {
+      "rise_ns": 148164916975,
+      "fall_ns": 153164916975,
+      "markers": 0,
+      "events": 1,
+      "policy_us": null,
+      "uart_complete_us": 26750.481,
+      "export_start_ns": 148064109925,
+      "export_end_ns": 149359766956,
+      "in_export": true,
+      "deadline_met": true
+    },
+    {
+      "rise_ns": 157061306400,
+      "fall_ns": 162061306400,
+      "markers": 0,
+      "events": 1,
+      "policy_us": null,
+      "uart_complete_us": 30202.381,
+      "export_start_ns": 156923925350,
+      "export_end_ns": 158219484131,
+      "in_export": true,
+      "deadline_met": true
+    },
+    {
+      "rise_ns": 165372477400,
+      "fall_ns": 170372477400,
+      "markers": 0,
+      "events": 1,
+      "policy_us": null,
+      "uart_complete_us": 18948.556,
+      "export_start_ns": 165263752350,
+      "export_end_ns": 166559408606,
+      "in_export": true,
+      "deadline_met": true
+    },
+    {
+      "rise_ns": 173818441850,
+      "fall_ns": 178818441850,
+      "markers": 0,
+      "events": 1,
+      "policy_us": null,
+      "uart_complete_us": 32961.156,
+      "export_start_ns": 173623542675,
+      "export_end_ns": 174919136731,
+      "in_export": true,
+      "deadline_met": true
+    },
+    {
+      "rise_ns": 182629875325,
+      "fall_ns": 187629875325,
+      "markers": 0,
+      "events": 1,
+      "policy_us": null,
+      "uart_complete_us": 21306.281,
+      "export_start_ns": 182463393250,
+      "export_end_ns": 183759050281,
+      "in_export": true,
+      "deadline_met": true
+    },
+    {
+      "rise_ns": 190857864775,
+      "fall_ns": 195857864775,
+      "markers": 0,
+      "events": 1,
+      "policy_us": null,
+      "uart_complete_us": 40749.856,
+      "export_start_ns": 190810947600,
+      "export_end_ns": 192098785456,
+      "in_export": true,
+      "deadline_met": true
+    },
+    {
+      "rise_ns": 199242835925,
+      "fall_ns": 204242835925,
+      "markers": 0,
+      "events": 1,
+      "policy_us": null,
+      "uart_complete_us": 35490.331,
+      "export_start_ns": 199130946750,
+      "export_end_ns": 200418605481,
+      "in_export": true,
+      "deadline_met": true
+    },
+    {
+      "rise_ns": 208037027100,
+      "fall_ns": 213037027100,
+      "markers": 0,
+      "events": 1,
+      "policy_us": null,
+      "uart_complete_us": 33523.256,
+      "export_start_ns": 208002654925,
+      "export_end_ns": 209298424381,
+      "in_export": true,
+      "deadline_met": true
+    },
+    {
+      "rise_ns": 216403542675,
+      "fall_ns": 221403542675,
+      "markers": 0,
+      "events": 1,
+      "policy_us": null,
+      "uart_complete_us": 34422.056,
+      "export_start_ns": 216350369500,
+      "export_end_ns": 217638235931,
+      "in_export": true,
+      "deadline_met": true
+    },
+    {
+      "rise_ns": 224855571975,
+      "fall_ns": 229855571975,
+      "markers": 0,
+      "events": 1,
+      "policy_us": null,
+      "uart_complete_us": 14647.656,
+      "export_start_ns": 224682512925,
+      "export_end_ns": 225978079881,
+      "in_export": true,
+      "deadline_met": true
+    },
+    {
+      "rise_ns": 233646101175,
+      "fall_ns": 238646101175,
+      "markers": 0,
+      "events": 1,
+      "policy_us": null,
+      "uart_complete_us": 23931.881,
+      "export_start_ns": 233522543000,
+      "export_end_ns": 234817888356,
+      "in_export": true,
+      "deadline_met": true
+    },
+    {
+      "rise_ns": 242010000675,
+      "fall_ns": 247010000675,
+      "markers": 0,
+      "events": 1,
+      "policy_us": null,
+      "uart_complete_us": 19867.406,
+      "export_start_ns": 241862125500,
+      "export_end_ns": 243157812781,
+      "in_export": true,
+      "deadline_met": true
+    },
+    {
+      "rise_ns": 250400075825,
+      "fall_ns": 255400075825,
+      "markers": 0,
+      "events": 1,
+      "policy_us": null,
+      "uart_complete_us": 29608.556,
+      "export_start_ns": 250201981750,
+      "export_end_ns": 251497541306,
+      "in_export": true,
+      "deadline_met": true
+    },
+    {
+      "rise_ns": 258587053525,
+      "fall_ns": 263587053525,
+      "markers": 0,
+      "events": 1,
+      "policy_us": null,
+      "uart_complete_us": 30044.956,
+      "export_start_ns": 258549536350,
+      "export_end_ns": 259837356006,
+      "in_export": true,
+      "deadline_met": true
+    },
+    {
+      "rise_ns": 267512630150,
+      "fall_ns": 272512630150,
+      "markers": 0,
+      "events": 1,
+      "policy_us": null,
+      "uart_complete_us": 16695.981,
+      "export_start_ns": 267381624100,
+      "export_end_ns": 268677187806,
+      "in_export": true,
+      "deadline_met": true
+    },
+    {
+      "rise_ns": 275818089425,
+      "fall_ns": 280818089425,
+      "markers": 0,
+      "events": 1,
+      "policy_us": null,
+      "uart_complete_us": 31172.306,
+      "export_start_ns": 275761243250,
+      "export_end_ns": 277057152731,
+      "in_export": true,
+      "deadline_met": true
+    },
+    {
+      "rise_ns": 284284954025,
+      "fall_ns": 289284954025,
+      "markers": 0,
+      "events": 1,
+      "policy_us": null,
+      "uart_complete_us": 31613.506,
+      "export_start_ns": 284109003850,
+      "export_end_ns": 285396841956,
+      "in_export": true,
+      "deadline_met": true
+    },
+    {
+      "rise_ns": 293002240275,
+      "fall_ns": 298002240275,
+      "markers": 0,
+      "events": 1,
+      "policy_us": null,
+      "uart_complete_us": 34146.281,
+      "export_start_ns": 292928820100,
+      "export_end_ns": 294216650856,
+      "in_export": true,
+      "deadline_met": true
+    },
+    {
+      "rise_ns": 301312486925,
+      "fall_ns": 306312486925,
+      "markers": 0,
+      "events": 1,
+      "policy_us": null,
+      "uart_complete_us": 23728.706,
+      "export_start_ns": 301248646750,
+      "export_end_ns": 302536467431,
+      "in_export": true,
+      "deadline_met": true
+    },
+    {
+      "rise_ns": 309650737100,
+      "fall_ns": 314650737100,
+      "markers": 0,
+      "events": 1,
+      "policy_us": null,
+      "uart_complete_us": 17728.656,
+      "export_start_ns": 309581846150,
+      "export_end_ns": 310896308456,
+      "in_export": true,
+      "deadline_met": true
+    },
+    {
+      "rise_ns": 318522076550,
+      "fall_ns": 323522076550,
+      "markers": 0,
+      "events": 1,
+      "policy_us": null,
+      "uart_complete_us": 26285.081,
+      "export_start_ns": 318440669600,
+      "export_end_ns": 319736119381,
+      "in_export": true,
+      "deadline_met": true
+    },
+    {
+      "rise_ns": 326852068600,
+      "fall_ns": 331852068600,
+      "markers": 0,
+      "events": 1,
+      "policy_us": null,
+      "uart_complete_us": 23617.081,
+      "export_start_ns": 326788229425,
+      "export_end_ns": 328075963181,
+      "in_export": true,
+      "deadline_met": true
+    },
+    {
+      "rise_ns": 335268381100,
+      "fall_ns": 340268381100,
+      "markers": 0,
+      "events": 1,
+      "policy_us": null,
+      "uart_complete_us": 19539.906,
+      "export_start_ns": 335140323925,
+      "export_end_ns": 336435761181,
+      "in_export": true,
+      "deadline_met": true
+    },
+    {
+      "rise_ns": 344175556775,
+      "fall_ns": 349175556775,
+      "markers": 0,
+      "events": 1,
+      "policy_us": null,
+      "uart_complete_us": 32196.431,
+      "export_start_ns": 343999973600,
+      "export_end_ns": 345295589056,
+      "in_export": true,
+      "deadline_met": true
+    },
+    {
+      "rise_ns": 352522908500,
+      "fall_ns": 357522908500,
+      "markers": 0,
+      "events": 1,
+      "policy_us": null,
+      "uart_complete_us": 24740.781,
+      "export_start_ns": 352340324325,
+      "export_end_ns": 353635402856,
+      "in_export": true,
+      "deadline_met": true
+    },
+    {
+      "rise_ns": 360863502350,
+      "fall_ns": 365863502350,
+      "markers": 0,
+      "events": 1,
+      "policy_us": null,
+      "uart_complete_us": 31589.406,
+      "export_start_ns": 360687523175,
+      "export_end_ns": 361975246556,
+      "in_export": true,
+      "deadline_met": true
+    },
+    {
+      "rise_ns": 369705309850,
+      "fall_ns": 374705309850,
+      "markers": 0,
+      "events": 1,
+      "policy_us": null,
+      "uart_complete_us": 29481.456,
+      "export_start_ns": 369507224675,
+      "export_end_ns": 370795062556,
+      "in_export": true,
+      "deadline_met": true
+    },
+    {
+      "rise_ns": 377945668250,
+      "fall_ns": 382945668250,
+      "markers": 0,
+      "events": 1,
+      "policy_us": null,
+      "uart_complete_us": 21395.381,
+      "export_start_ns": 377827231250,
+      "export_end_ns": 379134881131,
+      "in_export": true,
+      "deadline_met": true
+    }
+  ],
+  "event_count": 45,
+  "events_during_export": 45,
+  "deadline_met": 45,
+  "full_wire_latency_us": {
+    "n": 45,
+    "min_us": 14505.631,
+    "avg_us": 27580.88822222222,
+    "max_us": 40749.856,
+    "p99_us": 40749.856
+  },
+  "exports_complete": 45,
+  "stats": {
+    "command": {
+      "name": "command",
+      "n": "44580",
+      "min_us": "17",
+      "avg_us": "21",
+      "max_us": "2785",
+      "jitter_min_ms": "0",
+      "jitter_max_ms": "15",
+      "skipped": "401233",
+      "late": "44580"
+    },
+    "pir": {
+      "name": "pir",
+      "n": "22291",
+      "min_us": "16",
+      "avg_us": "18",
+      "max_us": "74",
+      "jitter_min_ms": "0",
+      "jitter_max_ms": "0",
+      "skipped": "0",
+      "late": "0"
+    },
+    "adc": {
+      "name": "adc",
+      "n": "8917",
+      "min_us": "74",
+      "avg_us": "81",
+      "max_us": "177",
+      "jitter_min_ms": "0",
+      "jitter_max_ms": "0",
+      "skipped": "0",
+      "late": "0"
+    },
+    "imu": {
+      "name": "imu",
+      "n": "21950",
+      "min_us": "145",
+      "avg_us": "1759",
+      "max_us": "5098",
+      "jitter_min_ms": "0",
+      "jitter_max_ms": "0",
+      "skipped": "0",
+      "late": "0"
+    },
+    "policy": {
+      "name": "policy",
+      "n": "44588",
+      "min_us": "44",
+      "avg_us": "263",
+      "max_us": "1127",
+      "jitter_min_ms": "0",
+      "jitter_max_ms": "10",
+      "skipped": "44590",
+      "late": "44587"
+    },
+    "audit": {
+      "name": "audit",
+      "n": "44589",
+      "min_us": "16",
+      "avg_us": "20",
+      "max_us": "4720",
+      "jitter_min_ms": "0",
+      "jitter_max_ms": "16",
+      "skipped": "401313",
+      "late": "44589"
+    },
+    "heartbeat": {
+      "name": "heartbeat",
+      "n": "445",
+      "min_us": "20",
+      "avg_us": "21",
+      "max_us": "38",
+      "jitter_min_ms": "-2",
+      "jitter_max_ms": "0",
+      "skipped": "0",
+      "late": "0"
+    },
+    "output": {
+      "name": "output",
+      "n": "44593",
+      "min_us": "18",
+      "avg_us": "300",
+      "max_us": "4109",
+      "jitter_min_ms": "0",
+      "jitter_max_ms": "15",
+      "skipped": "401359",
+      "late": "44593"
+    }
+  },
+  "independent_raw_coverage": true,
+  "method": "PIR physical GPIO rise to end of complete USER_NEAR UART line; full native UART; export boundaries from slot0..63. Policy-entry latency omitted when its marker is absent.",
+  "scope": "Wokwi MCU/VCD time; task tags include ISR and scheduler, shares overlap with tick widths; no pure useful CPU or isolated PendSV-cycle claim.",
+  "task_tag_share_pct": {
+    "0": 77.1488904565441,
+    "1": 2.5923802765850805,
+    "2": 5.921824425923538,
+    "3": 14.33690484094729
+  },
+  "service_to_sensors_during_export_count": 0,
+  "service_to_sensors_first30": [],
+  "chronology_anchor_ns": 3742028275,
+  "chronology": [
+    {
+      "start_ns": 3735633275,
+      "end_ns": 3740623275,
+      "task_code": 0
+    },
+    {
+      "start_ns": 3740623275,
+      "end_ns": 3743429075,
+      "task_code": 3
+    },
+    {
+      "start_ns": 3743429075,
+      "end_ns": 3743779300,
+      "task_code": 2
+    },
+    {
+      "start_ns": 3743779300,
+      "end_ns": 3744062875,
+      "task_code": 1
+    },
+    {
+      "start_ns": 3744062875,
+      "end_ns": 3750623000,
+      "task_code": 0
+    },
+    {
+      "start_ns": 3750623000,
+      "end_ns": 3750951125,
+      "task_code": 3
+    },
+    {
+      "start_ns": 3750951125,
+      "end_ns": 3755355550,
+      "task_code": 2
+    },
+    {
+      "start_ns": 3755355550,
+      "end_ns": 3755648075,
+      "task_code": 1
+    },
+    {
+      "start_ns": 3755648075,
+      "end_ns": 3760622825,
+      "task_code": 0
+    },
+    {
+      "start_ns": 3760622825,
+      "end_ns": 3763363900,
+      "task_code": 3
+    },
+    {
+      "start_ns": 3763363900,
+      "end_ns": 3763731750,
+      "task_code": 2
+    },
+    {
+      "start_ns": 3763731750,
+      "end_ns": 3763997875,
+      "task_code": 1
+    },
+    {
+      "start_ns": 3763997875,
+      "end_ns": 3770622525,
+      "task_code": 0
+    }
+  ],
+  "kernel_tick": {
+    "width_us": {
+      "n": 45514,
+      "min_us": 56.8,
+      "avg_us": 62.03552313573845,
+      "max_us": 167.825,
+      "p99_us": 74.725
+    },
+    "period_us": {
+      "n": 45513,
+      "min_us": 9944.9,
+      "avg_us": 9999.791667765254,
+      "max_us": 10054.1,
+      "p99_us": 10001.575
+    },
+    "share_pct": 0.6203649696248871
+  },
+  "systick_wrapper": {
+    "width_us": {
+      "n": 455142,
+      "min_us": 3.8,
+      "avg_us": 10.882991626789002,
+      "max_us": 174.975,
+      "p99_us": 79.825
+    },
+    "period_us": {
+      "n": 455141,
+      "min_us": 944.325,
+      "avg_us": 999.9791674997418,
+      "max_us": 1055.625,
+      "p99_us": 1008.925
+    },
+    "share_pct": 1.0883210290144394
+  },
+  "verified": true
+}

@@ -1,0 +1,178 @@
+{
+  "source_raw_sha256": "f01a242168b1661d390e3e5f7778d3992e96fe7d911e44395044c890149e61f1",
+  "source_vcd_sha256": "877a213b66aa4256a0eb6c670bcdfc09ba8efffa98f211a65b17f7c6f613c6ce",
+  "run_complete": true,
+  "elapsed_mcu_ms": 70000,
+  "native_full_raw_coverage": true,
+  "native_missing_raw_lines": 0,
+  "service_commands": 1,
+  "service_unpaired": 0,
+  "service_full_ack_ms": {
+    "n": 1,
+    "min_ms": 12.188875,
+    "avg_ms": 12.188875,
+    "max_ms": 12.188875
+  },
+  "service_pairs": [
+    {
+      "command_end_ns": 6550152106,
+      "command": "service on",
+      "latency_ms": 12.188875
+    }
+  ],
+  "service_pairing_limit": "Ordered matching is only a valid response-latency claim when RX/queue counters and unmatched commands show no loss. Under overload it is descriptive, not proof of correct response identity.",
+  "event_fields_complete": true,
+  "event_seq_strict": false,
+  "event_counts": {
+    "BASELINE_PENDING": 2,
+    "BASELINE_READY": 2,
+    "SERVICE_ON": 1
+  },
+  "rejects": [],
+  "sensor_transitions": [],
+  "baseline_transitions": [
+    {
+      "seq": "1",
+      "t": "55",
+      "type": "BASELINE_PENDING",
+      "mode": "CONTROL",
+      "severity": "INFO",
+      "ax": "0",
+      "ay": "0",
+      "az": "1000",
+      "adc": "1001",
+      "metric": "0"
+    },
+    {
+      "seq": "2",
+      "t": "2078",
+      "type": "BASELINE_READY",
+      "mode": "CONTROL",
+      "severity": "INFO",
+      "ax": "0",
+      "ay": "0",
+      "az": "1000",
+      "adc": "1001",
+      "metric": "1001"
+    },
+    {
+      "seq": "1",
+      "t": "57",
+      "type": "BASELINE_PENDING",
+      "mode": "CONTROL",
+      "severity": "INFO",
+      "ax": "0",
+      "ay": "0",
+      "az": "1000",
+      "adc": "1001",
+      "metric": "0"
+    },
+    {
+      "seq": "2",
+      "t": "2078",
+      "type": "BASELINE_READY",
+      "mode": "CONTROL",
+      "severity": "INFO",
+      "ax": "0",
+      "ay": "0",
+      "az": "1000",
+      "adc": "1001",
+      "metric": "1001"
+    }
+  ],
+  "exports": [],
+  "export_duration_ms": {
+    "n": 0
+  },
+  "commit_latency_ms": {
+    "n": 2,
+    "min_ms": 11,
+    "avg_ms": 1498,
+    "max_ms": 2985,
+    "p99_ms": 2985
+  },
+  "audit_failure_observations": [],
+  "RXDIAG": [
+    {
+      "bytes": "13",
+      "errors": "0",
+      "drop": "0",
+      "armfail": "0",
+      "retry": "0",
+      "pending": "0",
+      "recorded": "0",
+      "first": "0",
+      "state": "0",
+      "err": "0",
+      "dispatch": "1",
+      "line": "stats",
+      "ore": "0"
+    },
+    {
+      "bytes": "33",
+      "errors": "0",
+      "drop": "0",
+      "armfail": "0",
+      "retry": "0",
+      "pending": "0",
+      "recorded": "0",
+      "first": "0",
+      "state": "0",
+      "err": "0",
+      "dispatch": "2",
+      "line": "audit",
+      "ore": "0"
+    },
+    {
+      "bytes": "72",
+      "errors": "0",
+      "drop": "0",
+      "armfail": "0",
+      "retry": "0",
+      "pending": "0",
+      "recorded": "0",
+      "first": "0",
+      "state": "0",
+      "err": "0",
+      "dispatch": "2",
+      "line": "audit",
+      "ore": "0"
+    }
+  ],
+  "HEALTH": [
+    {
+      "t": "54519",
+      "loop_n": "786357",
+      "loop_min_us": "0",
+      "loop_avg_us": "69",
+      "loop_max_us": "21000",
+      "cmd_n": "2",
+      "cmd_max_us": "2000",
+      "event_age_ms": "2",
+      "queue_drop": "0"
+    },
+    {
+      "t": "57542",
+      "loop_n": "829832",
+      "loop_min_us": "0",
+      "loop_avg_us": "69",
+      "loop_max_us": "21000",
+      "cmd_n": "5",
+      "cmd_max_us": "2000",
+      "event_age_ms": "2",
+      "queue_drop": "0"
+    },
+    {
+      "t": "60526",
+      "loop_n": "872848",
+      "loop_min_us": "0",
+      "loop_avg_us": "69",
+      "loop_max_us": "21000",
+      "cmd_n": "7",
+      "cmd_max_us": "2000",
+      "event_age_ms": "2",
+      "queue_drop": "0"
+    }
+  ],
+  "limitations": "1ms timestamps; native full UART line is output response. Synthetic FR schedule limits are in FR.result.json. Flash readback failure remains a failed persistent-journal requirement."
+}

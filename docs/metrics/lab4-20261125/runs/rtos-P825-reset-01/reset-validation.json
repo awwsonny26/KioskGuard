@@ -1,0 +1,72 @@
+{
+  "verified": false,
+  "checks": {
+    "raw_hash": true,
+    "native_all_raw": false,
+    "two_native_boots": false,
+    "no_fatal": true
+  },
+  "segments": [
+    {
+      "samples": 31,
+      "first_mcu_ms": 500,
+      "last_mcu_ms": 15500,
+      "monotonic": true,
+      "max_gap_ms": 500,
+      "first_events": [
+        {
+          "seq": "1",
+          "t": "55",
+          "type": "BASELINE_PENDING",
+          "mode": "CONTROL",
+          "severity": "INFO",
+          "ax": "0",
+          "ay": "0",
+          "az": "1000",
+          "adc": "1001",
+          "metric": "0"
+        },
+        {
+          "seq": "2",
+          "t": "2057",
+          "type": "BASELINE_READY",
+          "mode": "CONTROL",
+          "severity": "INFO",
+          "ax": "0",
+          "ay": "0",
+          "az": "1000",
+          "adc": "1001",
+          "metric": "1001"
+        },
+        {
+          "seq": "3",
+          "t": "6528",
+          "type": "SERVICE_ON",
+          "mode": "SERVICE",
+          "severity": "INFO",
+          "ax": "0",
+          "ay": "0",
+          "az": "1000",
+          "adc": "1001",
+          "metric": "0"
+        }
+      ],
+      "audit_boot": [
+        {
+          "valid": "0",
+          "gen": "0",
+          "invalid": "0",
+          "failed": "0",
+          "imu_us": "9000",
+          "adc_us": "9000",
+          "pir_us": "9000"
+        }
+      ]
+    }
+  ],
+  "raw_observed_boots": 1,
+  "native_observed_boots": 1,
+  "reason": "No UART progress for30hostseconds",
+  "elf_sha256": "8dadadbfd5404180b5669ceb791800b136b16ed417cb67d7bd764c81d5a5d50a",
+  "scope": "One own NVIC SYSRESETREQ run; primary full native UART and unchanged hash-checked RFC subset. Not a continuous S2. Model-specific recovery only."
+}

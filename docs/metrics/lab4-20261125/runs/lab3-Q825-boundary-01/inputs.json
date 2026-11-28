@@ -1,0 +1,24 @@
+{
+  "name": "lab3-Q825-boundary",
+  "scenario": "boundary",
+  "rtos": false,
+  "created_utc": "2026-11-24T22:01:33.198158+00:00",
+  "sha256": {
+    "diagram.json": "580a438d19af26dbea35eae26b57ee19b8296da5ab24578e6b06557b6d616381",
+    "firmware.elf": "f590fce01599ede617ef5132aa32283ace665a380d6b937c8135ce19d3eff636",
+    "firmware.hex": "c1baf73c85e6c7d3720fb77d90125a5f478987a5cb59fee7263ad936d8c963b8",
+    "wokwi.toml": "21d9708fa64a219b95136aa3d27c54a8d6e0312ca027e3753dae405e13df7ce4",
+    "chips/pirfixture.chip.wasm": "06f8ebc42bb962d42a0a7a789afde0fb3492742ab28727c8f7078cf2968d3058",
+    "chips/pirfixture.chip.c": "c83cad41e3dea79d7d6263a3a51bfcc175cde1b7c36d4929e260549fc881f63a",
+    "chips/pirfixture.chip.json": "618ca4e61bbbd32da6757cc6e34a47de2d48a9c921ee9a6a174fd45fdfbcf3a4",
+    ".vscode/settings.json": "fb0447f6661e4395632799b954cedf4db64133689846c088a1846de690cd8491"
+  },
+  "analyzer_method": "singleprimary; newunrunconfig; secondaryexportlimit reusedfromENV15Nov",
+  "derived_from": "lab3-P825-boundary",
+  "instrumentation": "SeparateOREcounteraddedidenticallybothversions; originalinterfacesprefixpreserved; newELFidentitiesrequireownchecks",
+  "comparison_day": "2026-11-25",
+  "comparison_timezone": "Europe/Kyiv",
+  "candidate": "Q1baselineRXNEIRQ; currentpairedshortsrequired; notfrozen",
+  "source_stand": "lab3-Q825-boundary",
+  "copied_for_run": "lab3-Q825-boundary-01"
+}

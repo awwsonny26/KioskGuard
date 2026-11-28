@@ -1,0 +1,403 @@
+{
+  "verified": false,
+  "checks": {
+    "continuous_hour": false,
+    "collector_valid": false,
+    "one_native_BOOT": true,
+    "native_all_raw": true,
+    "nominal_IMU_OK": true,
+    "all_exports_complete": false,
+    "event_sequence": true,
+    "no_RX_drop_or_error": true,
+    "no_range_errors": true,
+    "final_export_CRC": true,
+    "last_committed_in_export": false,
+    "whole_final_counters": false,
+    "OS_heap_constant": true,
+    "all_task_stacks_positive": true,
+    "OS_runtime_monotonic": true,
+    "C_heap_no_growth": true
+  },
+  "elapsed_mcu_ms": 1001472,
+  "samples": 1997,
+  "ELF_SHA256": "8dadadbfd5404180b5669ceb791800b136b16ed417cb67d7bd764c81d5a5d50a",
+  "VCD_SHA256": "6fdbbbb821c45fedd83e982d47a124716353f65c34d711b92af805ba2f7ac98e",
+  "raw_SHA256": "0d9f88f9a6919951e1ee7dea10940fe192310906bcfb1683a749a8773e21e036",
+  "raw_observed_boots": 1,
+  "native_observed_boots": 1,
+  "final_journal": {
+    "records": [
+      {
+        "slot": 0,
+        "generation": 1,
+        "totals": {
+          "near": 1,
+          "shock": 0,
+          "moved": 0,
+          "light": 0,
+          "errors": 0,
+          "service_changes": 0
+        }
+      },
+      {
+        "slot": 1,
+        "generation": 2,
+        "totals": {
+          "near": 1,
+          "shock": 0,
+          "moved": 0,
+          "light": 0,
+          "errors": 0,
+          "service_changes": 1
+        }
+      },
+      {
+        "slot": 2,
+        "generation": 3,
+        "totals": {
+          "near": 1,
+          "shock": 0,
+          "moved": 0,
+          "light": 0,
+          "errors": 0,
+          "service_changes": 2
+        }
+      },
+      {
+        "slot": 3,
+        "generation": 4,
+        "totals": {
+          "near": 2,
+          "shock": 0,
+          "moved": 0,
+          "light": 0,
+          "errors": 0,
+          "service_changes": 2
+        }
+      },
+      {
+        "slot": 4,
+        "generation": 5,
+        "totals": {
+          "near": 2,
+          "shock": 0,
+          "moved": 0,
+          "light": 0,
+          "errors": 0,
+          "service_changes": 3
+        }
+      },
+      {
+        "slot": 5,
+        "generation": 6,
+        "totals": {
+          "near": 2,
+          "shock": 0,
+          "moved": 0,
+          "light": 0,
+          "errors": 0,
+          "service_changes": 4
+        }
+      },
+      {
+        "slot": 6,
+        "generation": 7,
+        "totals": {
+          "near": 3,
+          "shock": 0,
+          "moved": 0,
+          "light": 0,
+          "errors": 0,
+          "service_changes": 4
+        }
+      },
+      {
+        "slot": 7,
+        "generation": 8,
+        "totals": {
+          "near": 3,
+          "shock": 0,
+          "moved": 0,
+          "light": 0,
+          "errors": 0,
+          "service_changes": 5
+        }
+      },
+      {
+        "slot": 8,
+        "generation": 9,
+        "totals": {
+          "near": 3,
+          "shock": 0,
+          "moved": 0,
+          "light": 0,
+          "errors": 0,
+          "service_changes": 6
+        }
+      },
+      {
+        "slot": 9,
+        "generation": 10,
+        "totals": {
+          "near": 4,
+          "shock": 0,
+          "moved": 0,
+          "light": 0,
+          "errors": 0,
+          "service_changes": 6
+        }
+      }
+    ],
+    "blank": 54,
+    "invalid_slots": [],
+    "latest": {
+      "slot": 9,
+      "generation": 10,
+      "totals": {
+        "near": 4,
+        "shock": 0,
+        "moved": 0,
+        "light": 0,
+        "errors": 0,
+        "service_changes": 6
+      }
+    },
+    "last_AUDIT": {
+      "gen": "12",
+      "committed": "12",
+      "near": "4",
+      "shock": "0",
+      "moved": "0",
+      "light": "0",
+      "errors": "0",
+      "service_changes": "8",
+      "busy": "0",
+      "dirty": "0",
+      "failed": "0",
+      "invalid": "0",
+      "coalesced": "0"
+    }
+  },
+  "memory": {
+    "SYSTEM": [
+      {
+        "foreground_permille": "147",
+        "stack_used": "640",
+        "heap_peak": "0",
+        "range_errors": "0",
+        "cpu": "freertos"
+      },
+      {
+        "foreground_permille": "156",
+        "stack_used": "640",
+        "heap_peak": "0",
+        "range_errors": "0",
+        "cpu": "freertos"
+      },
+      {
+        "foreground_permille": "157",
+        "stack_used": "640",
+        "heap_peak": "0",
+        "range_errors": "0",
+        "cpu": "freertos"
+      },
+      {
+        "foreground_permille": "156",
+        "stack_used": "640",
+        "heap_peak": "0",
+        "range_errors": "0",
+        "cpu": "freertos"
+      },
+      {
+        "foreground_permille": "161",
+        "stack_used": "640",
+        "heap_peak": "0",
+        "range_errors": "0",
+        "cpu": "freertos"
+      }
+    ],
+    "OS": [
+      {
+        "t": "62452",
+        "total_ms": "62416",
+        "tick_hz": "1000",
+        "ticks": "62396",
+        "switches": "255918",
+        "heap_total": "4800",
+        "free": "856",
+        "min_free": "856",
+        "msp_used": "640",
+        "lock_timeout": "0",
+        "range_errors": "0"
+      },
+      {
+        "t": "362318",
+        "total_ms": "362281",
+        "tick_hz": "1000",
+        "ticks": "362262",
+        "switches": "1476242",
+        "heap_total": "4800",
+        "free": "856",
+        "min_free": "856",
+        "msp_used": "640",
+        "lock_timeout": "0",
+        "range_errors": "0"
+      },
+      {
+        "t": "662187",
+        "total_ms": "662149",
+        "tick_hz": "1000",
+        "ticks": "662131",
+        "switches": "2701986",
+        "heap_total": "4800",
+        "free": "856",
+        "min_free": "856",
+        "msp_used": "640",
+        "lock_timeout": "0",
+        "range_errors": "0"
+      },
+      {
+        "t": "962538",
+        "total_ms": "962500",
+        "tick_hz": "1000",
+        "ticks": "962482",
+        "switches": "3925703",
+        "heap_total": "4800",
+        "free": "856",
+        "min_free": "856",
+        "msp_used": "640",
+        "lock_timeout": "0",
+        "range_errors": "0"
+      }
+    ],
+    "TASK": [
+      {
+        "name": "service",
+        "priority": "2",
+        "runtime_ms": "3323",
+        "stack_free_words": "239",
+        "state": "0"
+      },
+      {
+        "name": "journal",
+        "priority": "1",
+        "runtime_ms": "24184",
+        "stack_free_words": "27",
+        "state": "1"
+      },
+      {
+        "name": "IDLE",
+        "priority": "0",
+        "runtime_ms": "27589",
+        "stack_free_words": "59",
+        "state": "1"
+      },
+      {
+        "name": "sensors",
+        "priority": "3",
+        "runtime_ms": "7318",
+        "stack_free_words": "74",
+        "state": "2"
+      },
+      {
+        "name": "service",
+        "priority": "2",
+        "runtime_ms": "17726",
+        "stack_free_words": "239",
+        "state": "0"
+      },
+      {
+        "name": "journal",
+        "priority": "1",
+        "runtime_ms": "128637",
+        "stack_free_words": "27",
+        "state": "1"
+      },
+      {
+        "name": "IDLE",
+        "priority": "0",
+        "runtime_ms": "174446",
+        "stack_free_words": "59",
+        "state": "1"
+      },
+      {
+        "name": "sensors",
+        "priority": "3",
+        "runtime_ms": "41470",
+        "stack_free_words": "74",
+        "state": "2"
+      },
+      {
+        "name": "service",
+        "priority": "2",
+        "runtime_ms": "31828",
+        "stack_free_words": "239",
+        "state": "0"
+      },
+      {
+        "name": "journal",
+        "priority": "1",
+        "runtime_ms": "237260",
+        "stack_free_words": "25",
+        "state": "1"
+      },
+      {
+        "name": "IDLE",
+        "priority": "0",
+        "runtime_ms": "317300",
+        "stack_free_words": "59",
+        "state": "1"
+      },
+      {
+        "name": "sensors",
+        "priority": "3",
+        "runtime_ms": "75758",
+        "stack_free_words": "74",
+        "state": "2"
+      },
+      {
+        "name": "service",
+        "priority": "2",
+        "runtime_ms": "46667",
+        "stack_free_words": "239",
+        "state": "0"
+      },
+      {
+        "name": "journal",
+        "priority": "1",
+        "runtime_ms": "342585",
+        "stack_free_words": "25",
+        "state": "1"
+      },
+      {
+        "name": "IDLE",
+        "priority": "0",
+        "runtime_ms": "463285",
+        "stack_free_words": "59",
+        "state": "1"
+      },
+      {
+        "name": "sensors",
+        "priority": "3",
+        "runtime_ms": "109961",
+        "stack_free_words": "74",
+        "state": "2"
+      }
+    ]
+  },
+  "commit_latency_ms": {
+    "n": 12,
+    "min_ms": 14,
+    "avg_ms": 22.666666666666668,
+    "max_ms": 42,
+    "p99_ms": 42
+  },
+  "full_ACK_ms": {
+    "n": 8,
+    "min_ms": 11.873575,
+    "avg_ms": 12.7656125,
+    "max_ms": 15.754
+  },
+  "exports": 4,
+  "scope": "One continuous MCUhour on one frozenELF. FinalCRC/memory outcomes do not erase a failed rotation previously measured in FR/S3. TASK/HAL allocation remains quantized; GPIOtime is a model measurement."
+}

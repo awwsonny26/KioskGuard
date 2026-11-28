@@ -1,0 +1,547 @@
+{
+  "ELF_SHA256": "8dadadbfd5404180b5669ceb791800b136b16ed417cb67d7bd764c81d5a5d50a",
+  "VCD_SHA256": "bdc2a94e281b6d5475024bcba06b086f0996f24dafc02057487a85d8f3bf49a2",
+  "raw_SHA256": "88762be7f987f4f87f01be0a705831470bfe1fff7993f545801c45b2c0a26d44",
+  "scenario_SHA256": "470899f5abc76431a6ab7532b3c3409a9816a9279f318297b580656624372446",
+  "MCUms": 250362,
+  "phases": [
+    {
+      "requested_host_hz": 20,
+      "requested_host_duration_ms": 15000,
+      "imu_period_ms": 20,
+      "host_sent": 300,
+      "host_reported_sent": 300,
+      "first_latest_mcu_ms": 20502,
+      "last_latest_mcu_ms": 35202,
+      "native_window_ns": [
+        20507535650.0,
+        35707739000.0
+      ],
+      "native_commands": 300,
+      "native_RX_span_s": 14.950419231,
+      "actual_native_commands_per_s": 20.066326928006397,
+      "responses_in_same_window": 300,
+      "exports_overlapping": [
+        {
+          "export_start_ns": 20563631250,
+          "export_end_ns": 22686610681,
+          "RX_commands_during": 42
+        }
+      ],
+      "post_drain_HEALTH": {
+        "t": "60742",
+        "slice_n": "169450",
+        "slice_min_us": "0",
+        "slice_avg_us": "358",
+        "slice_max_us": "21000",
+        "cmd_n": "305",
+        "cmd_max_us": "10000",
+        "event_age_ms": "18",
+        "queue_drop": "0",
+        "bus_flags": "0",
+        "bus_pos": "0"
+      },
+      "post_drain_RXDIAG": {
+        "bytes": "3492",
+        "errors": "0",
+        "drop": "0",
+        "armfail": "0",
+        "retry": "0",
+        "pending": "0",
+        "recorded": "0",
+        "first": "0",
+        "state": "0",
+        "err": "0",
+        "dispatch": "0",
+        "line": "health",
+        "ore": "0"
+      },
+      "counters_cumulative": {
+        "drop": 0,
+        "ore": 0,
+        "errors": 0,
+        "queue_drop": 0
+      },
+      "counter_deltas": {
+        "drop": 0,
+        "ore": 0,
+        "errors": 0,
+        "queue_drop": 0
+      },
+      "counter_changes_since_last_observation": {
+        "drop": {
+          "change": 0,
+          "from_level_index": -1,
+          "to_level_index": 0
+        },
+        "ore": {
+          "change": 0,
+          "from_level_index": -1,
+          "to_level_index": 0
+        },
+        "errors": {
+          "change": 0,
+          "from_level_index": -1,
+          "to_level_index": 0
+        },
+        "queue_drop": {
+          "change": 0,
+          "from_level_index": -1,
+          "to_level_index": 0
+        }
+      },
+      "ACK_pairing_supported_through_level": true,
+      "ACK_ms_if_no_loss": {
+        "n": 300,
+        "min": 11.81105,
+        "avg": 14.178944916666667,
+        "max": 32.2919
+      },
+      "observed_level_violation": false
+    },
+    {
+      "requested_host_hz": 100,
+      "requested_host_duration_ms": 15000,
+      "imu_period_ms": 10,
+      "host_sent": 1499,
+      "host_reported_sent": 1499,
+      "first_latest_mcu_ms": 80702,
+      "last_latest_mcu_ms": 80702,
+      "native_window_ns": [
+        80706586000.0,
+        81206581012.26678
+      ],
+      "native_commands": 47,
+      "native_RX_span_s": 0.468096581,
+      "actual_native_commands_per_s": 100.40662954553817,
+      "responses_in_same_window": 33,
+      "exports_overlapping": [
+        {
+          "export_start_ns": 80754751250,
+          "export_end_ns": 97210816756,
+          "RX_commands_during": 44
+        }
+      ],
+      "post_drain_HEALTH": {
+        "t": "120733",
+        "slice_n": "311987",
+        "slice_min_us": "0",
+        "slice_avg_us": "386",
+        "slice_max_us": "21000",
+        "cmd_n": "1809",
+        "cmd_max_us": "12000",
+        "event_age_ms": "232",
+        "queue_drop": "366",
+        "bus_flags": "0",
+        "bus_pos": "0"
+      },
+      "post_drain_RXDIAG": {
+        "bytes": "20766",
+        "errors": "0",
+        "drop": "0",
+        "armfail": "0",
+        "retry": "0",
+        "pending": "0",
+        "recorded": "0",
+        "first": "0",
+        "state": "0",
+        "err": "0",
+        "dispatch": "0",
+        "line": "health",
+        "ore": "0"
+      },
+      "counters_cumulative": {
+        "drop": 0,
+        "ore": 0,
+        "errors": 0,
+        "queue_drop": 366
+      },
+      "counter_deltas": {
+        "drop": 0,
+        "ore": 0,
+        "errors": 0,
+        "queue_drop": 366
+      },
+      "counter_changes_since_last_observation": {
+        "drop": {
+          "change": 0,
+          "from_level_index": 0,
+          "to_level_index": 1
+        },
+        "ore": {
+          "change": 0,
+          "from_level_index": 0,
+          "to_level_index": 1
+        },
+        "errors": {
+          "change": 0,
+          "from_level_index": 0,
+          "to_level_index": 1
+        },
+        "queue_drop": {
+          "change": 366,
+          "from_level_index": 0,
+          "to_level_index": 1
+        }
+      },
+      "ACK_pairing_supported_through_level": false,
+      "ACK_ms_if_no_loss": null,
+      "observed_level_violation": true
+    },
+    {
+      "requested_host_hz": 500,
+      "requested_host_duration_ms": 15000,
+      "imu_period_ms": 5,
+      "host_sent": 7493,
+      "host_reported_sent": 7493,
+      "first_latest_mcu_ms": 140714,
+      "last_latest_mcu_ms": 140714,
+      "native_window_ns": [
+        140717351500.0,
+        141217341316.26505
+      ],
+      "native_commands": 221,
+      "native_RX_span_s": 0.458333606,
+      "actual_native_commands_per_s": 482.1815313276417,
+      "responses_in_same_window": 4,
+      "exports_overlapping": [
+        {
+          "export_start_ns": 140779324950,
+          "export_end_ns": 157310705706,
+          "RX_commands_during": 220
+        }
+      ],
+      "post_drain_HEALTH": null,
+      "post_drain_RXDIAG": {
+        "bytes": "106970",
+        "errors": "0",
+        "drop": "29736",
+        "armfail": "0",
+        "retry": "0",
+        "pending": "0",
+        "recorded": "0",
+        "first": "0",
+        "state": "0",
+        "err": "0",
+        "dispatch": "5",
+        "line": "service",
+        "ore": "0"
+      },
+      "counters_cumulative": {
+        "drop": 29736,
+        "ore": 0,
+        "errors": 0,
+        "queue_drop": null
+      },
+      "counter_deltas": {
+        "drop": 29736,
+        "ore": 0,
+        "errors": 0,
+        "queue_drop": null
+      },
+      "counter_changes_since_last_observation": {
+        "drop": {
+          "change": 29736,
+          "from_level_index": 1,
+          "to_level_index": 2
+        },
+        "ore": {
+          "change": 0,
+          "from_level_index": 1,
+          "to_level_index": 2
+        },
+        "errors": {
+          "change": 0,
+          "from_level_index": 1,
+          "to_level_index": 2
+        }
+      },
+      "ACK_pairing_supported_through_level": false,
+      "ACK_ms_if_no_loss": null,
+      "observed_level_violation": true
+    },
+    {
+      "requested_host_hz": 1000,
+      "requested_host_duration_ms": 15000,
+      "imu_period_ms": 20,
+      "host_sent": 14991,
+      "host_reported_sent": 14991,
+      "first_latest_mcu_ms": 200816,
+      "last_latest_mcu_ms": 200816,
+      "native_window_ns": [
+        200818112625.0,
+        201318116379.6839
+      ],
+      "native_commands": 457,
+      "native_RX_span_s": 0.483221356,
+      "actual_native_commands_per_s": 945.7363469672479,
+      "responses_in_same_window": 1,
+      "exports_overlapping": [
+        {
+          "export_start_ns": 200854774850,
+          "export_end_ns": 217360523356,
+          "RX_commands_during": 456
+        }
+      ],
+      "post_drain_HEALTH": {
+        "t": "234896",
+        "slice_n": "535267",
+        "slice_min_us": "0",
+        "slice_avg_us": "438",
+        "slice_max_us": "21000",
+        "cmd_n": "2312",
+        "cmd_max_us": "25000",
+        "event_age_ms": "499",
+        "queue_drop": "1203",
+        "bus_flags": "0",
+        "bus_pos": "0"
+      },
+      "post_drain_RXDIAG": {
+        "bytes": "279421",
+        "errors": "0",
+        "drop": "130310",
+        "armfail": "0",
+        "retry": "0",
+        "pending": "0",
+        "recorded": "0",
+        "first": "0",
+        "state": "0",
+        "err": "0",
+        "dispatch": "2",
+        "line": "audit",
+        "ore": "0"
+      },
+      "counters_cumulative": {
+        "drop": 130310,
+        "ore": 0,
+        "errors": 0,
+        "queue_drop": 1203
+      },
+      "counter_deltas": {
+        "drop": 100574,
+        "ore": 0,
+        "errors": 0,
+        "queue_drop": null
+      },
+      "counter_changes_since_last_observation": {
+        "drop": {
+          "change": 100574,
+          "from_level_index": 2,
+          "to_level_index": 3
+        },
+        "ore": {
+          "change": 0,
+          "from_level_index": 2,
+          "to_level_index": 3
+        },
+        "errors": {
+          "change": 0,
+          "from_level_index": 2,
+          "to_level_index": 3
+        },
+        "queue_drop": {
+          "change": 837,
+          "from_level_index": 1,
+          "to_level_index": 3
+        }
+      },
+      "ACK_pairing_supported_through_level": false,
+      "ACK_ms_if_no_loss": null,
+      "observed_level_violation": true
+    }
+  ],
+  "first_failing_level_index": 1,
+  "final_RXDIAG": {
+    "bytes": "279466",
+    "errors": "0",
+    "drop": "130310",
+    "armfail": "0",
+    "retry": "0",
+    "pending": "0",
+    "recorded": "0",
+    "first": "0",
+    "state": "0",
+    "err": "0",
+    "dispatch": "0",
+    "line": "tasks",
+    "ore": "0"
+  },
+  "final_HEALTH": [
+    {
+      "t": "240898",
+      "slice_n": "552380",
+      "slice_min_us": "0",
+      "slice_avg_us": "436",
+      "slice_max_us": "21000",
+      "cmd_n": "2318",
+      "cmd_max_us": "25000",
+      "event_age_ms": "499",
+      "queue_drop": "1203",
+      "bus_flags": "0",
+      "bus_pos": "0"
+    }
+  ],
+  "final_STAT": {
+    "command": {
+      "name": "command",
+      "n": "139135",
+      "min_us": "17",
+      "avg_us": "36",
+      "max_us": "5491",
+      "jitter_min_ms": "0",
+      "jitter_max_ms": "45",
+      "skipped": "101837",
+      "late": "26871"
+    },
+    "pir": {
+      "name": "pir",
+      "n": "12049",
+      "min_us": "16",
+      "avg_us": "22",
+      "max_us": "176",
+      "jitter_min_ms": "-7",
+      "jitter_max_ms": "7",
+      "skipped": "0",
+      "late": "0"
+    },
+    "adc": {
+      "name": "adc",
+      "n": "4820",
+      "min_us": "74",
+      "avg_us": "96",
+      "max_us": "424",
+      "jitter_min_ms": "-5",
+      "jitter_max_ms": "7",
+      "skipped": "0",
+      "late": "0"
+    },
+    "imu": {
+      "name": "imu",
+      "n": "24026",
+      "min_us": "1744",
+      "avg_us": "1789",
+      "max_us": "2423",
+      "jitter_min_ms": "-7",
+      "jitter_max_ms": "7",
+      "skipped": "40",
+      "late": "86"
+    },
+    "policy": {
+      "name": "policy",
+      "n": "47787",
+      "min_us": "44",
+      "avg_us": "317",
+      "max_us": "1999",
+      "jitter_min_ms": "-4",
+      "jitter_max_ms": "10",
+      "skipped": "418",
+      "late": "516"
+    },
+    "audit": {
+      "name": "audit",
+      "n": "128192",
+      "min_us": "15",
+      "avg_us": "35",
+      "max_us": "5059",
+      "jitter_min_ms": "0",
+      "jitter_max_ms": "283",
+      "skipped": "112845",
+      "late": "40164"
+    },
+    "heartbeat": {
+      "name": "heartbeat",
+      "n": "241",
+      "min_us": "19",
+      "avg_us": "26",
+      "max_us": "154",
+      "jitter_min_ms": "-7",
+      "jitter_max_ms": "9",
+      "skipped": "0",
+      "late": "0"
+    },
+    "output": {
+      "name": "output",
+      "n": "139196",
+      "min_us": "18",
+      "avg_us": "83",
+      "max_us": "5094",
+      "jitter_min_ms": "0",
+      "jitter_max_ms": "45",
+      "skipped": "101871",
+      "late": "28328"
+    }
+  },
+  "service_unpaired": 23113,
+  "descriptive_full_ACK_ms": {
+    "n": 1170,
+    "min_ms": 11.81105,
+    "avg_ms": 3924.415740769231,
+    "max_ms": 112104.47165
+  },
+  "PIR_pairs": [
+    {
+      "rise_ns": 20750295100,
+      "fall_ns": 25750295100,
+      "markers": 1,
+      "events": 1,
+      "policy_us": 9271.5,
+      "uart_complete_us": 38847.106
+    },
+    {
+      "rise_ns": 80851139425,
+      "fall_ns": 85851139425,
+      "markers": 1,
+      "events": 1,
+      "policy_us": 12911.15,
+      "uart_complete_us": 93450.856
+    },
+    {
+      "rise_ns": 140853386900,
+      "fall_ns": 145853386900,
+      "markers": 1,
+      "events": 1,
+      "policy_us": 5730.4,
+      "uart_complete_us": 70149.656
+    },
+    {
+      "rise_ns": 200931993550,
+      "fall_ns": 205931993550,
+      "markers": 1,
+      "events": 1,
+      "policy_us": 8914.325,
+      "uart_complete_us": 32973.906
+    }
+  ],
+  "PIR_UART_deadline_failures": [],
+  "service_response_wire_bytes": {
+    "n": 1482,
+    "min": 100,
+    "avg": 102.78947368421052,
+    "max": 105
+  },
+  "service_only_serial_capacity_per_s": 112.07373271889402,
+  "response_wire_byte_times_including_gaps": {
+    "n": 1482,
+    "min": 116.07357312,
+    "avg": 120.85286296615385,
+    "max": 140.13770112
+  },
+  "serial_capacity_limit": "115200baud8N1=11520bytes/s; service-only capacity ignores mandatorySAMPLE/heartbeat/export, so is an upper bound, not an accepted offered rate.",
+  "method": "Native RX/TX within SAMPLE-interpolated MCU windows; endpoints approximate one500ms publication interval. Host-requestedHz is kept separate from measured native wire rate. Four increasing-load windows; post230s recovery commands. Per-counter deltas require adjacent observations; missing snapshots stay null, and longer changes explicitly name their level span.",
+  "latency_limit": "Under loss, repeated alternating command texts do not carry unique IDs. Ordered pairing can shift; aggregate latencies are descriptive only and cannot prove per-command FR08 acceptance.",
+  "overload_observed": true,
+  "checks": {
+    "collector_completed": true,
+    "all_raw_in_native": true,
+    "four_floods_executed": true,
+    "every_load_overlaps_complete_export": true,
+    "per_level_counters_saved": false,
+    "post_flood_stats": true,
+    "post_flood_health": true,
+    "post_flood_rxdiag": true,
+    "post_flood_samples": true,
+    "no_fatal": true
+  },
+  "experiment_completed": false,
+  "scope": "Bounded measured loads and recovery, not a universal maximum throughput; no FR pass inferred from successful capture."
+}

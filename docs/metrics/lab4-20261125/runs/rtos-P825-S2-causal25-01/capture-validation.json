@@ -1,0 +1,18 @@
+{
+  "utc": "2026-11-25T02:42:12.428653+00:00",
+  "source_stand": "rtos-P825-S2-causal25",
+  "collector_state": "incomplete",
+  "collector_valid": false,
+  "MCUms": 1001472,
+  "UART_crosscheck": {
+    "raw_lines": 3364,
+    "native_decoded_lines": 3366,
+    "missing_raw_lines_in_vcd": [],
+    "missing_count": 0,
+    "exact_line_missing_count": 0,
+    "initial_RFC_suffix": null
+  },
+  "ELF_SHA256": "8dadadbfd5404180b5669ceb791800b136b16ed417cb67d7bd764c81d5a5d50a",
+  "VCD_SHA256": "6fdbbbb821c45fedd83e982d47a124716353f65c34d711b92af805ba2f7ac98e",
+  "ownedStop_export_verified": true
+}

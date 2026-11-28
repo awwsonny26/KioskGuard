@@ -1,0 +1,116 @@
+BOOT project=KioskGuard lab=4 source=candidate-spans-20261101 timer=HALms_TIM3 FreeRTOS=11.1.0
+SELFTEST device=MPU6050 status=NACK id_expected=0x68 range_g=4
+SELFTEST device=LDR status=READABLE adc=1000
+SELFTEST device=PIR status=READABLE out=0
+STM32C031C6 ready
+AUDIT_BOOT valid=0 gen=0 invalid=0 failed=0 imu_us=4000 adc_us=4000 pir_us=4000
+EVENT seq=1 t=49 type=BASELINE_PENDING mode=CONTROL severity=INFO ax=0 ay=0 az=0 adc=1000 metric=0
+EVENT seq=2 t=51 type=SENSOR_ERROR mode=CONTROL severity=ERROR ax=0 ay=0 az=0 adc=1000 metric=1
+COMMIT t=78 gen=1 event_t=51 latency_ms=27
+CLOCK_CHECK coarse_us=100000 hal_ms=100 supported=1
+SAMPLE t=500 ax=0 ay=0 az=0 adc=1000 pir=0 imu=NACK ready=0 base_adc=0 mode=CONTROL
+SAMPLE t=1000 ax=0 ay=0 az=0 adc=1000 pir=0 imu=NACK ready=0 base_adc=0 mode=CONTROL
+tick 1 t=1031
+SAMPLE t=1500 ax=0 ay=0 az=0 adc=1000 pir=0 imu=NACK ready=0 base_adc=0 mode=CONTROL
+SAMPLE t=2000 ax=0 ay=0 az=0 adc=1000 pir=0 imu=NACK ready=0 base_adc=0 mode=CONTROL
+tick 2 t=2031
+SAMPLE t=2500 ax=0 ay=0 az=0 adc=1000 pir=0 imu=NACK ready=0 base_adc=0 mode=CONTROL
+SAMPLE t=3000 ax=0 ay=0 az=0 adc=1000 pir=0 imu=NACK ready=0 base_adc=0 mode=CONTROL
+EVENT seq=3 t=3035 type=SENSOR_RECOVERED mode=CONTROL severity=INFO ax=0 ay=0 az=1000 adc=1000 metric=0
+tick 3 t=3049
+SAMPLE t=3500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=0 base_adc=0 mode=CONTROL
+SAMPLE t=4000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=0 base_adc=0 mode=CONTROL
+tick 4 t=4030
+SAMPLE t=4500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=0 base_adc=0 mode=CONTROL
+SAMPLE t=5000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=0 base_adc=0 mode=CONTROL
+tick 5 t=5030
+EVENT seq=4 t=5036 type=BASELINE_READY mode=CONTROL severity=INFO ax=0 ay=0 az=1000 adc=1000 metric=1000
+SAMPLE t=5500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+SAMPLE t=6000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+tick 6 t=6030
+SAMPLE t=6500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+SAMPLE t=7000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+tick 7 t=7030
+SAMPLE t=7500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+SAMPLE t=8000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+tick 8 t=8031
+SAMPLE t=8500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+SAMPLE t=9000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+tick 9 t=9030
+SAMPLE t=9500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+SAMPLE t=10000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+tick 10 t=10030
+SAMPLE t=10500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+STAT name=command n=9306 min_us=18 avg_us=19 max_us=258 jitter_min_ms=0 jitter_max_ms=7 skipped=1177 late=689
+STAT name=pir n=524 min_us=17 avg_us=18 max_us=35 jitter_min_ms=-1 jitter_max_ms=0 skipped=0 late=0
+STAT name=adc n=210 min_us=79 avg_us=79 max_us=95 jitter_min_ms=0 jitter_max_ms=0 skipped=0 late=0
+STAT name=imu n=378 min_us=145 avg_us=1732 max_us=5091 jitter_min_ms=0 jitter_max_ms=0 skipped=0 late=0
+STAT name=policy n=2102 min_us=42 avg_us=118 max_us=565 jitter_min_ms=-2 jitter_max_ms=5 skipped=4 late=2
+STAT name=audit n=8699 min_us=17 avg_us=26 max_us=1598 jitter_min_ms=0 jitter_max_ms=9 skipped=1845 late=1027
+STAT name=heartbeat n=10 min_us=21 avg_us=21 max_us=21 jitter_min_ms=-5 jitter_max_ms=5 skipped=0 late=0
+STAT name=output n=9362 min_us=18 avg_us=43 max_us=1377 jitter_min_ms=0 jitter_max_ms=7 skipped=1210 late=519
+SYSTEM foreground_permille=156 stack_used=640 heap_peak=0 range_errors=0 cpu=freertos
+SAMPLE t=11000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+tick 11 t=11030
+SAMPLE t=11500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+HEALTH t=11520 slice_n=33043 slice_min_us=0 slice_avg_us=347 slice_max_us=21000 cmd_n=2 cmd_max_us=0 event_age_ms=12 queue_drop=0 bus_flags=0 bus_pos=0
+SAMPLE t=12000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+tick 12 t=12030
+SAMPLE t=12500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+RXDIAG bytes=20 errors=0 drop=0 armfail=0 retry=0 pending=0 recorded=0 first=0 state=0 err=0 dispatch=0 line=health ore=0
+SAMPLE t=13000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+tick 13 t=13030
+SAMPLE t=13500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+SAMPLE t=14000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+tick 14 t=14030
+SAMPLE t=14500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+SAMPLE t=15000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+tick 15 t=15030
+SAMPLE t=15500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+HEALTH t=15540 slice_n=44447 slice_min_us=0 slice_avg_us=348 slice_max_us=21000 cmd_n=5 cmd_max_us=0 event_age_ms=12 queue_drop=0 bus_flags=0 bus_pos=0
+TASK name=service priority=2 runtime_ms=825 stack_free_words=239 state=0
+TASK name=journal priority=1 runtime_ms=7945 stack_free_words=25 state=1
+TASK name=IDLE priority=0 runtime_ms=5405 stack_free_words=59 state=1
+TASK name=sensors priority=3 runtime_ms=1369 stack_free_words=71 state=2
+OS t=15598 total_ms=15547 tick_hz=1000 ticks=15547 switches=68287 heap_total=4800 free=856 min_free=856 msp_used=640 lock_timeout=0 range_errors=0
+RXDIAG bytes=59 errors=0 drop=0 armfail=0 retry=0 pending=0 recorded=0 first=0 state=0 err=0 dispatch=0 line=tasks ore=0
+AUDIT gen=1 committed=1 near=0 shock=0 moved=0 light=0 errors=1 service_changes=0 busy=0 dirty=0 failed=0 invalid=0 coalesced=0
+STAT name=command n=13539 min_us=18 avg_us=20 max_us=3352 jitter_min_ms=0 jitter_max_ms=7 skipped=2079 late=1205
+STAT name=pir n=781 min_us=17 avg_us=18 max_us=35 jitter_min_ms=-1 jitter_max_ms=1 skipped=0 late=0
+STAT name=adc n=312 min_us=79 avg_us=80 max_us=102 jitter_min_ms=-1 jitter_max_ms=1 skipped=0 late=0
+STAT name=imu n=635 min_us=145 avg_us=1733 max_us=5091 jitter_min_ms=0 jitter_max_ms=0 skipped=0 late=0
+STAT name=policy n=3129 min_us=42 avg_us=132 max_us=585 jitter_min_ms=-3 jitter_max_ms=5 skipped=4 late=2
+STAT name=audit n=12539 min_us=17 avg_us=27 max_us=1598 jitter_min_ms=0 jitter_max_ms=14 skipped=3141 late=1763
+STAT name=heartbeat n=15 min_us=21 avg_us=21 max_us=21 jitter_min_ms=-5 jitter_max_ms=5 skipped=0 late=0
+STAT name=output n=13587 min_us=18 avg_us=44 max_us=2389 jitter_min_ms=0 jitter_max_ms=7 skipped=2120 late=878
+SYSTEM foreground_permille=156 stack_used=640 heap_peak=0 range_errors=0 cpu=freertos
+SAMPLE t=16000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+tick 16 t=16030
+SAMPLE t=16500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+SAMPLE t=17000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+tick 17 t=17030
+SAMPLE t=17500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+SAMPLE t=18000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+tick 18 t=18030
+SAMPLE t=18500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+SAMPLE t=19000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+tick 19 t=19030
+SAMPLE t=19500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+SAMPLE t=20000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+tick 20 t=20030
+SAMPLE t=20500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+SAMPLE t=21000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+tick 21 t=21030
+SAMPLE t=21500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+SAMPLE t=22000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+tick 22 t=22030
+SAMPLE t=22500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+SAMPLE t=23000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+tick 23 t=23030
+SAMPLE t=23500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+SAMPLE t=24000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+tick 24 t=24030
+SAMPLE t=24500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+SAMPLE t=25000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+tick 25 t=25030
+SAMPLE t=25500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL

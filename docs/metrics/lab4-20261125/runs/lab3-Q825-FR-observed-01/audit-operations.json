@@ -1,0 +1,30 @@
+{
+  "raw_SHA256": "78d057b07f3bfaf23631dd591003c4616cb9ae8d476683d7580201bbdb2e4017",
+  "VCD_SHA256": "255930bec9f8a2dab8205e2ed11849a920427832866639deea48314c9a750a23",
+  "marker_steps": 514,
+  "program_steps_from64commits": 512,
+  "additional_erase_attempts_inferred": 2,
+  "native_step_width_us": {
+    "n": 514,
+    "min_us": 87.0,
+    "avg_us": 255.3159046692607,
+    "max_us": 4815.05,
+    "p99_us": 1266.5
+  },
+  "method": "PA8 wraps each actual kg_audit_step call; source needs8doubleword steps per64byte commit, then erase at rotations after32/64. Initialblank image and64sequentialcommits verified. Extra2markers are erase attempts by this state machine, not direct peripheral-bus decoding.",
+  "erase_attempt_positions": [
+    {
+      "step_zero_based": 256,
+      "start_ns": 64039790625,
+      "end_ns": 64044605675,
+      "width_us": 4815.05
+    },
+    {
+      "step_zero_based": 513,
+      "start_ns": 128386400700,
+      "end_ns": 128387604325,
+      "width_us": 1203.625
+    }
+  ],
+  "limits": "An erase API invocation is not proof of successful content erasure; generation65 remainsfailed. Markers include interrupts/waiting, and no RAM-resident erase path was measured."
+}

@@ -1,0 +1,3 @@
+BOOT project=KioskGuard lab=4 diag=5 tick_hz=1000
+STACK begin words=160 check=2
+FATAL stack

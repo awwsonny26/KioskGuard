@@ -1,0 +1,1244 @@
+{
+  "input_identity": {
+    "name": "os-starvation",
+    "scenario": "starvation",
+    "rtos": true,
+    "created_utc": "2026-11-15T13:38:41.276532+00:00",
+    "sha256": {
+      "diagram.json": "50c779d10a8ca884f67ed33a4e18c8158939ad5306ad39b74f1f0839c3624f5a",
+      "firmware.elf": "37bf6641687e64f6059e43bd5f338940d7dece952e91cf0d716f7593b927ffc6",
+      "firmware.hex": "96be46d01ccb7ab6905bfc70407c0b15715584103bddd25b5930e76a8667e1de",
+      "wokwi.toml": "dc017fe8abc2b1457bfedb24081e4c8b369f0cf0bcbb7bcc74a8d4f1362c4f6b",
+      "chips/pirfixture.chip.wasm": "06f8ebc42bb962d42a0a7a789afde0fb3492742ab28727c8f7078cf2968d3058",
+      "chips/pirfixture.chip.c": "c83cad41e3dea79d7d6263a3a51bfcc175cde1b7c36d4929e260549fc881f63a",
+      "chips/pirfixture.chip.json": "618ca4e61bbbd32da6757cc6e34a47de2d48a9c921ee9a6a174fd45fdfbcf3a4",
+      ".vscode/settings.json": "e0ebb0fd046633b54d09769134525ef002f6fc18e544699b47059b560c14443a"
+    },
+    "analyzer_method": "singleprimary; newunrunconfig; secondaryexportlimit reusedfromENV15Nov"
+  },
+  "raw_sha256": "97e389cb196f5c1fdb2b79e98dda4f3d411726cca0b3f29a3ff5e011f018629c",
+  "uart_record_source": "RFC2217 crosschecked with native VCD",
+  "independent_uart_crosscheck": true,
+  "vcd_sha256": "9fc0adc5dbc0ab3ae685d7f0aff10f33989eb61065b8a91dfc4c24b9399e908c",
+  "window_ns": [
+    3551025,
+    9496469306
+  ],
+  "os_cost_window_ns": [
+    9999150,
+    9496469306
+  ],
+  "uart_missing": [],
+  "done_or_fatal": "DIAG done mode=4 t=9488 heap_free=2344 heap_min=2344",
+  "mode": "os-starvation",
+  "method": "Native GPIO intervals and independently decoded1152008N1 UART. All diagnostic events after BOOT retained; tick/task-tag cost starts at first kernel-tick GPIO rise (HAL-only startup/reconfiguration excluded), ends at done/fatal wire end. Task tags include ISR/scheduler attribution; HAL1ms runtime quantized. Tick and task shares overlap.",
+  "systick_wrapper": {
+    "width_us": {
+      "n": 9486,
+      "min_us": 14.5,
+      "avg_us": 25.04687697659709,
+      "max_us": 53.0,
+      "p99_us": 39.0
+    },
+    "period_us": {
+      "n": 9485,
+      "min_us": 982.975,
+      "avg_us": 999.9791671059568,
+      "max_us": 1016.975,
+      "p99_us": 1000.1
+    },
+    "window_share_pct": 2.50456356361092
+  },
+  "kernel_tick": {
+    "width_us": {
+      "n": 9487,
+      "min_us": 9.0,
+      "avg_us": 19.551114683250763,
+      "max_us": 47.5,
+      "p99_us": 33.5
+    },
+    "period_us": {
+      "n": 9486,
+      "min_us": 982.975,
+      "avg_us": 999.9791561248155,
+      "max_us": 1017.05,
+      "p99_us": 1000.175
+    },
+    "window_share_pct": 1.9552206663791247
+  },
+  "boot_identity_matches": true,
+  "native_boot_text": "BOOT project=KioskGuard lab=4 diag=4 tick_hz=1000",
+  "rows": [
+    {
+      "busy_start_ns": 11227875,
+      "busy_end_ns": 211012700,
+      "low_rises_busy": 0,
+      "low_rises_recovery": 51
+    },
+    {
+      "busy_start_ns": 328877775,
+      "busy_end_ns": 528005350,
+      "low_rises_busy": 0,
+      "low_rises_recovery": 50
+    },
+    {
+      "busy_start_ns": 644871175,
+      "busy_end_ns": 843999275,
+      "low_rises_busy": 0,
+      "low_rises_recovery": 51
+    },
+    {
+      "busy_start_ns": 960864350,
+      "busy_end_ns": 1159992425,
+      "low_rises_busy": 0,
+      "low_rises_recovery": 50
+    },
+    {
+      "busy_start_ns": 1276858025,
+      "busy_end_ns": 1475986100,
+      "low_rises_busy": 0,
+      "low_rises_recovery": 51
+    },
+    {
+      "busy_start_ns": 1592851425,
+      "busy_end_ns": 1791979275,
+      "low_rises_busy": 0,
+      "low_rises_recovery": 50
+    },
+    {
+      "busy_start_ns": 1908844350,
+      "busy_end_ns": 2107971925,
+      "low_rises_busy": 0,
+      "low_rises_recovery": 51
+    },
+    {
+      "busy_start_ns": 2224838275,
+      "busy_end_ns": 2423966100,
+      "low_rises_busy": 0,
+      "low_rises_recovery": 50
+    },
+    {
+      "busy_start_ns": 2540831675,
+      "busy_end_ns": 2739959775,
+      "low_rises_busy": 0,
+      "low_rises_recovery": 51
+    },
+    {
+      "busy_start_ns": 2856824850,
+      "busy_end_ns": 3055952425,
+      "low_rises_busy": 0,
+      "low_rises_recovery": 50
+    },
+    {
+      "busy_start_ns": 3172818525,
+      "busy_end_ns": 3371946350,
+      "low_rises_busy": 0,
+      "low_rises_recovery": 51
+    },
+    {
+      "busy_start_ns": 3488916175,
+      "busy_end_ns": 3687939025,
+      "low_rises_busy": 0,
+      "low_rises_recovery": 50
+    },
+    {
+      "busy_start_ns": 3804909525,
+      "busy_end_ns": 4003933675,
+      "low_rises_busy": 0,
+      "low_rises_recovery": 51
+    },
+    {
+      "busy_start_ns": 4120903025,
+      "busy_end_ns": 4319926350,
+      "low_rises_busy": 0,
+      "low_rises_recovery": 50
+    },
+    {
+      "busy_start_ns": 4436896425,
+      "busy_end_ns": 4635919275,
+      "low_rises_busy": 0,
+      "low_rises_recovery": 51
+    },
+    {
+      "busy_start_ns": 4752889850,
+      "busy_end_ns": 4951912925,
+      "low_rises_busy": 0,
+      "low_rises_recovery": 50
+    },
+    {
+      "busy_start_ns": 5068883275,
+      "busy_end_ns": 5267906350,
+      "low_rises_busy": 0,
+      "low_rises_recovery": 51
+    },
+    {
+      "busy_start_ns": 5384876675,
+      "busy_end_ns": 5583899525,
+      "low_rises_busy": 0,
+      "low_rises_recovery": 50
+    },
+    {
+      "busy_start_ns": 5700870000,
+      "busy_end_ns": 5899893425,
+      "low_rises_busy": 0,
+      "low_rises_recovery": 51
+    },
+    {
+      "busy_start_ns": 6016863525,
+      "busy_end_ns": 6215886350,
+      "low_rises_busy": 0,
+      "low_rises_recovery": 50
+    },
+    {
+      "busy_start_ns": 6332856925,
+      "busy_end_ns": 6531879775,
+      "low_rises_busy": 0,
+      "low_rises_recovery": 51
+    },
+    {
+      "busy_start_ns": 6648855100,
+      "busy_end_ns": 6847873675,
+      "low_rises_busy": 0,
+      "low_rises_recovery": 50
+    },
+    {
+      "busy_start_ns": 6964848525,
+      "busy_end_ns": 7163866850,
+      "low_rises_busy": 0,
+      "low_rises_recovery": 51
+    },
+    {
+      "busy_start_ns": 7280841925,
+      "busy_end_ns": 7479860525,
+      "low_rises_busy": 0,
+      "low_rises_recovery": 50
+    },
+    {
+      "busy_start_ns": 7596835350,
+      "busy_end_ns": 7795853675,
+      "low_rises_busy": 0,
+      "low_rises_recovery": 51
+    },
+    {
+      "busy_start_ns": 7912828775,
+      "busy_end_ns": 8111846850,
+      "low_rises_busy": 0,
+      "low_rises_recovery": 50
+    },
+    {
+      "busy_start_ns": 8228822175,
+      "busy_end_ns": 8427840775,
+      "low_rises_busy": 0,
+      "low_rises_recovery": 51
+    },
+    {
+      "busy_start_ns": 8544815600,
+      "busy_end_ns": 8743833675,
+      "low_rises_busy": 0,
+      "low_rises_recovery": 50
+    },
+    {
+      "busy_start_ns": 8860809025,
+      "busy_end_ns": 9059827100,
+      "low_rises_busy": 0,
+      "low_rises_recovery": 51
+    },
+    {
+      "busy_start_ns": 9176802425,
+      "busy_end_ns": 9375820525,
+      "low_rises_busy": 0,
+      "low_rises_recovery": 50
+    }
+  ],
+  "records": [
+    {
+      "i": "0",
+      "task": "low",
+      "delta_ms": "0"
+    },
+    {
+      "i": "0",
+      "task": "IDLE",
+      "delta_ms": "0"
+    },
+    {
+      "i": "0",
+      "busy_ms": "200",
+      "low_busy": "0",
+      "low_recovery": "101"
+    },
+    {
+      "i": "1",
+      "task": "low",
+      "delta_ms": "0"
+    },
+    {
+      "i": "1",
+      "task": "IDLE",
+      "delta_ms": "0"
+    },
+    {
+      "i": "1",
+      "busy_ms": "200",
+      "low_busy": "0",
+      "low_recovery": "101"
+    },
+    {
+      "i": "2",
+      "task": "low",
+      "delta_ms": "0"
+    },
+    {
+      "i": "2",
+      "task": "IDLE",
+      "delta_ms": "0"
+    },
+    {
+      "i": "2",
+      "busy_ms": "200",
+      "low_busy": "0",
+      "low_recovery": "101"
+    },
+    {
+      "i": "3",
+      "task": "low",
+      "delta_ms": "0"
+    },
+    {
+      "i": "3",
+      "task": "IDLE",
+      "delta_ms": "0"
+    },
+    {
+      "i": "3",
+      "busy_ms": "200",
+      "low_busy": "0",
+      "low_recovery": "101"
+    },
+    {
+      "i": "4",
+      "task": "low",
+      "delta_ms": "0"
+    },
+    {
+      "i": "4",
+      "task": "IDLE",
+      "delta_ms": "0"
+    },
+    {
+      "i": "4",
+      "busy_ms": "200",
+      "low_busy": "0",
+      "low_recovery": "101"
+    },
+    {
+      "i": "5",
+      "task": "low",
+      "delta_ms": "0"
+    },
+    {
+      "i": "5",
+      "task": "IDLE",
+      "delta_ms": "0"
+    },
+    {
+      "i": "5",
+      "busy_ms": "200",
+      "low_busy": "0",
+      "low_recovery": "101"
+    },
+    {
+      "i": "6",
+      "task": "low",
+      "delta_ms": "0"
+    },
+    {
+      "i": "6",
+      "task": "IDLE",
+      "delta_ms": "0"
+    },
+    {
+      "i": "6",
+      "busy_ms": "200",
+      "low_busy": "0",
+      "low_recovery": "101"
+    },
+    {
+      "i": "7",
+      "task": "low",
+      "delta_ms": "0"
+    },
+    {
+      "i": "7",
+      "task": "IDLE",
+      "delta_ms": "0"
+    },
+    {
+      "i": "7",
+      "busy_ms": "200",
+      "low_busy": "0",
+      "low_recovery": "101"
+    },
+    {
+      "i": "8",
+      "task": "low",
+      "delta_ms": "0"
+    },
+    {
+      "i": "8",
+      "task": "IDLE",
+      "delta_ms": "0"
+    },
+    {
+      "i": "8",
+      "busy_ms": "200",
+      "low_busy": "0",
+      "low_recovery": "101"
+    },
+    {
+      "i": "9",
+      "task": "low",
+      "delta_ms": "0"
+    },
+    {
+      "i": "9",
+      "task": "IDLE",
+      "delta_ms": "0"
+    },
+    {
+      "i": "9",
+      "busy_ms": "200",
+      "low_busy": "0",
+      "low_recovery": "101"
+    },
+    {
+      "i": "10",
+      "task": "low",
+      "delta_ms": "0"
+    },
+    {
+      "i": "10",
+      "task": "IDLE",
+      "delta_ms": "0"
+    },
+    {
+      "i": "10",
+      "busy_ms": "200",
+      "low_busy": "0",
+      "low_recovery": "101"
+    },
+    {
+      "i": "11",
+      "task": "low",
+      "delta_ms": "0"
+    },
+    {
+      "i": "11",
+      "task": "IDLE",
+      "delta_ms": "0"
+    },
+    {
+      "i": "11",
+      "busy_ms": "200",
+      "low_busy": "0",
+      "low_recovery": "101"
+    },
+    {
+      "i": "12",
+      "task": "low",
+      "delta_ms": "0"
+    },
+    {
+      "i": "12",
+      "task": "IDLE",
+      "delta_ms": "0"
+    },
+    {
+      "i": "12",
+      "busy_ms": "200",
+      "low_busy": "0",
+      "low_recovery": "101"
+    },
+    {
+      "i": "13",
+      "task": "low",
+      "delta_ms": "0"
+    },
+    {
+      "i": "13",
+      "task": "IDLE",
+      "delta_ms": "0"
+    },
+    {
+      "i": "13",
+      "busy_ms": "200",
+      "low_busy": "0",
+      "low_recovery": "101"
+    },
+    {
+      "i": "14",
+      "task": "low",
+      "delta_ms": "0"
+    },
+    {
+      "i": "14",
+      "task": "IDLE",
+      "delta_ms": "0"
+    },
+    {
+      "i": "14",
+      "busy_ms": "200",
+      "low_busy": "0",
+      "low_recovery": "101"
+    },
+    {
+      "i": "15",
+      "task": "low",
+      "delta_ms": "0"
+    },
+    {
+      "i": "15",
+      "task": "IDLE",
+      "delta_ms": "0"
+    },
+    {
+      "i": "15",
+      "busy_ms": "200",
+      "low_busy": "0",
+      "low_recovery": "101"
+    },
+    {
+      "i": "16",
+      "task": "low",
+      "delta_ms": "0"
+    },
+    {
+      "i": "16",
+      "task": "IDLE",
+      "delta_ms": "0"
+    },
+    {
+      "i": "16",
+      "busy_ms": "200",
+      "low_busy": "0",
+      "low_recovery": "101"
+    },
+    {
+      "i": "17",
+      "task": "low",
+      "delta_ms": "0"
+    },
+    {
+      "i": "17",
+      "task": "IDLE",
+      "delta_ms": "0"
+    },
+    {
+      "i": "17",
+      "busy_ms": "200",
+      "low_busy": "0",
+      "low_recovery": "101"
+    },
+    {
+      "i": "18",
+      "task": "low",
+      "delta_ms": "0"
+    },
+    {
+      "i": "18",
+      "task": "IDLE",
+      "delta_ms": "0"
+    },
+    {
+      "i": "18",
+      "busy_ms": "200",
+      "low_busy": "0",
+      "low_recovery": "101"
+    },
+    {
+      "i": "19",
+      "task": "low",
+      "delta_ms": "0"
+    },
+    {
+      "i": "19",
+      "task": "IDLE",
+      "delta_ms": "0"
+    },
+    {
+      "i": "19",
+      "busy_ms": "200",
+      "low_busy": "0",
+      "low_recovery": "101"
+    },
+    {
+      "i": "20",
+      "task": "low",
+      "delta_ms": "0"
+    },
+    {
+      "i": "20",
+      "task": "IDLE",
+      "delta_ms": "0"
+    },
+    {
+      "i": "20",
+      "busy_ms": "200",
+      "low_busy": "0",
+      "low_recovery": "101"
+    },
+    {
+      "i": "21",
+      "task": "low",
+      "delta_ms": "0"
+    },
+    {
+      "i": "21",
+      "task": "IDLE",
+      "delta_ms": "0"
+    },
+    {
+      "i": "21",
+      "busy_ms": "200",
+      "low_busy": "0",
+      "low_recovery": "101"
+    },
+    {
+      "i": "22",
+      "task": "low",
+      "delta_ms": "0"
+    },
+    {
+      "i": "22",
+      "task": "IDLE",
+      "delta_ms": "0"
+    },
+    {
+      "i": "22",
+      "busy_ms": "200",
+      "low_busy": "0",
+      "low_recovery": "101"
+    },
+    {
+      "i": "23",
+      "task": "low",
+      "delta_ms": "0"
+    },
+    {
+      "i": "23",
+      "task": "IDLE",
+      "delta_ms": "0"
+    },
+    {
+      "i": "23",
+      "busy_ms": "200",
+      "low_busy": "0",
+      "low_recovery": "101"
+    },
+    {
+      "i": "24",
+      "task": "low",
+      "delta_ms": "0"
+    },
+    {
+      "i": "24",
+      "task": "IDLE",
+      "delta_ms": "0"
+    },
+    {
+      "i": "24",
+      "busy_ms": "200",
+      "low_busy": "0",
+      "low_recovery": "101"
+    },
+    {
+      "i": "25",
+      "task": "low",
+      "delta_ms": "0"
+    },
+    {
+      "i": "25",
+      "task": "IDLE",
+      "delta_ms": "0"
+    },
+    {
+      "i": "25",
+      "busy_ms": "200",
+      "low_busy": "0",
+      "low_recovery": "101"
+    },
+    {
+      "i": "26",
+      "task": "low",
+      "delta_ms": "0"
+    },
+    {
+      "i": "26",
+      "task": "IDLE",
+      "delta_ms": "0"
+    },
+    {
+      "i": "26",
+      "busy_ms": "200",
+      "low_busy": "0",
+      "low_recovery": "101"
+    },
+    {
+      "i": "27",
+      "task": "low",
+      "delta_ms": "0"
+    },
+    {
+      "i": "27",
+      "task": "IDLE",
+      "delta_ms": "0"
+    },
+    {
+      "i": "27",
+      "busy_ms": "200",
+      "low_busy": "0",
+      "low_recovery": "101"
+    },
+    {
+      "i": "28",
+      "task": "low",
+      "delta_ms": "0"
+    },
+    {
+      "i": "28",
+      "task": "IDLE",
+      "delta_ms": "0"
+    },
+    {
+      "i": "28",
+      "busy_ms": "200",
+      "low_busy": "0",
+      "low_recovery": "101"
+    },
+    {
+      "i": "29",
+      "task": "low",
+      "delta_ms": "0"
+    },
+    {
+      "i": "29",
+      "task": "IDLE",
+      "delta_ms": "0"
+    },
+    {
+      "i": "29",
+      "busy_ms": "200",
+      "low_busy": "0",
+      "low_recovery": "101"
+    }
+  ],
+  "verified": true,
+  "task_tag_pct": {
+    "0": 29.434610862438895,
+    "1": 2.268036176384509,
+    "2": 0.0,
+    "3": 68.2973529611766
+  },
+  "chronology_first100": [
+    {
+      "start_ns": 9999150,
+      "end_ns": 221146250,
+      "task_code": 3
+    },
+    {
+      "start_ns": 221146250,
+      "end_ns": 221216800,
+      "task_code": 1
+    },
+    {
+      "start_ns": 221216800,
+      "end_ns": 222056475,
+      "task_code": 0
+    },
+    {
+      "start_ns": 222056475,
+      "end_ns": 222127475,
+      "task_code": 1
+    },
+    {
+      "start_ns": 222127475,
+      "end_ns": 223056450,
+      "task_code": 0
+    },
+    {
+      "start_ns": 223056450,
+      "end_ns": 223127450,
+      "task_code": 1
+    },
+    {
+      "start_ns": 223127450,
+      "end_ns": 224056425,
+      "task_code": 0
+    },
+    {
+      "start_ns": 224056425,
+      "end_ns": 224127425,
+      "task_code": 1
+    },
+    {
+      "start_ns": 224127425,
+      "end_ns": 225056400,
+      "task_code": 0
+    },
+    {
+      "start_ns": 225056400,
+      "end_ns": 225127400,
+      "task_code": 1
+    },
+    {
+      "start_ns": 225127400,
+      "end_ns": 226056400,
+      "task_code": 0
+    },
+    {
+      "start_ns": 226056400,
+      "end_ns": 226127400,
+      "task_code": 1
+    },
+    {
+      "start_ns": 226127400,
+      "end_ns": 227056375,
+      "task_code": 0
+    },
+    {
+      "start_ns": 227056375,
+      "end_ns": 227127375,
+      "task_code": 1
+    },
+    {
+      "start_ns": 227127375,
+      "end_ns": 228056350,
+      "task_code": 0
+    },
+    {
+      "start_ns": 228056350,
+      "end_ns": 228127350,
+      "task_code": 1
+    },
+    {
+      "start_ns": 228127350,
+      "end_ns": 229056325,
+      "task_code": 0
+    },
+    {
+      "start_ns": 229056325,
+      "end_ns": 229127325,
+      "task_code": 1
+    },
+    {
+      "start_ns": 229127325,
+      "end_ns": 230056300,
+      "task_code": 0
+    },
+    {
+      "start_ns": 230056300,
+      "end_ns": 230127300,
+      "task_code": 1
+    },
+    {
+      "start_ns": 230127300,
+      "end_ns": 231056275,
+      "task_code": 0
+    },
+    {
+      "start_ns": 231056275,
+      "end_ns": 231127275,
+      "task_code": 1
+    },
+    {
+      "start_ns": 231127275,
+      "end_ns": 232056275,
+      "task_code": 0
+    },
+    {
+      "start_ns": 232056275,
+      "end_ns": 232127275,
+      "task_code": 1
+    },
+    {
+      "start_ns": 232127275,
+      "end_ns": 233056250,
+      "task_code": 0
+    },
+    {
+      "start_ns": 233056250,
+      "end_ns": 233127250,
+      "task_code": 1
+    },
+    {
+      "start_ns": 233127250,
+      "end_ns": 234056225,
+      "task_code": 0
+    },
+    {
+      "start_ns": 234056225,
+      "end_ns": 234127225,
+      "task_code": 1
+    },
+    {
+      "start_ns": 234127225,
+      "end_ns": 235056200,
+      "task_code": 0
+    },
+    {
+      "start_ns": 235056200,
+      "end_ns": 235127200,
+      "task_code": 1
+    },
+    {
+      "start_ns": 235127200,
+      "end_ns": 236056175,
+      "task_code": 0
+    },
+    {
+      "start_ns": 236056175,
+      "end_ns": 236127175,
+      "task_code": 1
+    },
+    {
+      "start_ns": 236127175,
+      "end_ns": 237056150,
+      "task_code": 0
+    },
+    {
+      "start_ns": 237056150,
+      "end_ns": 237127150,
+      "task_code": 1
+    },
+    {
+      "start_ns": 237127150,
+      "end_ns": 238056150,
+      "task_code": 0
+    },
+    {
+      "start_ns": 238056150,
+      "end_ns": 238127150,
+      "task_code": 1
+    },
+    {
+      "start_ns": 238127150,
+      "end_ns": 239056125,
+      "task_code": 0
+    },
+    {
+      "start_ns": 239056125,
+      "end_ns": 239127125,
+      "task_code": 1
+    },
+    {
+      "start_ns": 239127125,
+      "end_ns": 240056100,
+      "task_code": 0
+    },
+    {
+      "start_ns": 240056100,
+      "end_ns": 240127100,
+      "task_code": 1
+    },
+    {
+      "start_ns": 240127100,
+      "end_ns": 241056075,
+      "task_code": 0
+    },
+    {
+      "start_ns": 241056075,
+      "end_ns": 241127075,
+      "task_code": 1
+    },
+    {
+      "start_ns": 241127075,
+      "end_ns": 242056050,
+      "task_code": 0
+    },
+    {
+      "start_ns": 242056050,
+      "end_ns": 242127050,
+      "task_code": 1
+    },
+    {
+      "start_ns": 242127050,
+      "end_ns": 243056025,
+      "task_code": 0
+    },
+    {
+      "start_ns": 243056025,
+      "end_ns": 243127025,
+      "task_code": 1
+    },
+    {
+      "start_ns": 243127025,
+      "end_ns": 244056025,
+      "task_code": 0
+    },
+    {
+      "start_ns": 244056025,
+      "end_ns": 244127025,
+      "task_code": 1
+    },
+    {
+      "start_ns": 244127025,
+      "end_ns": 245056000,
+      "task_code": 0
+    },
+    {
+      "start_ns": 245056000,
+      "end_ns": 245127000,
+      "task_code": 1
+    },
+    {
+      "start_ns": 245127000,
+      "end_ns": 246055975,
+      "task_code": 0
+    },
+    {
+      "start_ns": 246055975,
+      "end_ns": 246126975,
+      "task_code": 1
+    },
+    {
+      "start_ns": 246126975,
+      "end_ns": 247055950,
+      "task_code": 0
+    },
+    {
+      "start_ns": 247055950,
+      "end_ns": 247126950,
+      "task_code": 1
+    },
+    {
+      "start_ns": 247126950,
+      "end_ns": 248055925,
+      "task_code": 0
+    },
+    {
+      "start_ns": 248055925,
+      "end_ns": 248126925,
+      "task_code": 1
+    },
+    {
+      "start_ns": 248126925,
+      "end_ns": 249055900,
+      "task_code": 0
+    },
+    {
+      "start_ns": 249055900,
+      "end_ns": 249126900,
+      "task_code": 1
+    },
+    {
+      "start_ns": 249126900,
+      "end_ns": 250055900,
+      "task_code": 0
+    },
+    {
+      "start_ns": 250055900,
+      "end_ns": 250126900,
+      "task_code": 1
+    },
+    {
+      "start_ns": 250126900,
+      "end_ns": 251055875,
+      "task_code": 0
+    },
+    {
+      "start_ns": 251055875,
+      "end_ns": 251126875,
+      "task_code": 1
+    },
+    {
+      "start_ns": 251126875,
+      "end_ns": 252055850,
+      "task_code": 0
+    },
+    {
+      "start_ns": 252055850,
+      "end_ns": 252126850,
+      "task_code": 1
+    },
+    {
+      "start_ns": 252126850,
+      "end_ns": 253055825,
+      "task_code": 0
+    },
+    {
+      "start_ns": 253055825,
+      "end_ns": 253126825,
+      "task_code": 1
+    },
+    {
+      "start_ns": 253126825,
+      "end_ns": 254055800,
+      "task_code": 0
+    },
+    {
+      "start_ns": 254055800,
+      "end_ns": 254126800,
+      "task_code": 1
+    },
+    {
+      "start_ns": 254126800,
+      "end_ns": 255055775,
+      "task_code": 0
+    },
+    {
+      "start_ns": 255055775,
+      "end_ns": 255126775,
+      "task_code": 1
+    },
+    {
+      "start_ns": 255126775,
+      "end_ns": 256055775,
+      "task_code": 0
+    },
+    {
+      "start_ns": 256055775,
+      "end_ns": 256126775,
+      "task_code": 1
+    },
+    {
+      "start_ns": 256126775,
+      "end_ns": 257055750,
+      "task_code": 0
+    },
+    {
+      "start_ns": 257055750,
+      "end_ns": 257126750,
+      "task_code": 1
+    },
+    {
+      "start_ns": 257126750,
+      "end_ns": 258055725,
+      "task_code": 0
+    },
+    {
+      "start_ns": 258055725,
+      "end_ns": 258126725,
+      "task_code": 1
+    },
+    {
+      "start_ns": 258126725,
+      "end_ns": 259055700,
+      "task_code": 0
+    },
+    {
+      "start_ns": 259055700,
+      "end_ns": 259126700,
+      "task_code": 1
+    },
+    {
+      "start_ns": 259126700,
+      "end_ns": 260055675,
+      "task_code": 0
+    },
+    {
+      "start_ns": 260055675,
+      "end_ns": 260126675,
+      "task_code": 1
+    },
+    {
+      "start_ns": 260126675,
+      "end_ns": 261055650,
+      "task_code": 0
+    },
+    {
+      "start_ns": 261055650,
+      "end_ns": 261126650,
+      "task_code": 1
+    },
+    {
+      "start_ns": 261126650,
+      "end_ns": 262055650,
+      "task_code": 0
+    },
+    {
+      "start_ns": 262055650,
+      "end_ns": 262126650,
+      "task_code": 1
+    },
+    {
+      "start_ns": 262126650,
+      "end_ns": 263055625,
+      "task_code": 0
+    },
+    {
+      "start_ns": 263055625,
+      "end_ns": 263126625,
+      "task_code": 1
+    },
+    {
+      "start_ns": 263126625,
+      "end_ns": 264055600,
+      "task_code": 0
+    },
+    {
+      "start_ns": 264055600,
+      "end_ns": 264126600,
+      "task_code": 1
+    },
+    {
+      "start_ns": 264126600,
+      "end_ns": 265055575,
+      "task_code": 0
+    },
+    {
+      "start_ns": 265055575,
+      "end_ns": 265126575,
+      "task_code": 1
+    },
+    {
+      "start_ns": 265126575,
+      "end_ns": 266055550,
+      "task_code": 0
+    },
+    {
+      "start_ns": 266055550,
+      "end_ns": 266126550,
+      "task_code": 1
+    },
+    {
+      "start_ns": 266126550,
+      "end_ns": 267055525,
+      "task_code": 0
+    },
+    {
+      "start_ns": 267055525,
+      "end_ns": 267126525,
+      "task_code": 1
+    },
+    {
+      "start_ns": 267126525,
+      "end_ns": 268055525,
+      "task_code": 0
+    },
+    {
+      "start_ns": 268055525,
+      "end_ns": 268126525,
+      "task_code": 1
+    },
+    {
+      "start_ns": 268126525,
+      "end_ns": 269055500,
+      "task_code": 0
+    },
+    {
+      "start_ns": 269055500,
+      "end_ns": 269126500,
+      "task_code": 1
+    },
+    {
+      "start_ns": 269126500,
+      "end_ns": 270055475,
+      "task_code": 0
+    },
+    {
+      "start_ns": 270055475,
+      "end_ns": 270126475,
+      "task_code": 1
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "utc": "2026-11-24T22:13:18.195409+00:00",
+  "source_stand": "rtos-P825-S3",
+  "collector_state": "captured_pending_native_vcd",
+  "collector_valid": true,
+  "MCUms": 455327,
+  "UART_crosscheck": {
+    "raw_lines": 4515,
+    "native_decoded_lines": 4517,
+    "missing_raw_lines_in_vcd": [],
+    "missing_count": 0
+  },
+  "ELF_SHA256": "8dadadbfd5404180b5669ceb791800b136b16ed417cb67d7bd764c81d5a5d50a",
+  "VCD_SHA256": "0477ac6698f08104db2928c757d3a9ed771d141f0626d0817ed56c49dce884d0",
+  "ownedStop_export_verified": true
+}

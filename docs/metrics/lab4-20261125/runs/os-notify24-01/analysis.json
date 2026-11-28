@@ -1,0 +1,45 @@
+{
+  "run": "runs/os-notify24-01",
+  "vcd_sha256": "7b83d0a963f9de63f2543fdcede08c5ea838d18440aface58fcb1d21f51525b6",
+  "raw_sha256": "02ab54aa03c08cc2e62707127b429e2dead2f373cdac291a7867521e2641c631",
+  "vcd_channels": {
+    "D0": 121,
+    "D1": 121,
+    "D2": 11338,
+    "D3": 5577,
+    "D4": 5565,
+    "D5": 123,
+    "D6": 183,
+    "D7": 213
+  },
+  "channel_mapping": {
+    "PA11": "D0",
+    "PA12": "D1",
+    "PA2": "D2",
+    "PA9": "D3",
+    "PB0": "D4",
+    "PB1": "D5",
+    "PB2": "D6",
+    "PA10": "D7"
+  },
+  "uart": {
+    "raw_lines": 62,
+    "native_decoded_lines": 62,
+    "missing_raw_lines_in_vcd": [],
+    "missing_count": 0
+  },
+  "stats": {},
+  "SYSTEM": [],
+  "HEALTH": [],
+  "TASK": [],
+  "OS": [],
+  "AUDIT": [],
+  "RXDIAG": [],
+  "events": [],
+  "commits": [],
+  "sample_count": 0,
+  "sample_error_count": 0,
+  "scope": "Wokwi model; spans include waits/interruptions; taskruntimeHAL1ms quantized; no pureusefulCPU inferred",
+  "stats_latest": {},
+  "stats_snapshots": []
+}

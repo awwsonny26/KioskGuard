@@ -1,0 +1,74 @@
+{
+  "updated_utc": "2026-11-25T00:23:38.674924+00:00",
+  "phase": 2,
+  "hypotheses": [
+    {
+      "id": "H1",
+      "status": "environment-limited",
+      "verdict": "ConditionalRAM-residenterasehypothesisnotresolved",
+      "evidence": [
+        "private/comparison-20261125/reused-flash-probe.json",
+        "runs/lab3-Q825-FR-observed-01/audit-operations.json",
+        "runs/rtos-P825-FR-01/audit-operations.json"
+      ],
+      "result": "NoRAM-residentcriticalpathmeasured;ownprobeHAL_OKerase retainedprogrammedbytes;currentrotationsfailedatgen65. Cannotinfer≤25msphysicalerasebenefitfromthismodel."
+    },
+    {
+      "id": "H2",
+      "status": "failed",
+      "verdict": "Reductionnotconfirmedatmatched100cmd/slevel",
+      "evidence": [
+        "runs/lab3-Q825-boundary-01/boundary-results.json",
+        "runs/rtos-P825-boundary-01/boundary-results.json"
+      ],
+      "result": "Matched~100cmd/s level:RXdrop0both,queue_drop287/366(+79/+27.5%). Wholeplans queue11876/1203 butRXdrop13160/130310; upstream loss prevents overall throughput benefit claim. RTOS intermediatelevel3 HEALTHmissing; no fabricated perstage delta.",
+      "public_result": "Спростовано на зіставному ступені близько100cmd/s: RX drop=0 в обох, queue drop287→366 (+79; +27,5\\%). За весь план queue drop11876/1203, але RX drop13160/130310: втрати перемістилися до прийому. Проміжний HEALTH RTOS не отримано; приріст окремого ступеня не відновлювався припущенням."
+    },
+    {
+      "id": "H3",
+      "status": "verified",
+      "verdict": "Confirmedforpaired25NovS3",
+      "evidence": [
+        "runs/lab3-Q825-S3-01/S3.result.json",
+        "runs/rtos-P825-S3-01/S3.result.json",
+        "runs/lab3-Q825-S3-01/product-results.json",
+        "runs/rtos-P825-S3-01/product-results.json"
+      ],
+      "result": "191ACKeach:max31.386075/23.10965ms;45PIRduring45exportsall≤200ms,max48.920956/46.955580999999995ms;CRLFcompleteends"
+    },
+    {
+      "id": "H4",
+      "status": "failed",
+      "verdict": "Reductiontargetrejected",
+      "evidence": [
+        "runs/lab3-Q825-FR-observed-01/product-results.json",
+        "runs/rtos-P825-FR-01/product-results.json",
+        "runs/lab3-Q825-FR-observed-01/audit-operations.json",
+        "runs/rtos-P825-FR-01/audit-operations.json"
+      ],
+      "result": "64commits each; empiricalnearest-rankp99=30/45ms,delta+15ms/+50%;target≤24msnotmet. Both514auditmarkers=512programsteps+2eraseattempts; notsuccessfuleraseproof."
+    },
+    {
+      "id": "H5",
+      "status": "verified",
+      "verdict": "Confirmedforcurrentminimalconfiguration",
+      "evidence": [
+        "memory-costs-Q825.json",
+        "runs/rtos-P825-S3-01/analysis.json"
+      ],
+      "result": "Flash28504/28672,RAM11016/12288includingreserves;taskstackfree71/235/25/59words;heapfree/min856/4800."
+    },
+    {
+      "id": "H6",
+      "status": "verified",
+      "verdict": "Twomethodsretainedwithmeasuredlimits;pureCPUclaimnotestablished",
+      "evidence": [
+        "runs/lab3-Q825-S1-01/analysis.json",
+        "runs/rtos-P825-S1-02/analysis.json",
+        "runs/rtos-P825-S3-01/S3.result.json",
+        "comparison-20261125.json"
+      ],
+      "result": "S1IMUinternalavg1756/1754us vsnative1738.163748/1737.335656us, differentmarkers/windows about1%;range_errors0. SysTickwrapper4.766822%containskernel4.206761%;HAL1msper-task allocationbiasedwithsubtickcontextintervals;neitherGPIOtagsnorHALstatsispureusefulCPU."
+    }
+  ]
+}

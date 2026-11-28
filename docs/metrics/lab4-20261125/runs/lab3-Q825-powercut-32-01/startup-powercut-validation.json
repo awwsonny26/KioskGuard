@@ -1,0 +1,212 @@
+{
+  "ELF_SHA256": "f590fce01599ede617ef5132aa32283ace665a380d6b937c8135ce19d3eff636",
+  "VCD_SHA256": "57b8ea730da6e6f3bf391ae1df35e62e96e67aeb696abd6af43568562434742b",
+  "scenario": "powercut-recovery",
+  "samples": 61,
+  "audit_boot": [
+    {
+      "valid": "1",
+      "gen": "64",
+      "invalid": "1",
+      "failed": "0",
+      "imu_us": "9000",
+      "adc_us": "9000",
+      "pir_us": "9000"
+    }
+  ],
+  "events": [
+    {
+      "seq": "1",
+      "t": "81",
+      "type": "BASELINE_PENDING",
+      "mode": "CONTROL",
+      "severity": "INFO",
+      "ax": "0",
+      "ay": "0",
+      "az": "1000",
+      "adc": "1000",
+      "metric": "0"
+    },
+    {
+      "seq": "2",
+      "t": "2085",
+      "type": "BASELINE_READY",
+      "mode": "CONTROL",
+      "severity": "INFO",
+      "ax": "0",
+      "ay": "0",
+      "az": "1000",
+      "adc": "1000",
+      "metric": "1000"
+    }
+  ],
+  "raw_observed_boots": 0,
+  "native_observed_boots": 1,
+  "method": "Primary full native decoded UART plus hash-checked network subset; every raw line crosschecked. Missing RFC prefix is kept as observed, never rewritten. Host elapsed is not MCU time.",
+  "image_identity": {
+    "source_run": "runs/lab3-Q825-FR-observed-01",
+    "raw_sha256": "78d057b07f3bfaf23631dd591003c4616cb9ae8d476683d7580201bbdb2e4017",
+    "exported_image_sha256": "1af486ff753450cd3aa014e3b7da0153c244f4ab32fe6a947c25811d41888bc6",
+    "latest_committed_generation": 64,
+    "latest_slot": 63,
+    "next_generation": 65,
+    "present_bytes": 32,
+    "expected_generation": 64,
+    "scope": "Preserved own model flash restarted after host-controlled page rotation and torn next audit-save image; not live physical brownout."
+  },
+  "expected_counter_snapshot": {
+    "near": 13,
+    "shock": 13,
+    "moved": 13,
+    "light": 12,
+    "errors": 0,
+    "service_changes": 13
+  },
+  "observed_first_audit": {
+    "gen": "64",
+    "committed": "64",
+    "near": "13",
+    "shock": "13",
+    "moved": "13",
+    "light": "12",
+    "errors": "0",
+    "service_changes": "13",
+    "busy": "0",
+    "dirty": "0",
+    "failed": "0",
+    "invalid": "1",
+    "coalesced": "0"
+  },
+  "recovery_commands": [
+    {
+      "command": "audit save",
+      "seen_on_wire": 1,
+      "audit_response": {
+        "start_ns": 7522544125,
+        "end_ns": 7536252206,
+        "text": "AUDIT gen=65 committed=64 near=13 shock=13 moved=13 light=12 errors=0 service_changes=13 busy=1 dirty=0 failed=1 invalid=1 coalesced=0",
+        "terminator": "CRLF"
+      }
+    },
+    {
+      "command": "audit retry",
+      "seen_on_wire": 1,
+      "audit_response": {
+        "start_ns": 9577196575,
+        "end_ns": 9590912481,
+        "text": "AUDIT gen=65 committed=64 near=13 shock=13 moved=13 light=12 errors=0 service_changes=13 busy=1 dirty=0 failed=1 invalid=1 coalesced=0",
+        "terminator": "CRLF"
+      }
+    }
+  ],
+  "audit_failure_observations": [
+    {
+      "gen": "65",
+      "committed": "64",
+      "near": "13",
+      "shock": "13",
+      "moved": "13",
+      "light": "12",
+      "errors": "0",
+      "service_changes": "13",
+      "busy": "1",
+      "dirty": "0",
+      "failed": "1",
+      "invalid": "1",
+      "coalesced": "0"
+    },
+    {
+      "gen": "65",
+      "committed": "64",
+      "near": "13",
+      "shock": "13",
+      "moved": "13",
+      "light": "12",
+      "errors": "0",
+      "service_changes": "13",
+      "busy": "1",
+      "dirty": "0",
+      "failed": "1",
+      "invalid": "1",
+      "coalesced": "0"
+    },
+    {
+      "gen": "65",
+      "committed": "64",
+      "near": "13",
+      "shock": "13",
+      "moved": "13",
+      "light": "12",
+      "errors": "0",
+      "service_changes": "13",
+      "busy": "1",
+      "dirty": "0",
+      "failed": "1",
+      "invalid": "1",
+      "coalesced": "0"
+    },
+    {
+      "gen": "65",
+      "committed": "64",
+      "near": "13",
+      "shock": "13",
+      "moved": "13",
+      "light": "12",
+      "errors": "0",
+      "service_changes": "13",
+      "busy": "1",
+      "dirty": "0",
+      "failed": "1",
+      "invalid": "1",
+      "coalesced": "0"
+    },
+    {
+      "gen": "65",
+      "committed": "64",
+      "near": "13",
+      "shock": "13",
+      "moved": "13",
+      "light": "12",
+      "errors": "0",
+      "service_changes": "13",
+      "busy": "1",
+      "dirty": "0",
+      "failed": "1",
+      "invalid": "1",
+      "coalesced": "0"
+    },
+    {
+      "gen": "65",
+      "committed": "64",
+      "near": "13",
+      "shock": "13",
+      "moved": "13",
+      "light": "12",
+      "errors": "0",
+      "service_changes": "13",
+      "busy": "1",
+      "dirty": "0",
+      "failed": "1",
+      "invalid": "1",
+      "coalesced": "0"
+    }
+  ],
+  "journal_requirement_status": "failed_erase_observed",
+  "scope": "MCU restart from own exported storage image with controlled partial/complete next record; host image construction models a cut. No live brownout, erase completion or retention across simulator processes inferred.",
+  "checks": {
+    "raw_hash": true,
+    "collector_completed": true,
+    "native_all_raw": true,
+    "one_native_boot": true,
+    "no_fatal": true,
+    "expected_committed_generation": true,
+    "valid_mount": true,
+    "whole_counter_snapshot": true,
+    "control_after_restart": true,
+    "event_sequence_restarts": true,
+    "baseline_reestablished": true,
+    "recovery_commands_executed": true,
+    "post_recovery_progress": true
+  },
+  "verified": true
+}

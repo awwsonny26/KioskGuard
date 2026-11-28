@@ -1,0 +1,1404 @@
+{
+  "run": "runs/rtos-P825-startup-missing-01",
+  "vcd_sha256": "ddff75b11fb4b9f581685bcaf270017a11084f266c8e1725a7c28d0cd2fe9a9c",
+  "raw_sha256": "09e2d8e88bcaacca49b6950b76324bc5e326f62abb23298ab7c0685c2609b9e0",
+  "vcd_channels": {
+    "D0": 2323,
+    "D1": 17,
+    "D2": 53160,
+    "D3": 366,
+    "D4": 1,
+    "D5": 1049,
+    "D6": 285264,
+    "D7": 1
+  },
+  "channel_mapping": {
+    "PA6": "D0",
+    "PA8": "D1",
+    "PA2": "D2",
+    "PA3": "D3",
+    "PA1": "D4",
+    "PA4": "D5",
+    "PB9": "D6",
+    "PA7": "D7"
+  },
+  "uart": {
+    "raw_lines": 116,
+    "native_decoded_lines": 118,
+    "missing_raw_lines_in_vcd": [],
+    "missing_count": 0
+  },
+  "stats": {
+    "command": {
+      "name": "command",
+      "n": "9306",
+      "min_us": "18",
+      "avg_us": "19",
+      "max_us": "258",
+      "jitter_min_ms": "0",
+      "jitter_max_ms": "7",
+      "skipped": "1177",
+      "late": "689"
+    },
+    "pir": {
+      "name": "pir",
+      "n": "524",
+      "min_us": "17",
+      "avg_us": "18",
+      "max_us": "35",
+      "jitter_min_ms": "-1",
+      "jitter_max_ms": "0",
+      "skipped": "0",
+      "late": "0"
+    },
+    "adc": {
+      "name": "adc",
+      "n": "210",
+      "min_us": "79",
+      "avg_us": "79",
+      "max_us": "95",
+      "jitter_min_ms": "0",
+      "jitter_max_ms": "0",
+      "skipped": "0",
+      "late": "0"
+    },
+    "imu": {
+      "name": "imu",
+      "n": "378",
+      "min_us": "145",
+      "avg_us": "1732",
+      "max_us": "5091",
+      "jitter_min_ms": "0",
+      "jitter_max_ms": "0",
+      "skipped": "0",
+      "late": "0"
+    },
+    "policy": {
+      "name": "policy",
+      "n": "2102",
+      "min_us": "42",
+      "avg_us": "118",
+      "max_us": "565",
+      "jitter_min_ms": "-2",
+      "jitter_max_ms": "5",
+      "skipped": "4",
+      "late": "2"
+    },
+    "audit": {
+      "name": "audit",
+      "n": "8699",
+      "min_us": "17",
+      "avg_us": "26",
+      "max_us": "1598",
+      "jitter_min_ms": "0",
+      "jitter_max_ms": "9",
+      "skipped": "1845",
+      "late": "1027"
+    },
+    "heartbeat": {
+      "name": "heartbeat",
+      "n": "10",
+      "min_us": "21",
+      "avg_us": "21",
+      "max_us": "21",
+      "jitter_min_ms": "-5",
+      "jitter_max_ms": "5",
+      "skipped": "0",
+      "late": "0"
+    },
+    "output": {
+      "name": "output",
+      "n": "9362",
+      "min_us": "18",
+      "avg_us": "43",
+      "max_us": "1377",
+      "jitter_min_ms": "0",
+      "jitter_max_ms": "7",
+      "skipped": "1210",
+      "late": "519"
+    }
+  },
+  "SYSTEM": [
+    {
+      "foreground_permille": "156",
+      "stack_used": "640",
+      "heap_peak": "0",
+      "range_errors": "0",
+      "cpu": "freertos"
+    },
+    {
+      "foreground_permille": "156",
+      "stack_used": "640",
+      "heap_peak": "0",
+      "range_errors": "0",
+      "cpu": "freertos"
+    }
+  ],
+  "HEALTH": [
+    {
+      "t": "11520",
+      "slice_n": "33043",
+      "slice_min_us": "0",
+      "slice_avg_us": "347",
+      "slice_max_us": "21000",
+      "cmd_n": "2",
+      "cmd_max_us": "0",
+      "event_age_ms": "12",
+      "queue_drop": "0",
+      "bus_flags": "0",
+      "bus_pos": "0"
+    },
+    {
+      "t": "15540",
+      "slice_n": "44447",
+      "slice_min_us": "0",
+      "slice_avg_us": "348",
+      "slice_max_us": "21000",
+      "cmd_n": "5",
+      "cmd_max_us": "0",
+      "event_age_ms": "12",
+      "queue_drop": "0",
+      "bus_flags": "0",
+      "bus_pos": "0"
+    }
+  ],
+  "TASK": [
+    {
+      "name": "service",
+      "priority": "2",
+      "runtime_ms": "825",
+      "stack_free_words": "239",
+      "state": "0"
+    },
+    {
+      "name": "journal",
+      "priority": "1",
+      "runtime_ms": "7945",
+      "stack_free_words": "25",
+      "state": "1"
+    },
+    {
+      "name": "IDLE",
+      "priority": "0",
+      "runtime_ms": "5405",
+      "stack_free_words": "59",
+      "state": "1"
+    },
+    {
+      "name": "sensors",
+      "priority": "3",
+      "runtime_ms": "1369",
+      "stack_free_words": "71",
+      "state": "2"
+    }
+  ],
+  "OS": [
+    {
+      "t": "15598",
+      "total_ms": "15547",
+      "tick_hz": "1000",
+      "ticks": "15547",
+      "switches": "68287",
+      "heap_total": "4800",
+      "free": "856",
+      "min_free": "856",
+      "msp_used": "640",
+      "lock_timeout": "0",
+      "range_errors": "0"
+    }
+  ],
+  "AUDIT": [
+    {
+      "gen": "1",
+      "committed": "1",
+      "near": "0",
+      "shock": "0",
+      "moved": "0",
+      "light": "0",
+      "errors": "1",
+      "service_changes": "0",
+      "busy": "0",
+      "dirty": "0",
+      "failed": "0",
+      "invalid": "0",
+      "coalesced": "0"
+    }
+  ],
+  "RXDIAG": [
+    {
+      "bytes": "20",
+      "errors": "0",
+      "drop": "0",
+      "armfail": "0",
+      "retry": "0",
+      "pending": "0",
+      "recorded": "0",
+      "first": "0",
+      "state": "0",
+      "err": "0",
+      "dispatch": "0",
+      "line": "health",
+      "ore": "0"
+    },
+    {
+      "bytes": "59",
+      "errors": "0",
+      "drop": "0",
+      "armfail": "0",
+      "retry": "0",
+      "pending": "0",
+      "recorded": "0",
+      "first": "0",
+      "state": "0",
+      "err": "0",
+      "dispatch": "0",
+      "line": "tasks",
+      "ore": "0"
+    }
+  ],
+  "events": [
+    {
+      "seq": "1",
+      "t": "49",
+      "type": "BASELINE_PENDING",
+      "mode": "CONTROL",
+      "severity": "INFO",
+      "ax": "0",
+      "ay": "0",
+      "az": "0",
+      "adc": "1000",
+      "metric": "0"
+    },
+    {
+      "seq": "2",
+      "t": "51",
+      "type": "SENSOR_ERROR",
+      "mode": "CONTROL",
+      "severity": "ERROR",
+      "ax": "0",
+      "ay": "0",
+      "az": "0",
+      "adc": "1000",
+      "metric": "1"
+    },
+    {
+      "seq": "3",
+      "t": "3035",
+      "type": "SENSOR_RECOVERED",
+      "mode": "CONTROL",
+      "severity": "INFO",
+      "ax": "0",
+      "ay": "0",
+      "az": "1000",
+      "adc": "1000",
+      "metric": "0"
+    },
+    {
+      "seq": "4",
+      "t": "5036",
+      "type": "BASELINE_READY",
+      "mode": "CONTROL",
+      "severity": "INFO",
+      "ax": "0",
+      "ay": "0",
+      "az": "1000",
+      "adc": "1000",
+      "metric": "1000"
+    }
+  ],
+  "commits": [
+    {
+      "t": "78",
+      "gen": "1",
+      "event_t": "51",
+      "latency_ms": "27"
+    }
+  ],
+  "sample_count": 51,
+  "sample_error_count": 6,
+  "scope": "Wokwi model; spans include waits/interruptions; taskruntimeHAL1ms quantized; no pureusefulCPU inferred",
+  "stats_latest": {
+    "command": {
+      "name": "command",
+      "n": "13539",
+      "min_us": "18",
+      "avg_us": "20",
+      "max_us": "3352",
+      "jitter_min_ms": "0",
+      "jitter_max_ms": "7",
+      "skipped": "2079",
+      "late": "1205"
+    },
+    "pir": {
+      "name": "pir",
+      "n": "781",
+      "min_us": "17",
+      "avg_us": "18",
+      "max_us": "35",
+      "jitter_min_ms": "-1",
+      "jitter_max_ms": "1",
+      "skipped": "0",
+      "late": "0"
+    },
+    "adc": {
+      "name": "adc",
+      "n": "312",
+      "min_us": "79",
+      "avg_us": "80",
+      "max_us": "102",
+      "jitter_min_ms": "-1",
+      "jitter_max_ms": "1",
+      "skipped": "0",
+      "late": "0"
+    },
+    "imu": {
+      "name": "imu",
+      "n": "635",
+      "min_us": "145",
+      "avg_us": "1733",
+      "max_us": "5091",
+      "jitter_min_ms": "0",
+      "jitter_max_ms": "0",
+      "skipped": "0",
+      "late": "0"
+    },
+    "policy": {
+      "name": "policy",
+      "n": "3129",
+      "min_us": "42",
+      "avg_us": "132",
+      "max_us": "585",
+      "jitter_min_ms": "-3",
+      "jitter_max_ms": "5",
+      "skipped": "4",
+      "late": "2"
+    },
+    "audit": {
+      "name": "audit",
+      "n": "12539",
+      "min_us": "17",
+      "avg_us": "27",
+      "max_us": "1598",
+      "jitter_min_ms": "0",
+      "jitter_max_ms": "14",
+      "skipped": "3141",
+      "late": "1763"
+    },
+    "heartbeat": {
+      "name": "heartbeat",
+      "n": "15",
+      "min_us": "21",
+      "avg_us": "21",
+      "max_us": "21",
+      "jitter_min_ms": "-5",
+      "jitter_max_ms": "5",
+      "skipped": "0",
+      "late": "0"
+    },
+    "output": {
+      "name": "output",
+      "n": "13587",
+      "min_us": "18",
+      "avg_us": "44",
+      "max_us": "2389",
+      "jitter_min_ms": "0",
+      "jitter_max_ms": "7",
+      "skipped": "2120",
+      "late": "878"
+    }
+  },
+  "stats_snapshots": [
+    {
+      "name": "command",
+      "n": "9306",
+      "min_us": "18",
+      "avg_us": "19",
+      "max_us": "258",
+      "jitter_min_ms": "0",
+      "jitter_max_ms": "7",
+      "skipped": "1177",
+      "late": "689"
+    },
+    {
+      "name": "pir",
+      "n": "524",
+      "min_us": "17",
+      "avg_us": "18",
+      "max_us": "35",
+      "jitter_min_ms": "-1",
+      "jitter_max_ms": "0",
+      "skipped": "0",
+      "late": "0"
+    },
+    {
+      "name": "adc",
+      "n": "210",
+      "min_us": "79",
+      "avg_us": "79",
+      "max_us": "95",
+      "jitter_min_ms": "0",
+      "jitter_max_ms": "0",
+      "skipped": "0",
+      "late": "0"
+    },
+    {
+      "name": "imu",
+      "n": "378",
+      "min_us": "145",
+      "avg_us": "1732",
+      "max_us": "5091",
+      "jitter_min_ms": "0",
+      "jitter_max_ms": "0",
+      "skipped": "0",
+      "late": "0"
+    },
+    {
+      "name": "policy",
+      "n": "2102",
+      "min_us": "42",
+      "avg_us": "118",
+      "max_us": "565",
+      "jitter_min_ms": "-2",
+      "jitter_max_ms": "5",
+      "skipped": "4",
+      "late": "2"
+    },
+    {
+      "name": "audit",
+      "n": "8699",
+      "min_us": "17",
+      "avg_us": "26",
+      "max_us": "1598",
+      "jitter_min_ms": "0",
+      "jitter_max_ms": "9",
+      "skipped": "1845",
+      "late": "1027"
+    },
+    {
+      "name": "heartbeat",
+      "n": "10",
+      "min_us": "21",
+      "avg_us": "21",
+      "max_us": "21",
+      "jitter_min_ms": "-5",
+      "jitter_max_ms": "5",
+      "skipped": "0",
+      "late": "0"
+    },
+    {
+      "name": "output",
+      "n": "9362",
+      "min_us": "18",
+      "avg_us": "43",
+      "max_us": "1377",
+      "jitter_min_ms": "0",
+      "jitter_max_ms": "7",
+      "skipped": "1210",
+      "late": "519"
+    },
+    {
+      "name": "command",
+      "n": "13539",
+      "min_us": "18",
+      "avg_us": "20",
+      "max_us": "3352",
+      "jitter_min_ms": "0",
+      "jitter_max_ms": "7",
+      "skipped": "2079",
+      "late": "1205"
+    },
+    {
+      "name": "pir",
+      "n": "781",
+      "min_us": "17",
+      "avg_us": "18",
+      "max_us": "35",
+      "jitter_min_ms": "-1",
+      "jitter_max_ms": "1",
+      "skipped": "0",
+      "late": "0"
+    },
+    {
+      "name": "adc",
+      "n": "312",
+      "min_us": "79",
+      "avg_us": "80",
+      "max_us": "102",
+      "jitter_min_ms": "-1",
+      "jitter_max_ms": "1",
+      "skipped": "0",
+      "late": "0"
+    },
+    {
+      "name": "imu",
+      "n": "635",
+      "min_us": "145",
+      "avg_us": "1733",
+      "max_us": "5091",
+      "jitter_min_ms": "0",
+      "jitter_max_ms": "0",
+      "skipped": "0",
+      "late": "0"
+    },
+    {
+      "name": "policy",
+      "n": "3129",
+      "min_us": "42",
+      "avg_us": "132",
+      "max_us": "585",
+      "jitter_min_ms": "-3",
+      "jitter_max_ms": "5",
+      "skipped": "4",
+      "late": "2"
+    },
+    {
+      "name": "audit",
+      "n": "12539",
+      "min_us": "17",
+      "avg_us": "27",
+      "max_us": "1598",
+      "jitter_min_ms": "0",
+      "jitter_max_ms": "14",
+      "skipped": "3141",
+      "late": "1763"
+    },
+    {
+      "name": "heartbeat",
+      "n": "15",
+      "min_us": "21",
+      "avg_us": "21",
+      "max_us": "21",
+      "jitter_min_ms": "-5",
+      "jitter_max_ms": "5",
+      "skipped": "0",
+      "late": "0"
+    },
+    {
+      "name": "output",
+      "n": "13587",
+      "min_us": "18",
+      "avg_us": "44",
+      "max_us": "2389",
+      "jitter_min_ms": "0",
+      "jitter_max_ms": "7",
+      "skipped": "2120",
+      "late": "878"
+    }
+  ],
+  "UART_endpoint_method": "First payload start through last terminator stop; adjacent CRLF includes LF. RX LF-only unchanged. Native bytes preserved.",
+  "native_window": {
+    "first_mcu_ms": 500,
+    "last_mcu_ms": 25500,
+    "start_ns": 505660375,
+    "end_ns": 25505297025,
+    "quiet_end_ns": 25505297025,
+    "full_raw_interval_covered": true
+  },
+  "imu": {
+    "spans_us": {
+      "n": 1126,
+      "min_us": 127.3,
+      "avg_us": 1715.1701154529308,
+      "max_us": 5074.275,
+      "p99_us": 1732.8
+    },
+    "periods_us": {
+      "n": 1125,
+      "min_us": 19401.225,
+      "avg_us": 21746.079,
+      "max_us": 999986.4,
+      "p99_us": 20446.95
+    }
+  },
+  "audit": {
+    "spans_us": {
+      "n": 0
+    },
+    "periods_us": {
+      "n": 0
+    }
+  },
+  "adc": {
+    "spans_us": {
+      "n": 500,
+      "min_us": 57.475,
+      "avg_us": 59.85545,
+      "max_us": 82.45,
+      "p99_us": 75.325
+    },
+    "periods_us": {
+      "n": 499,
+      "min_us": 48227.1,
+      "avg_us": 49998.844639278555,
+      "max_us": 51775.575,
+      "p99_us": 50402.7
+    }
+  },
+  "PIR_pairs": [],
+  "PIR_policy_latency": {
+    "n": 0
+  },
+  "PIR_full_uart_latency": {
+    "n": 0
+  },
+  "uart_tx_records": [
+    {
+      "start_ns": 8782450,
+      "end_ns": 17553256,
+      "text": "BOOT project=KioskGuard lab=4 source=candidate-spans-20261101 timer=HALms_TIM3 FreeRTOS=11.1.0",
+      "terminator": "CRLF"
+    },
+    {
+      "start_ns": 17866500,
+      "end_ns": 23712256,
+      "text": "SELFTEST device=MPU6050 status=NACK id_expected=0x68 range_g=4",
+      "terminator": "CRLF"
+    },
+    {
+      "start_ns": 23981625,
+      "end_ns": 28181931,
+      "text": "SELFTEST device=LDR status=READABLE adc=1000",
+      "terminator": "CRLF"
+    },
+    {
+      "start_ns": 28388525,
+      "end_ns": 32314881,
+      "text": "SELFTEST device=PIR status=READABLE out=0",
+      "terminator": "CRLF"
+    },
+    {
+      "start_ns": 32367225,
+      "end_ns": 34104281,
+      "text": "STM32C031C6 ready",
+      "terminator": "CRLF"
+    },
+    {
+      "start_ns": 46158400,
+      "end_ns": 53562456,
+      "text": "AUDIT_BOOT valid=0 gen=0 invalid=0 failed=0 imu_us=4000 adc_us=4000 pir_us=4000",
+      "terminator": "CRLF"
+    },
+    {
+      "start_ns": 56743975,
+      "end_ns": 66819806,
+      "text": "EVENT seq=1 t=49 type=BASELINE_PENDING mode=CONTROL severity=INFO ax=0 ay=0 az=0 adc=1000 metric=0",
+      "terminator": "CRLF"
+    },
+    {
+      "start_ns": 68653725,
+      "end_ns": 78426706,
+      "text": "EVENT seq=2 t=51 type=SENSOR_ERROR mode=CONTROL severity=ERROR ax=0 ay=0 az=0 adc=1000 metric=1",
+      "terminator": "CRLF"
+    },
+    {
+      "start_ns": 83609400,
+      "end_ns": 88034906,
+      "text": "COMMIT t=78 gen=1 event_t=51 latency_ms=27",
+      "terminator": "CRLF"
+    },
+    {
+      "start_ns": 105398950,
+      "end_ns": 110732556,
+      "text": "CLOCK_CHECK coarse_us=100000 hal_ms=100 supported=1",
+      "terminator": "CRLF"
+    },
+    {
+      "start_ns": 505660375,
+      "end_ns": 514222606,
+      "text": "SAMPLE t=500 ax=0 ay=0 az=0 adc=1000 pir=0 imu=NACK ready=0 base_adc=0 mode=CONTROL",
+      "terminator": "CRLF"
+    },
+    {
+      "start_ns": 1005663700,
+      "end_ns": 1014326856,
+      "text": "SAMPLE t=1000 ax=0 ay=0 az=0 adc=1000 pir=0 imu=NACK ready=0 base_adc=0 mode=CONTROL",
+      "terminator": "CRLF"
+    },
+    {
+      "start_ns": 1035534325,
+      "end_ns": 1037033731,
+      "text": "tick 1 t=1031",
+      "terminator": "CRLF"
+    },
+    {
+      "start_ns": 1505654025,
+      "end_ns": 1514317206,
+      "text": "SAMPLE t=1500 ax=0 ay=0 az=0 adc=1000 pir=0 imu=NACK ready=0 base_adc=0 mode=CONTROL",
+      "terminator": "CRLF"
+    },
+    {
+      "start_ns": 2005652125,
+      "end_ns": 2014315306,
+      "text": "SAMPLE t=2000 ax=0 ay=0 az=0 adc=1000 pir=0 imu=NACK ready=0 base_adc=0 mode=CONTROL",
+      "terminator": "CRLF"
+    },
+    {
+      "start_ns": 2035537500,
+      "end_ns": 2037036831,
+      "text": "tick 2 t=2031",
+      "terminator": "CRLF"
+    },
+    {
+      "start_ns": 2505642950,
+      "end_ns": 2514306131,
+      "text": "SAMPLE t=2500 ax=0 ay=0 az=0 adc=1000 pir=0 imu=NACK ready=0 base_adc=0 mode=CONTROL",
+      "terminator": "CRLF"
+    },
+    {
+      "start_ns": 3005637525,
+      "end_ns": 3014300831,
+      "text": "SAMPLE t=3000 ax=0 ay=0 az=0 adc=1000 pir=0 imu=NACK ready=0 base_adc=0 mode=CONTROL",
+      "terminator": "CRLF"
+    },
+    {
+      "start_ns": 3042700000,
+      "end_ns": 3053280381,
+      "text": "EVENT seq=3 t=3035 type=SENSOR_RECOVERED mode=CONTROL severity=INFO ax=0 ay=0 az=1000 adc=1000 metric=0",
+      "terminator": "CRLF"
+    },
+    {
+      "start_ns": 3054349500,
+      "end_ns": 3055848906,
+      "text": "tick 3 t=3049",
+      "terminator": "CRLF"
+    },
+    {
+      "start_ns": 3505704850,
+      "end_ns": 3514468806,
+      "text": "SAMPLE t=3500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=0 base_adc=0 mode=CONTROL",
+      "terminator": "CRLF"
+    },
+    {
+      "start_ns": 4005693450,
+      "end_ns": 4014457631,
+      "text": "SAMPLE t=4000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=0 base_adc=0 mode=CONTROL",
+      "terminator": "CRLF"
+    },
+    {
+      "start_ns": 4035344825,
+      "end_ns": 4036844231,
+      "text": "tick 4 t=4030",
+      "terminator": "CRLF"
+    },
+    {
+      "start_ns": 4505683775,
+      "end_ns": 4514447981,
+      "text": "SAMPLE t=4500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=0 base_adc=0 mode=CONTROL",
+      "terminator": "CRLF"
+    },
+    {
+      "start_ns": 5005674350,
+      "end_ns": 5014438256,
+      "text": "SAMPLE t=5000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=0 base_adc=0 mode=CONTROL",
+      "terminator": "CRLF"
+    },
+    {
+      "start_ns": 5035322225,
+      "end_ns": 5036821631,
+      "text": "tick 5 t=5030",
+      "terminator": "CRLF"
+    },
+    {
+      "start_ns": 5043187575,
+      "end_ns": 5053868656,
+      "text": "EVENT seq=4 t=5036 type=BASELINE_READY mode=CONTROL severity=INFO ax=0 ay=0 az=1000 adc=1000 metric=1000",
+      "terminator": "CRLF"
+    },
+    {
+      "start_ns": 5505687450,
+      "end_ns": 5514754356,
+      "text": "SAMPLE t=5500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL",
+      "terminator": "CRLF"
+    },
+    {
+      "start_ns": 6005678025,
+      "end_ns": 6014744931,
+      "text": "SAMPLE t=6000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL",
+      "terminator": "CRLF"
+    },
+    {
+      "start_ns": 6035225400,
+      "end_ns": 6036724806,
+      "text": "tick 6 t=6030",
+      "terminator": "CRLF"
+    },
+    {
+      "start_ns": 6505665875,
+      "end_ns": 6514732706,
+      "text": "SAMPLE t=6500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL",
+      "terminator": "CRLF"
+    },
+    {
+      "start_ns": 7005657450,
+      "end_ns": 7014724356,
+      "text": "SAMPLE t=7000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL",
+      "terminator": "CRLF"
+    },
+    {
+      "start_ns": 7035204825,
+      "end_ns": 7036704231,
+      "text": "tick 7 t=7030",
+      "terminator": "CRLF"
+    },
+    {
+      "start_ns": 7505647275,
+      "end_ns": 7514714181,
+      "text": "SAMPLE t=7500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL",
+      "terminator": "CRLF"
+    },
+    {
+      "start_ns": 8005634125,
+      "end_ns": 8014701031,
+      "text": "SAMPLE t=8000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL",
+      "terminator": "CRLF"
+    },
+    {
+      "start_ns": 8035627250,
+      "end_ns": 8037126431,
+      "text": "tick 8 t=8031",
+      "terminator": "CRLF"
+    },
+    {
+      "start_ns": 8505625200,
+      "end_ns": 8514692106,
+      "text": "SAMPLE t=8500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL",
+      "terminator": "CRLF"
+    },
+    {
+      "start_ns": 9005614775,
+      "end_ns": 9014681681,
+      "text": "SAMPLE t=9000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL",
+      "terminator": "CRLF"
+    },
+    {
+      "start_ns": 9034909900,
+      "end_ns": 9036409306,
+      "text": "tick 9 t=9030",
+      "terminator": "CRLF"
+    },
+    {
+      "start_ns": 9505606125,
+      "end_ns": 9514673031,
+      "text": "SAMPLE t=9500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL",
+      "terminator": "CRLF"
+    },
+    {
+      "start_ns": 10005608200,
+      "end_ns": 10014776006,
+      "text": "SAMPLE t=10000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL",
+      "terminator": "CRLF"
+    },
+    {
+      "start_ns": 10035138325,
+      "end_ns": 10036839531,
+      "text": "tick 10 t=10030",
+      "terminator": "CRLF"
+    },
+    {
+      "start_ns": 10505596525,
+      "end_ns": 10514764106,
+      "text": "SAMPLE t=10500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL",
+      "terminator": "CRLF"
+    },
+    {
+      "start_ns": 10519173725,
+      "end_ns": 10530366906,
+      "text": "STAT name=command n=9306 min_us=18 avg_us=19 max_us=258 jitter_min_ms=0 jitter_max_ms=7 skipped=1177 late=689",
+      "terminator": "CRLF"
+    },
+    {
+      "start_ns": 10532515225,
+      "end_ns": 10542701731,
+      "text": "STAT name=pir n=524 min_us=17 avg_us=18 max_us=35 jitter_min_ms=-1 jitter_max_ms=0 skipped=0 late=0",
+      "terminator": "CRLF"
+    },
+    {
+      "start_ns": 10544084225,
+      "end_ns": 10554160106,
+      "text": "STAT name=adc n=210 min_us=79 avg_us=79 max_us=95 jitter_min_ms=0 jitter_max_ms=0 skipped=0 late=0",
+      "terminator": "CRLF"
+    },
+    {
+      "start_ns": 10555860775,
+      "end_ns": 10566450481,
+      "text": "STAT name=imu n=378 min_us=145 avg_us=1732 max_us=5091 jitter_min_ms=0 jitter_max_ms=0 skipped=0 late=0",
+      "terminator": "CRLF"
+    },
+    {
+      "start_ns": 10568860975,
+      "end_ns": 10579642931,
+      "text": "STAT name=policy n=2102 min_us=42 avg_us=118 max_us=565 jitter_min_ms=-2 jitter_max_ms=5 skipped=4 late=2",
+      "terminator": "CRLF"
+    },
+    {
+      "start_ns": 10583297400,
+      "end_ns": 10594483031,
+      "text": "STAT name=audit n=8699 min_us=17 avg_us=26 max_us=1598 jitter_min_ms=0 jitter_max_ms=9 skipped=1845 late=1027",
+      "terminator": "CRLF"
+    },
+    {
+      "start_ns": 10595769400,
+      "end_ns": 10606460481,
+      "text": "STAT name=heartbeat n=10 min_us=21 avg_us=21 max_us=21 jitter_min_ms=-5 jitter_max_ms=5 skipped=0 late=0",
+      "terminator": "CRLF"
+    },
+    {
+      "start_ns": 10609030100,
+      "end_ns": 10620214981,
+      "text": "STAT name=output n=9362 min_us=18 avg_us=43 max_us=1377 jitter_min_ms=0 jitter_max_ms=7 skipped=1210 late=519",
+      "terminator": "CRLF"
+    },
+    {
+      "start_ns": 10623913300,
+      "end_ns": 10632677256,
+      "text": "SYSTEM foreground_permille=156 stack_used=640 heap_peak=0 range_errors=0 cpu=freertos",
+      "terminator": "CRLF"
+    },
+    {
+      "start_ns": 11005587100,
+      "end_ns": 11014754681,
+      "text": "SAMPLE t=11000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL",
+      "terminator": "CRLF"
+    },
+    {
+      "start_ns": 11035117225,
+      "end_ns": 11036818431,
+      "text": "tick 11 t=11030",
+      "terminator": "CRLF"
+    },
+    {
+      "start_ns": 11505577450,
+      "end_ns": 11514745256,
+      "text": "SAMPLE t=11500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL",
+      "terminator": "CRLF"
+    },
+    {
+      "start_ns": 11526500000,
+      "end_ns": 11541933006,
+      "text": "HEALTH t=11520 slice_n=33043 slice_min_us=0 slice_avg_us=347 slice_max_us=21000 cmd_n=2 cmd_max_us=0 event_age_ms=12 queue_drop=0 bus_flags=0 bus_pos=0",
+      "terminator": "CRLF"
+    },
+    {
+      "start_ns": 12005566025,
+      "end_ns": 12014733606,
+      "text": "SAMPLE t=12000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL",
+      "terminator": "CRLF"
+    },
+    {
+      "start_ns": 12035096150,
+      "end_ns": 12036797356,
+      "text": "tick 12 t=12030",
+      "terminator": "CRLF"
+    },
+    {
+      "start_ns": 12505556350,
+      "end_ns": 12514723931,
+      "text": "SAMPLE t=12500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL",
+      "terminator": "CRLF"
+    },
+    {
+      "start_ns": 12535514225,
+      "end_ns": 12547920531,
+      "text": "RXDIAG bytes=20 errors=0 drop=0 armfail=0 retry=0 pending=0 recorded=0 first=0 state=0 err=0 dispatch=0 line=health ore=0",
+      "terminator": "CRLF"
+    },
+    {
+      "start_ns": 13005543950,
+      "end_ns": 13014711756,
+      "text": "SAMPLE t=13000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL",
+      "terminator": "CRLF"
+    },
+    {
+      "start_ns": 13035091325,
+      "end_ns": 13036792531,
+      "text": "tick 13 t=13030",
+      "terminator": "CRLF"
+    },
+    {
+      "start_ns": 13505534275,
+      "end_ns": 13514701856,
+      "text": "SAMPLE t=13500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL",
+      "terminator": "CRLF"
+    },
+    {
+      "start_ns": 14005525350,
+      "end_ns": 14014692931,
+      "text": "SAMPLE t=14000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL",
+      "terminator": "CRLF"
+    },
+    {
+      "start_ns": 14035055475,
+      "end_ns": 14036756681,
+      "text": "tick 14 t=14030",
+      "terminator": "CRLF"
+    },
+    {
+      "start_ns": 14505514200,
+      "end_ns": 14514682006,
+      "text": "SAMPLE t=14500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL",
+      "terminator": "CRLF"
+    },
+    {
+      "start_ns": 15005505275,
+      "end_ns": 15014672856,
+      "text": "SAMPLE t=15000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL",
+      "terminator": "CRLF"
+    },
+    {
+      "start_ns": 15035066400,
+      "end_ns": 15036767606,
+      "text": "tick 15 t=15030",
+      "terminator": "CRLF"
+    },
+    {
+      "start_ns": 15505493600,
+      "end_ns": 15514661181,
+      "text": "SAMPLE t=15500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL",
+      "terminator": "CRLF"
+    },
+    {
+      "start_ns": 15546179750,
+      "end_ns": 15561613631,
+      "text": "HEALTH t=15540 slice_n=44447 slice_min_us=0 slice_avg_us=348 slice_max_us=21000 cmd_n=5 cmd_max_us=0 event_age_ms=12 queue_drop=0 bus_flags=0 bus_pos=0",
+      "terminator": "CRLF"
+    },
+    {
+      "start_ns": 15563520650,
+      "end_ns": 15570972956,
+      "text": "TASK name=service priority=2 runtime_ms=825 stack_free_words=239 state=0",
+      "terminator": "CRLF"
+    },
+    {
+      "start_ns": 15572434475,
+      "end_ns": 15579886581,
+      "text": "TASK name=journal priority=1 runtime_ms=7945 stack_free_words=25 state=1",
+      "terminator": "CRLF"
+    },
+    {
+      "start_ns": 15583621475,
+      "end_ns": 15590771256,
+      "text": "TASK name=IDLE priority=0 runtime_ms=5405 stack_free_words=59 state=1",
+      "terminator": "CRLF"
+    },
+    {
+      "start_ns": 15592136300,
+      "end_ns": 15599593081,
+      "text": "TASK name=sensors priority=3 runtime_ms=1369 stack_free_words=71 state=2",
+      "terminator": "CRLF"
+    },
+    {
+      "start_ns": 15604555550,
+      "end_ns": 15619474131,
+      "text": "OS t=15598 total_ms=15547 tick_hz=1000 ticks=15547 switches=68287 heap_total=4800 free=856 min_free=856 msp_used=640 lock_timeout=0 range_errors=0",
+      "terminator": "CRLF"
+    },
+    {
+      "start_ns": 15624860600,
+      "end_ns": 15637155856,
+      "text": "RXDIAG bytes=59 errors=0 drop=0 armfail=0 retry=0 pending=0 recorded=0 first=0 state=0 err=0 dispatch=0 line=tasks ore=0",
+      "terminator": "CRLF"
+    },
+    {
+      "start_ns": 15638977575,
+      "end_ns": 15651987056,
+      "text": "AUDIT gen=1 committed=1 near=0 shock=0 moved=0 light=0 errors=1 service_changes=0 busy=0 dirty=0 failed=0 invalid=0 coalesced=0",
+      "terminator": "CRLF"
+    },
+    {
+      "start_ns": 15653714775,
+      "end_ns": 15665210681,
+      "text": "STAT name=command n=13539 min_us=18 avg_us=20 max_us=3352 jitter_min_ms=0 jitter_max_ms=7 skipped=2079 late=1205",
+      "terminator": "CRLF"
+    },
+    {
+      "start_ns": 15666507750,
+      "end_ns": 15676684356,
+      "text": "STAT name=pir n=781 min_us=17 avg_us=18 max_us=35 jitter_min_ms=-1 jitter_max_ms=1 skipped=0 late=0",
+      "terminator": "CRLF"
+    },
+    {
+      "start_ns": 15678452000,
+      "end_ns": 15688739006,
+      "text": "STAT name=adc n=312 min_us=79 avg_us=80 max_us=102 jitter_min_ms=-1 jitter_max_ms=1 skipped=0 late=0",
+      "terminator": "CRLF"
+    },
+    {
+      "start_ns": 15690617250,
+      "end_ns": 15701206606,
+      "text": "STAT name=imu n=635 min_us=145 avg_us=1733 max_us=5091 jitter_min_ms=0 jitter_max_ms=0 skipped=0 late=0",
+      "terminator": "CRLF"
+    },
+    {
+      "start_ns": 15703878725,
+      "end_ns": 15714660756,
+      "text": "STAT name=policy n=3129 min_us=42 avg_us=132 max_us=585 jitter_min_ms=-3 jitter_max_ms=5 skipped=4 late=2",
+      "terminator": "CRLF"
+    },
+    {
+      "start_ns": 15716283225,
+      "end_ns": 15727673256,
+      "text": "STAT name=audit n=12539 min_us=17 avg_us=27 max_us=1598 jitter_min_ms=0 jitter_max_ms=14 skipped=3141 late=1763",
+      "terminator": "CRLF"
+    },
+    {
+      "start_ns": 15729874425,
+      "end_ns": 15740560456,
+      "text": "STAT name=heartbeat n=15 min_us=21 avg_us=21 max_us=21 jitter_min_ms=-5 jitter_max_ms=5 skipped=0 late=0",
+      "terminator": "CRLF"
+    },
+    {
+      "start_ns": 15743808625,
+      "end_ns": 15755095081,
+      "text": "STAT name=output n=13587 min_us=18 avg_us=44 max_us=2389 jitter_min_ms=0 jitter_max_ms=7 skipped=2120 late=878",
+      "terminator": "CRLF"
+    },
+    {
+      "start_ns": 15756890100,
+      "end_ns": 15765661956,
+      "text": "SYSTEM foreground_permille=156 stack_used=640 heap_peak=0 range_errors=0 cpu=freertos",
+      "terminator": "CRLF"
+    },
+    {
+      "start_ns": 16005485700,
+      "end_ns": 16014653506,
+      "text": "SAMPLE t=16000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL",
+      "terminator": "CRLF"
+    },
+    {
+      "start_ns": 16035047325,
+      "end_ns": 16036748456,
+      "text": "tick 16 t=16030",
+      "terminator": "CRLF"
+    },
+    {
+      "start_ns": 16505476775,
+      "end_ns": 16514644356,
+      "text": "SAMPLE t=16500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL",
+      "terminator": "CRLF"
+    },
+    {
+      "start_ns": 17005466350,
+      "end_ns": 17014633931,
+      "text": "SAMPLE t=17000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL",
+      "terminator": "CRLF"
+    },
+    {
+      "start_ns": 17034996475,
+      "end_ns": 17036697681,
+      "text": "tick 17 t=17030",
+      "terminator": "CRLF"
+    },
+    {
+      "start_ns": 17505456950,
+      "end_ns": 17514624756,
+      "text": "SAMPLE t=17500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL",
+      "terminator": "CRLF"
+    },
+    {
+      "start_ns": 18005445775,
+      "end_ns": 18014613356,
+      "text": "SAMPLE t=18000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL",
+      "terminator": "CRLF"
+    },
+    {
+      "start_ns": 18035008650,
+      "end_ns": 18036709781,
+      "text": "tick 18 t=18030",
+      "terminator": "CRLF"
+    },
+    {
+      "start_ns": 18505436600,
+      "end_ns": 18514604181,
+      "text": "SAMPLE t=18500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL",
+      "terminator": "CRLF"
+    },
+    {
+      "start_ns": 19005427200,
+      "end_ns": 19014594756,
+      "text": "SAMPLE t=19000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL",
+      "terminator": "CRLF"
+    },
+    {
+      "start_ns": 19034968575,
+      "end_ns": 19036669781,
+      "text": "tick 19 t=19030",
+      "terminator": "CRLF"
+    },
+    {
+      "start_ns": 19505415525,
+      "end_ns": 19514583106,
+      "text": "SAMPLE t=19500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL",
+      "terminator": "CRLF"
+    },
+    {
+      "start_ns": 20005409100,
+      "end_ns": 20014576681,
+      "text": "SAMPLE t=20000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL",
+      "terminator": "CRLF"
+    },
+    {
+      "start_ns": 20034946725,
+      "end_ns": 20036647931,
+      "text": "tick 20 t=20030",
+      "terminator": "CRLF"
+    },
+    {
+      "start_ns": 20505396950,
+      "end_ns": 20514564506,
+      "text": "SAMPLE t=20500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL",
+      "terminator": "CRLF"
+    },
+    {
+      "start_ns": 21005387525,
+      "end_ns": 21014555106,
+      "text": "SAMPLE t=21000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL",
+      "terminator": "CRLF"
+    },
+    {
+      "start_ns": 21034925150,
+      "end_ns": 21036626356,
+      "text": "tick 21 t=21030",
+      "terminator": "CRLF"
+    },
+    {
+      "start_ns": 21505377625,
+      "end_ns": 21514545181,
+      "text": "SAMPLE t=21500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL",
+      "terminator": "CRLF"
+    },
+    {
+      "start_ns": 22005367950,
+      "end_ns": 22014535506,
+      "text": "SAMPLE t=22000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL",
+      "terminator": "CRLF"
+    },
+    {
+      "start_ns": 22034936075,
+      "end_ns": 22036637281,
+      "text": "tick 22 t=22030",
+      "terminator": "CRLF"
+    },
+    {
+      "start_ns": 22505356775,
+      "end_ns": 22514524356,
+      "text": "SAMPLE t=22500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL",
+      "terminator": "CRLF"
+    },
+    {
+      "start_ns": 23005348375,
+      "end_ns": 23014515956,
+      "text": "SAMPLE t=23000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL",
+      "terminator": "CRLF"
+    },
+    {
+      "start_ns": 23034886000,
+      "end_ns": 23036587206,
+      "text": "tick 23 t=23030",
+      "terminator": "CRLF"
+    },
+    {
+      "start_ns": 23505337200,
+      "end_ns": 23514504756,
+      "text": "SAMPLE t=23500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL",
+      "terminator": "CRLF"
+    },
+    {
+      "start_ns": 24005325275,
+      "end_ns": 24014492856,
+      "text": "SAMPLE t=24000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL",
+      "terminator": "CRLF"
+    },
+    {
+      "start_ns": 24034862900,
+      "end_ns": 24036564106,
+      "text": "tick 24 t=24030",
+      "terminator": "CRLF"
+    },
+    {
+      "start_ns": 24505315625,
+      "end_ns": 24514483181,
+      "text": "SAMPLE t=24500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL",
+      "terminator": "CRLF"
+    },
+    {
+      "start_ns": 25005305700,
+      "end_ns": 25014473256,
+      "text": "SAMPLE t=25000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL",
+      "terminator": "CRLF"
+    },
+    {
+      "start_ns": 25034843325,
+      "end_ns": 25036544531,
+      "text": "tick 25 t=25030",
+      "terminator": "CRLF"
+    },
+    {
+      "start_ns": 25505297025,
+      "end_ns": 25514464631,
+      "text": "SAMPLE t=25500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL",
+      "terminator": "CRLF"
+    },
+    {
+      "start_ns": 26005288125,
+      "end_ns": 26014455706,
+      "text": "SAMPLE t=26000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL",
+      "terminator": "CRLF"
+    },
+    {
+      "start_ns": 26035297750,
+      "end_ns": 26036998956,
+      "text": "tick 26 t=26031",
+      "terminator": "CRLF"
+    }
+  ],
+  "uart_rx_records": [
+    {
+      "start_ns": 10516773050,
+      "end_ns": 10517294281,
+      "text": "stats",
+      "terminator": "single_CR_or_LF"
+    },
+    {
+      "start_ns": 11523484575,
+      "end_ns": 11524092681,
+      "text": "health",
+      "terminator": "single_CR_or_LF"
+    },
+    {
+      "start_ns": 12525095450,
+      "end_ns": 12534016731,
+      "text": "rxdiag",
+      "terminator": "single_CR_or_LF"
+    },
+    {
+      "start_ns": 15541725850,
+      "end_ns": 15542247056,
+      "text": "stats",
+      "terminator": "single_CR_or_LF"
+    },
+    {
+      "start_ns": 15542247150,
+      "end_ns": 15542855231,
+      "text": "health",
+      "terminator": "single_CR_or_LF"
+    },
+    {
+      "start_ns": 15542855300,
+      "end_ns": 15543984656,
+      "text": "audit status",
+      "terminator": "single_CR_or_LF"
+    },
+    {
+      "start_ns": 15543984750,
+      "end_ns": 15544592831,
+      "text": "rxdiag",
+      "terminator": "single_CR_or_LF"
+    },
+    {
+      "start_ns": 15544592900,
+      "end_ns": 15545114106,
+      "text": "tasks",
+      "terminator": "single_CR_or_LF"
+    }
+  ]
+}

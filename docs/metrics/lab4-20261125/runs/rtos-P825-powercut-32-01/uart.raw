@@ -1,0 +1,209 @@
+BOOT project=KioskGuard lab=4 source=candidate-spans-20261101 timer=HALms_TIM3 FreeRTOS=11.1.0
+SELFTEST device=MPU6050 status=OK id_expected=0x68 range_g=4
+SELFTEST device=LDR status=READABLE adc=1000
+SELFTEST device=PIR status=READABLE out=0
+STM32C031C6 ready
+AUDIT_BOOT valid=1 gen=64 invalid=1 failed=0 imu_us=9000 adc_us=9000 pir_us=9000
+EVENT seq=1 t=81 type=BASELINE_PENDING mode=CONTROL severity=INFO ax=0 ay=0 az=1000 adc=1000 metric=0
+CLOCK_CHECK coarse_us=99000 hal_ms=100 supported=1
+SAMPLE t=500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=0 base_adc=0 mode=CONTROL
+SAMPLE t=1000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=0 base_adc=0 mode=CONTROL
+tick 1 t=1037
+SAMPLE t=1500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=0 base_adc=0 mode=CONTROL
+SAMPLE t=2000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=0 base_adc=0 mode=CONTROL
+tick 2 t=2037
+EVENT seq=2 t=2084 type=BASELINE_READY mode=CONTROL severity=INFO ax=0 ay=0 az=1000 adc=1000 metric=1000
+SAMPLE t=2500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+SAMPLE t=3000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+tick 3 t=3037
+SAMPLE t=3500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+AUDIT gen=64 committed=64 near=13 shock=13 moved=13 light=12 errors=0 service_changes=13 busy=0 dirty=0 failed=0 invalid=1 coalesced=0
+SAMPLE t=4000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+tick 4 t=4037
+SAMPLE t=4500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+HEALTH t=4521 slice_n=12655 slice_min_us=0 slice_avg_us=354 slice_max_us=48000 cmd_n=2 cmd_max_us=1000 event_age_ms=3 queue_drop=0 bus_flags=0 bus_pos=0
+SAMPLE t=5000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+tick 5 t=5037
+SAMPLE t=5500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+TASK name=service priority=3 runtime_ms=238 stack_free_words=239 state=0
+TASK name=journal priority=1 runtime_ms=2016 stack_free_words=31 state=1
+TASK name=IDLE priority=0 runtime_ms=2587 stack_free_words=59 state=1
+TASK name=sensors priority=3 runtime_ms=681 stack_free_words=80 state=2
+OS t=5559 total_ms=5524 tick_hz=1000 ticks=5477 switches=22341 heap_total=4800 free=856 min_free=856 msp_used=624 lock_timeout=0 range_errors=0
+SAMPLE t=6000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+tick 6 t=6037
+SAMPLE t=6500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+RXDIAG bytes=33 errors=0 drop=0 armfail=0 retry=0 pending=0 recorded=0 first=0 state=0 err=0 dispatch=0 line=tasks ore=0
+SAMPLE t=7000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+tick 7 t=7037
+SAMPLE t=7500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+AUDIT gen=64 committed=64 near=13 shock=13 moved=13 light=12 errors=0 service_changes=13 busy=0 dirty=1 failed=0 invalid=1 coalesced=0
+SAMPLE t=8000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+tick 8 t=8037
+SAMPLE t=8500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+AUDIT gen=65 committed=64 near=13 shock=13 moved=13 light=12 errors=0 service_changes=13 busy=1 dirty=0 failed=1 invalid=1 coalesced=0
+SAMPLE t=9000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+tick 9 t=9037
+SAMPLE t=9500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+AUDIT gen=64 committed=64 near=13 shock=13 moved=13 light=12 errors=0 service_changes=13 busy=0 dirty=1 failed=0 invalid=1 coalesced=0
+SAMPLE t=10000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+tick 10 t=10038
+SAMPLE t=10500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+AUDIT gen=65 committed=64 near=13 shock=13 moved=13 light=12 errors=0 service_changes=13 busy=1 dirty=0 failed=1 invalid=1 coalesced=0
+SAMPLE t=11000 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+tick 11 t=11037
+SAMPLE t=11500 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+EXPORT slot=0 ok=1 data=4b474133410000000d0000000d0000000d0000000c000000000000000d000000ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+EXPORT slot=1 ok=1 data=ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+EXPORT slot=2 ok=1 data=ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+EXPORT slot=3 ok=1 data=ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+EXPORT slot=4 ok=1 data=ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+EXPORT slot=5 ok=1 data=ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+EXPORT slot=6 ok=1 data=ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+EXPORT slot=7 ok=1 data=ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+EXPORT slot=8 ok=1 data=ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+EXPORT slot=9 ok=1 data=ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+EXPORT slot=10 ok=1 data=ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+EXPORT slot=11 ok=1 data=ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+EXPORT slot=12 ok=1 data=ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+EXPORT slot=13 ok=1 data=ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+EXPORT slot=14 ok=1 data=ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+EXPORT slot=15 ok=1 data=ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+EXPORT slot=16 ok=1 data=ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+EXPORT slot=17 ok=1 data=ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+EXPORT slot=18 ok=1 data=ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+EXPORT slot=19 ok=1 data=ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+EXPORT slot=20 ok=1 data=ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+EXPORT slot=21 ok=1 data=ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+EXPORT slot=22 ok=1 data=ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+EXPORT slot=23 ok=1 data=ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+EXPORT slot=24 ok=1 data=ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+EXPORT slot=25 ok=1 data=ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+EXPORT slot=26 ok=1 data=ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+EXPORT slot=27 ok=1 data=ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+EXPORT slot=28 ok=1 data=ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+EXPORT slot=29 ok=1 data=ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+EXPORT slot=30 ok=1 data=ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+EXPORT slot=31 ok=1 data=ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+EXPORT slot=32 ok=1 data=4b474133210000000700000007000000060000000600000000000000070000000100000010fa000000093d0000000000e803000037da234f334d4f43ccb2b0bc
+EXPORT slot=33 ok=1 data=4b4741332200000007000000070000000700000006000000000000000700000002000000c80501001400000000000000e8030000a1259dbc334d4f43ccb2b0bc
+EXPORT slot=34 ok=1 data=4b4741332300000007000000070000000700000007000000000000000700000003000000f00a0100b80b000000000000e80300007d90cf9d334d4f43ccb2b0bc
+EXPORT slot=35 ok=1 data=4b4741332400000007000000070000000700000007000000000000000800000008000000671901000000000001000000e803000031f0e873334d4f43ccb2b0bc
+EXPORT slot=36 ok=1 data=4b4741332500000008000000070000000700000007000000000000000800000000000000381d01000000000001000000e80300001d6ca543334d4f43ccb2b0bc
+EXPORT slot=37 ok=1 data=4b4741332600000008000000080000000700000007000000000000000800000001000000381d010000093d0001000000e80300009a271e06334d4f43ccb2b0bc
+EXPORT slot=38 ok=1 data=4b4741332700000008000000080000000800000007000000000000000800000002000000fc2601001400000001000000e8030000e3a5a9e5334d4f43ccb2b0bc
+EXPORT slot=39 ok=1 data=4b4741332800000008000000080000000800000008000000000000000800000003000000242c0100b80b000001000000e8030000c5e7c183334d4f43ccb2b0bc
+EXPORT slot=40 ok=1 data=4b4741332900000008000000080000000800000008000000000000000900000009000000444401000000000000000000e80300002362df41334d4f43ccb2b0bc
+EXPORT slot=41 ok=1 data=4b4741332a00000009000000080000000800000008000000000000000900000000000000304801000000000000000000e8030000abd43b9b334d4f43ccb2b0bc
+EXPORT slot=42 ok=1 data=4b4741332b000000090000000900000008000000080000000000000009000000010000003048010000093d0000000000e80300007ba6e98a334d4f43ccb2b0bc
+EXPORT slot=43 ok=1 data=4b4741332c00000009000000090000000900000008000000000000000900000002000000e85301001400000000000000e8030000d0db5a94334d4f43ccb2b0bc
+EXPORT slot=44 ok=1 data=4b4741332d0000000900000009000000090000000900000000000000090000000300000010590100b80b000000000000e803000089cb0cf4334d4f43ccb2b0bc
+EXPORT slot=45 ok=1 data=4b4741332e00000009000000090000000900000009000000000000000a00000008000000716701000000000001000000e8030000cfc126f3334d4f43ccb2b0bc
+EXPORT slot=46 ok=1 data=4b4741332f0000000a000000090000000900000009000000000000000a00000000000000586b01000000000001000000e8030000406f85a2334d4f43ccb2b0bc
+EXPORT slot=47 ok=1 data=4b474133300000000a0000000a0000000900000009000000000000000a00000001000000586b010000093d0001000000e803000074f409e0334d4f43ccb2b0bc
+EXPORT slot=48 ok=1 data=4b474133310000000a0000000a0000000a00000009000000000000000a000000020000001c7501001400000001000000e803000055f2f1ac334d4f43ccb2b0bc
+EXPORT slot=49 ok=1 data=4b474133320000000a0000000a0000000a0000000a000000000000000a00000003000000447a0100b80b000001000000e8030000a31e44f7334d4f43ccb2b0bc
+EXPORT slot=50 ok=1 data=4b474133330000000a0000000a0000000a0000000a000000000000000b000000090000007d9201000000000000000000e803000044adff6e334d4f43ccb2b0bc
+EXPORT slot=51 ok=1 data=4b474133340000000b0000000a0000000a0000000a000000000000000b00000000000000509601000000000000000000e803000081a27798334d4f43ccb2b0bc
+EXPORT slot=52 ok=1 data=4b474133350000000b0000000b0000000a0000000a000000000000000b000000010000005096010000093d0000000000e803000051d0a589334d4f43ccb2b0bc
+EXPORT slot=53 ok=1 data=4b474133360000000b0000000b0000000b0000000a000000000000000b0000000200000008a201001400000000000000e80300007d0e61e1334d4f43ccb2b0bc
+EXPORT slot=54 ok=1 data=4b474133370000000b0000000b0000000b0000000b000000000000000b0000000300000030a70100b80b000000000000e8030000b7c63ca7334d4f43ccb2b0bc
+EXPORT slot=55 ok=1 data=4b474133380000000b0000000b0000000b0000000b000000000000000c00000008000000adb501000000000001000000e8030000209ba0e0334d4f43ccb2b0bc
+EXPORT slot=56 ok=1 data=4b474133390000000c0000000b0000000b0000000b000000000000000c0000000000000078b901000000000001000000e803000002591a3d334d4f43ccb2b0bc
+EXPORT slot=57 ok=1 data=4b4741333a0000000c0000000c0000000b0000000b000000000000000c0000000100000078b9010000093d0001000000e80300007a93d202334d4f43ccb2b0bc
+EXPORT slot=58 ok=1 data=4b4741333b0000000c0000000c0000000c0000000b000000000000000c000000020000003cc301001400000001000000e80300004ced38be334d4f43ccb2b0bc
+EXPORT slot=59 ok=1 data=4b4741333c0000000c0000000c0000000c0000000c000000000000000c0000000300000064c80100b80b000001000000e803000083cdbce8334d4f43ccb2b0bc
+EXPORT slot=60 ok=1 data=4b4741333d0000000c0000000c0000000c0000000c000000000000000d0000000900000088e001000000000000000000e8030000240d861b334d4f43ccb2b0bc
+EXPORT slot=61 ok=1 data=4b4741333e0000000d0000000c0000000c0000000c000000000000000d0000000000000070e401000000000000000000e8030000174934f5334d4f43ccb2b0bc
+EXPORT slot=62 ok=1 data=4b4741333f0000000d0000000d0000000c0000000c000000000000000d0000000100000070e4010000093d0000000000e8030000c73be6e4334d4f43ccb2b0bc
+EXPORT slot=63 ok=1 data=4b474133400000000d0000000d0000000d0000000c000000000000000d0000000200000028f001001400000000000000e80300002b48591e334d4f43ccb2b0bc
+tick 12 t=12820
+SAMPLE t=12823 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+tick 13 t=13037
+SAMPLE t=13323 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+SAMPLE t=13823 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+tick 14 t=14037
+SAMPLE t=14323 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+SAMPLE t=14823 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+STAT name=command n=11730 min_us=18 avg_us=23 max_us=38958 jitter_min_ms=0 jitter_max_ms=57 skipped=3082 late=1196
+STAT name=pir n=739 min_us=17 avg_us=18 max_us=55 jitter_min_ms=-8 jitter_max_ms=28 skipped=2 late=2
+STAT name=adc n=296 min_us=77 avg_us=81 max_us=115 jitter_min_ms=-28 jitter_max_ms=28 skipped=0 late=0
+STAT name=imu n=740 min_us=1730 avg_us=1736 max_us=1802 jitter_min_ms=-9 jitter_max_ms=29 skipped=2 late=2
+STAT name=policy n=2953 min_us=46 avg_us=152 max_us=590 jitter_min_ms=-4 jitter_max_ms=40 skipped=19 late=5
+STAT name=audit n=11050 min_us=17 avg_us=30 max_us=1538 jitter_min_ms=0 jitter_max_ms=58 skipped=3825 late=1831
+STAT name=heartbeat n=14 min_us=20 avg_us=20 max_us=21 jitter_min_ms=-5 jitter_max_ms=5 skipped=0 late=0
+STAT name=output n=11778 min_us=18 avg_us=65 max_us=4414 jitter_min_ms=0 jitter_max_ms=40 skipped=3124 late=1289
+SYSTEM foreground_permille=154 stack_used=624 heap_peak=0 range_errors=0 cpu=freertos
+tick 15 t=15037
+SAMPLE t=15323 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+SAMPLE t=15823 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+AUDIT gen=65 committed=64 near=13 shock=13 moved=13 light=12 errors=0 service_changes=13 busy=1 dirty=0 failed=1 invalid=1 coalesced=0
+tick 16 t=16037
+SAMPLE t=16323 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+SAMPLE t=16823 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+HEALTH t=16863 slice_n=46544 slice_min_us=0 slice_avg_us=361 slice_max_us=48000 cmd_n=12 cmd_max_us=5000 event_age_ms=3 queue_drop=0 bus_flags=0 bus_pos=0
+tick 17 t=17037
+SAMPLE t=17323 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+SAMPLE t=17823 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+RXDIAG bytes=122 errors=0 drop=0 armfail=0 retry=0 pending=0 recorded=0 first=0 state=0 err=0 dispatch=0 line=health ore=0
+tick 18 t=18037
+SAMPLE t=18323 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+SAMPLE t=18823 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+TASK name=service priority=2 runtime_ms=1726 stack_free_words=237 state=0
+TASK name=journal priority=1 runtime_ms=10194 stack_free_words=31 state=1
+TASK name=IDLE priority=0 runtime_ms=4489 stack_free_words=59 state=1
+TASK name=sensors priority=3 runtime_ms=2448 stack_free_words=71 state=2
+OS t=18898 total_ms=18859 tick_hz=1000 ticks=18816 switches=80818 heap_total=4800 free=856 min_free=856 msp_used=624 lock_timeout=0 range_errors=0
+tick 19 t=19037
+SAMPLE t=19323 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+SAMPLE t=19823 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+tick 20 t=20037
+SAMPLE t=20323 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+SAMPLE t=20823 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+HEALTH t=20849 slice_n=58085 slice_min_us=0 slice_avg_us=358 slice_max_us=48000 cmd_n=17 cmd_max_us=5000 event_age_ms=3 queue_drop=0 bus_flags=0 bus_pos=0
+TASK name=service priority=2 runtime_ms=1900 stack_free_words=237 state=0
+TASK name=journal priority=1 runtime_ms=11764 stack_free_words=31 state=1
+TASK name=IDLE priority=0 runtime_ms=4489 stack_free_words=59 state=1
+TASK name=sensors priority=3 runtime_ms=2700 stack_free_words=71 state=2
+OS t=20906 total_ms=20856 tick_hz=1000 ticks=20824 switches=90269 heap_total=4800 free=856 min_free=856 msp_used=624 lock_timeout=0 range_errors=0
+RXDIAG bytes=167 errors=0 drop=0 armfail=0 retry=0 pending=0 recorded=0 first=0 state=0 err=0 dispatch=0 line=tasks ore=0
+AUDIT gen=65 committed=64 near=13 shock=13 moved=13 light=12 errors=0 service_changes=13 busy=1 dirty=0 failed=1 invalid=1 coalesced=0
+STAT name=command n=16622 min_us=18 avg_us=22 max_us=38958 jitter_min_ms=0 jitter_max_ms=57 skipped=4301 late=1717
+STAT name=pir n=1044 min_us=17 avg_us=18 max_us=55 jitter_min_ms=-8 jitter_max_ms=28 skipped=2 late=2
+STAT name=adc n=419 min_us=77 avg_us=80 max_us=115 jitter_min_ms=-28 jitter_max_ms=28 skipped=0 late=0
+STAT name=imu n=1046 min_us=1730 avg_us=1736 max_us=1814 jitter_min_ms=-9 jitter_max_ms=29 skipped=2 late=2
+STAT name=policy n=4176 min_us=46 avg_us=154 max_us=590 jitter_min_ms=-4 jitter_max_ms=40 skipped=19 late=5
+STAT name=audit n=15470 min_us=17 avg_us=31 max_us=1538 jitter_min_ms=0 jitter_max_ms=58 skipped=5519 late=2868
+STAT name=heartbeat n=21 min_us=20 avg_us=21 max_us=38 jitter_min_ms=-5 jitter_max_ms=5 skipped=0 late=0
+STAT name=output n=16676 min_us=18 avg_us=60 max_us=4414 jitter_min_ms=0 jitter_max_ms=40 skipped=4339 late=1829
+SYSTEM foreground_permille=174 stack_used=624 heap_peak=0 range_errors=0 cpu=freertos
+tick 21 t=21078
+SAMPLE t=21323 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+SAMPLE t=21823 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+tick 22 t=22037
+SAMPLE t=22323 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+SAMPLE t=22823 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+tick 23 t=23037
+SAMPLE t=23323 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+SAMPLE t=23823 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+tick 24 t=24037
+SAMPLE t=24323 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+SAMPLE t=24823 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+tick 25 t=25037
+SAMPLE t=25323 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+SAMPLE t=25823 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+tick 26 t=26037
+SAMPLE t=26323 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+SAMPLE t=26823 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+tick 27 t=27037
+SAMPLE t=27323 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+SAMPLE t=27823 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+tick 28 t=28037
+SAMPLE t=28323 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+SAMPLE t=28823 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+tick 29 t=29037
+SAMPLE t=29323 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+SAMPLE t=29823 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+tick 30 t=30037
+SAMPLE t=30323 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL
+SAMPLE t=30823 ax=0 ay=0 az=1000 adc=1000 pir=0 imu=OK ready=1 base_adc=1000 mode=CONTROL

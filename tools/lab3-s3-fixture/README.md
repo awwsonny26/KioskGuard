@@ -11,6 +11,6 @@
 3. Запустіть окремий проєкт `workspace-suite`, потім `python3 run_suite.py suite`. Після Stop збережіть `workspace-suite/docs/captures/suite.vcd`.
 4. Виконайте `python3 verify_vcd.py suite workspace-suite/docs/captures/suite.vcd` та `python3 summarize_suite.py`; збережіть raw і JSON. Лише фактичні пари з D4, D7, INFO та RX у завершеному export-вікні зараховуються.
 
-У suite `fault on/off` змінює I²C-адресу, а `rate 20/10/5/20` досліджує обмежений набір навантажень. CPU/WCET і runtime stack/heap цей кандидат не експортує. Подія й UART-рядок не доводять фізичне відновлення Flash чи втрату живлення. Хостові mock-тести не є симуляційними доказами.
+У suite `fault on/off` змінює I²C-адресу, а `rate 20/10/5/20` досліджує обмежений набір навантажень. CPU/WCET і runtime stack/heap цей кандидат не експортує. Відновлення журналу після переривання запису у Wokwi цим сценарієм не перевірено. Хостові mock-тести не є симуляційними доказами.
 
 API та формат: https://docs.wokwi.com/guides/custom-chips-to-wasm .

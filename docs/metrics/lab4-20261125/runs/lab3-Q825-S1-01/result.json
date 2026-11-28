@@ -1,0 +1,50 @@
+{
+  "state": "captured_pending_native_vcd",
+  "valid": true,
+  "scenario": "S1",
+  "identity": {
+    "name": "lab3-Q825-S1",
+    "scenario": "S1",
+    "rtos": false,
+    "created_utc": "2026-11-24T22:01:33.186272+00:00",
+    "sha256": {
+      "diagram.json": "d7fceaa47e6691c7835dc4b9788fb3e4f0da4c8276f45af7e7fec9660d5ab94d",
+      "firmware.elf": "f590fce01599ede617ef5132aa32283ace665a380d6b937c8135ce19d3eff636",
+      "firmware.hex": "c1baf73c85e6c7d3720fb77d90125a5f478987a5cb59fee7263ad936d8c963b8",
+      "wokwi.toml": "21d9708fa64a219b95136aa3d27c54a8d6e0312ca027e3753dae405e13df7ce4",
+      "chips/pirfixture.chip.wasm": "06f8ebc42bb962d42a0a7a789afde0fb3492742ab28727c8f7078cf2968d3058",
+      "chips/pirfixture.chip.c": "c83cad41e3dea79d7d6263a3a51bfcc175cde1b7c36d4929e260549fc881f63a",
+      "chips/pirfixture.chip.json": "618ca4e61bbbd32da6757cc6e34a47de2d48a9c921ee9a6a174fd45fdfbcf3a4",
+      ".vscode/settings.json": "a33106c678cc77f6f35d66a422a773369d4779105d004a7c252c52ce308d3bf5"
+    },
+    "comparison_day": "2026-11-25",
+    "analyzer_method": "one primary 10M buffer; same product pins and UART for paired versions",
+    "derived_from": "lab3-P825-S1",
+    "instrumentation": "SeparateOREcounteraddedidenticallybothversions; originalinterfacesprefixpreserved; newELFidentitiesrequireownchecks",
+    "comparison_timezone": "Europe/Kyiv",
+    "candidate": "Q1baselineRXNEIRQ; currentpairedshortsrequired; notfrozen",
+    "source_stand": "lab3-Q825-S1",
+    "copied_for_run": "lab3-Q825-S1-01"
+  },
+  "started_utc": "2026-11-24T23:25:23.239573+00:00",
+  "collector_sha256": "2a6240b514f13fb8d7f24acfc9e335cdc0800f4a4a72e5ee83add8b621ca1334",
+  "scenario_sha256": "55b4091f07bf6a518a1eb0be626a98129b07cf640c70e8da9a3c607bc19189ac",
+  "prior_segments": [],
+  "large_sample_gap_failures": [],
+  "bounded_sample_continuity": true,
+  "first_mcu_ms": 500,
+  "last_mcu_ms": 250500,
+  "elapsed_mcu_ms": 250000,
+  "samples": 501,
+  "boots": 1,
+  "max_sample_gap_ms": 500,
+  "sent_actions": 5,
+  "finished_utc": "2026-11-24T23:29:36.834159+00:00",
+  "scope": "simulator UART; native VCD and FR analysis remain separate",
+  "uart.raw_sha256": "7eb679bdadebbbba1816a4b3ab1beb2c1e5f4fa8eb46150b658fa99f6c5294e9",
+  "events.jsonl_sha256": "e34a172fa0226a3c7f2b10028e07f0dc61e0a939a9ced8dbd6dfe241a792957e",
+  "native_vcd": {
+    "sha256": "767ef5ee0f5a203653f694faec88b01664d636c583b3df5d7673593763e1a430",
+    "bytes": 5775561
+  }
+}

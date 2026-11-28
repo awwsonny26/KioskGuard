@@ -1,0 +1,3 @@
+BOOT project=KioskGuard lab=4 diag=3 tick_hz=1000
+QUEUE produced=100 kept=4 lost=96 timeout=1 wait_ms=10 drained=4
+DIAG done mode=3 t=64 heap_free=2240 heap_min=2240
