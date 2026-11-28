@@ -1,0 +1,386 @@
+{
+  "window_ns": [
+    3083839250,
+    3087839250
+  ],
+  "trace": "c826a255998fc3cb0206ba655c1a2ea5ede2485f2ca020e698bc738ee8637667",
+  "elf": "692ebe46a4e1d847c052897521ee378286dc6bb5cb463da199ebe8c03c8f4194",
+  "chronology": [
+    {
+      "start_ns": 3082832925,
+      "end_ns": 3083026425,
+      "task_code": 3
+    },
+    {
+      "start_ns": 3083026425,
+      "end_ns": 3083224175,
+      "task_code": 2
+    },
+    {
+      "start_ns": 3083224175,
+      "end_ns": 3083780900,
+      "task_code": 1
+    },
+    {
+      "start_ns": 3083780900,
+      "end_ns": 3083977150,
+      "task_code": 3
+    },
+    {
+      "start_ns": 3083977150,
+      "end_ns": 3084140650,
+      "task_code": 1
+    },
+    {
+      "start_ns": 3084140650,
+      "end_ns": 3084839250,
+      "task_code": 2
+    },
+    {
+      "start_ns": 3084839250,
+      "end_ns": 3085134375,
+      "task_code": 3
+    },
+    {
+      "start_ns": 3085134375,
+      "end_ns": 3085372125,
+      "task_code": 1
+    },
+    {
+      "start_ns": 3085372125,
+      "end_ns": 3085844825,
+      "task_code": 0
+    },
+    {
+      "start_ns": 3085844825,
+      "end_ns": 3086050975,
+      "task_code": 3
+    },
+    {
+      "start_ns": 3086050975,
+      "end_ns": 3086252575,
+      "task_code": 1
+    },
+    {
+      "start_ns": 3086252575,
+      "end_ns": 3086844900,
+      "task_code": 0
+    },
+    {
+      "start_ns": 3086844900,
+      "end_ns": 3087053925,
+      "task_code": 3
+    },
+    {
+      "start_ns": 3087053925,
+      "end_ns": 3087264250,
+      "task_code": 1
+    },
+    {
+      "start_ns": 3087264250,
+      "end_ns": 3087863175,
+      "task_code": 0
+    },
+    {
+      "start_ns": 3087863175,
+      "end_ns": 3088078175,
+      "task_code": 3
+    },
+    {
+      "start_ns": 3088078175,
+      "end_ns": 3088296275,
+      "task_code": 1
+    },
+    {
+      "start_ns": 3088296275,
+      "end_ns": 3088931450,
+      "task_code": 0
+    },
+    {
+      "start_ns": 3088931450,
+      "end_ns": 3089249675,
+      "task_code": 3
+    },
+    {
+      "start_ns": 3089249675,
+      "end_ns": 3089451350,
+      "task_code": 1
+    },
+    {
+      "start_ns": 3089451350,
+      "end_ns": 3089844675,
+      "task_code": 0
+    },
+    {
+      "start_ns": 3089844675,
+      "end_ns": 3090662550,
+      "task_code": 3
+    },
+    {
+      "start_ns": 3090662550,
+      "end_ns": 3090803750,
+      "task_code": 1
+    },
+    {
+      "start_ns": 3090803750,
+      "end_ns": 3091012175,
+      "task_code": 3
+    },
+    {
+      "start_ns": 3091012175,
+      "end_ns": 3091213375,
+      "task_code": 1
+    },
+    {
+      "start_ns": 3091213375,
+      "end_ns": 3091853375,
+      "task_code": 0
+    },
+    {
+      "start_ns": 3091853375,
+      "end_ns": 3092052550,
+      "task_code": 3
+    },
+    {
+      "start_ns": 3092052550,
+      "end_ns": 3092253900,
+      "task_code": 1
+    },
+    {
+      "start_ns": 3092253900,
+      "end_ns": 3092902950,
+      "task_code": 0
+    },
+    {
+      "start_ns": 3092902950,
+      "end_ns": 3093100175,
+      "task_code": 3
+    },
+    {
+      "start_ns": 3093100175,
+      "end_ns": 3093307200,
+      "task_code": 2
+    },
+    {
+      "start_ns": 3093307200,
+      "end_ns": 3093511125,
+      "task_code": 1
+    },
+    {
+      "start_ns": 3093511125,
+      "end_ns": 3093844475,
+      "task_code": 0
+    },
+    {
+      "start_ns": 3093844475,
+      "end_ns": 3094046300,
+      "task_code": 3
+    },
+    {
+      "start_ns": 3094046300,
+      "end_ns": 3094250000,
+      "task_code": 1
+    },
+    {
+      "start_ns": 3094250000,
+      "end_ns": 3094844650,
+      "task_code": 0
+    },
+    {
+      "start_ns": 3094844650,
+      "end_ns": 3095110075,
+      "task_code": 3
+    },
+    {
+      "start_ns": 3095110075,
+      "end_ns": 3095314000,
+      "task_code": 1
+    },
+    {
+      "start_ns": 3095314000,
+      "end_ns": 3095853025,
+      "task_code": 0
+    },
+    {
+      "start_ns": 3095853025,
+      "end_ns": 3096054850,
+      "task_code": 3
+    },
+    {
+      "start_ns": 3096054850,
+      "end_ns": 3096258775,
+      "task_code": 1
+    },
+    {
+      "start_ns": 3096258775,
+      "end_ns": 3096844325,
+      "task_code": 0
+    },
+    {
+      "start_ns": 3096844325,
+      "end_ns": 3097054775,
+      "task_code": 3
+    },
+    {
+      "start_ns": 3097054775,
+      "end_ns": 3097258700,
+      "task_code": 1
+    },
+    {
+      "start_ns": 3097258700,
+      "end_ns": 3097844525,
+      "task_code": 0
+    },
+    {
+      "start_ns": 3097844525,
+      "end_ns": 3098045950,
+      "task_code": 3
+    },
+    {
+      "start_ns": 3098045950,
+      "end_ns": 3098258875,
+      "task_code": 1
+    },
+    {
+      "start_ns": 3098258875,
+      "end_ns": 3098848025,
+      "task_code": 0
+    },
+    {
+      "start_ns": 3098848025,
+      "end_ns": 3099043775,
+      "task_code": 3
+    },
+    {
+      "start_ns": 3099043775,
+      "end_ns": 3099242025,
+      "task_code": 1
+    },
+    {
+      "start_ns": 3099242025,
+      "end_ns": 3099887825,
+      "task_code": 0
+    },
+    {
+      "start_ns": 3099887825,
+      "end_ns": 3100140000,
+      "task_code": 3
+    },
+    {
+      "start_ns": 3100140000,
+      "end_ns": 3100401750,
+      "task_code": 2
+    },
+    {
+      "start_ns": 3100401750,
+      "end_ns": 3100820300,
+      "task_code": 1
+    },
+    {
+      "start_ns": 3100820300,
+      "end_ns": 3101016550,
+      "task_code": 3
+    },
+    {
+      "start_ns": 3101016550,
+      "end_ns": 3101779025,
+      "task_code": 1
+    },
+    {
+      "start_ns": 3101779025,
+      "end_ns": 3101975275,
+      "task_code": 3
+    },
+    {
+      "start_ns": 3101975275,
+      "end_ns": 3102831750,
+      "task_code": 1
+    },
+    {
+      "start_ns": 3102831750,
+      "end_ns": 3103025250,
+      "task_code": 3
+    },
+    {
+      "start_ns": 3103025250,
+      "end_ns": 3103223000,
+      "task_code": 2
+    },
+    {
+      "start_ns": 3103223000,
+      "end_ns": 3103780475,
+      "task_code": 1
+    },
+    {
+      "start_ns": 3103780475,
+      "end_ns": 3103976725,
+      "task_code": 3
+    },
+    {
+      "start_ns": 3103976725,
+      "end_ns": 3104778975,
+      "task_code": 1
+    },
+    {
+      "start_ns": 3104778975,
+      "end_ns": 3105097750,
+      "task_code": 3
+    },
+    {
+      "start_ns": 3105097750,
+      "end_ns": 3105778950,
+      "task_code": 1
+    },
+    {
+      "start_ns": 3105778950,
+      "end_ns": 3105992950,
+      "task_code": 3
+    },
+    {
+      "start_ns": 3105992950,
+      "end_ns": 3106778925,
+      "task_code": 1
+    },
+    {
+      "start_ns": 3106778925,
+      "end_ns": 3106987200,
+      "task_code": 3
+    },
+    {
+      "start_ns": 3106987200,
+      "end_ns": 3107791200,
+      "task_code": 1
+    },
+    {
+      "start_ns": 3107791200,
+      "end_ns": 3108007200,
+      "task_code": 3
+    },
+    {
+      "start_ns": 3108007200,
+      "end_ns": 3108387950,
+      "task_code": 1
+    },
+    {
+      "start_ns": 3108387950,
+      "end_ns": 3108861875,
+      "task_code": 2
+    },
+    {
+      "start_ns": 3108861875,
+      "end_ns": 3109161375,
+      "task_code": 3
+    },
+    {
+      "start_ns": 3109161375,
+      "end_ns": 3109478475,
+      "task_code": 2
+    },
+    {
+      "start_ns": 3109478475,
+      "end_ns": 3109917950,
+      "task_code": 1
+    }
+  ],
+  "selected_transition_ns": 3084839250
+}

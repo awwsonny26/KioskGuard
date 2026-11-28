@@ -1,0 +1,41 @@
+{
+  "state": "incomplete",
+  "valid": false,
+  "scenario": "reset",
+  "identity": {
+    "name": "nov27-qp-reset",
+    "version": "qp",
+    "scenario": "reset",
+    "rtos": true,
+    "fixture": "rtos-P825-reset",
+    "date": "2026-11-27",
+    "sha256": {
+      "diagram.json": "580a438d19af26dbea35eae26b57ee19b8296da5ab24578e6b06557b6d616381",
+      "firmware.elf": "692ebe46a4e1d847c052897521ee378286dc6bb5cb463da199ebe8c03c8f4194",
+      "firmware.hex": "6ea6ef5870cec657aab56861b00ed7b72724e21215beb4febf20b00f6f0a5a89",
+      "wokwi.toml": "21d9708fa64a219b95136aa3d27c54a8d6e0312ca027e3753dae405e13df7ce4",
+      "chips/pirfixture.chip.wasm": "06f8ebc42bb962d42a0a7a789afde0fb3492742ab28727c8f7078cf2968d3058",
+      "chips/pirfixture.chip.c": "c83cad41e3dea79d7d6263a3a51bfcc175cde1b7c36d4929e260549fc881f63a",
+      "chips/pirfixture.chip.json": "618ca4e61bbbd32da6757cc6e34a47de2d48a9c921ee9a6a174fd45fdfbcf3a4",
+      ".vscode/settings.json": "e0ebb0fd046633b54d09769134525ef002f6fc18e544699b47059b560c14443a"
+    }
+  },
+  "started_utc": "2026-11-27T09:15:50.314714+00:00",
+  "collector_sha256": "8131f3a5d8f4f5cca62db3be8ab77e878bfe1f07f32a332e2395d7f04343656c",
+  "scenario_sha256": "cf5ab420abd7439abb17299f50567a9e603a1ba389bed52015ca9f1452a73506",
+  "reason": "No UART progress for30hostseconds",
+  "prior_segments": [],
+  "large_sample_gap_failures": [],
+  "bounded_sample_continuity": true,
+  "first_mcu_ms": 516,
+  "last_mcu_ms": 15516,
+  "elapsed_mcu_ms": 15000,
+  "samples": 31,
+  "boots": 0,
+  "max_sample_gap_ms": 500,
+  "sent_actions": 6,
+  "finished_utc": "2026-11-27T09:16:38.371907+00:00",
+  "scope": "simulator UART; native VCD and FR analysis remain separate",
+  "uart.raw_sha256": "64dd2d8d9712601645bf005ea10cb4948ae70a8733a60720dc58ec4fe9cb85d9",
+  "events.jsonl_sha256": "d440d69fdcf3f7a344049b692f1075aa371e54dcd5d2f78aaf591aa4add76144"
+}

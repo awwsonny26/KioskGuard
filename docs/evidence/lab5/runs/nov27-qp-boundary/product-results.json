@@ -1,0 +1,1666 @@
+{
+  "source_raw_sha256": "4cb61c754500d235de238f4be8e856b94f1d79662d6490474b272114a74d5330",
+  "source_vcd_sha256": "2d897f1dc100d2ad51b542d8fe19860ff052084bbda2de386daf0dc7c1702b84",
+  "run_complete": false,
+  "elapsed_mcu_ms": 21500,
+  "native_full_raw_coverage": true,
+  "native_missing_raw_lines": 0,
+  "service_commands": 300,
+  "service_unpaired": 267,
+  "service_full_ack_ms": {
+    "n": 33,
+    "min_ms": 14.0736,
+    "avg_ms": 117.32004772727272,
+    "max_ms": 326.025275
+  },
+  "service_pairs": [
+    {
+      "command_end_ns": 20543314856,
+      "command": "service off",
+      "latency_ms": 16.124025
+    },
+    {
+      "command_end_ns": 20600920431,
+      "command": "service on",
+      "latency_ms": 17.634775
+    },
+    {
+      "command_end_ns": 20642707781,
+      "command": "service off",
+      "latency_ms": 14.385075
+    },
+    {
+      "command_end_ns": 20709221681,
+      "command": "service on",
+      "latency_ms": 24.323
+    },
+    {
+      "command_end_ns": 20751109456,
+      "command": "service off",
+      "latency_ms": 17.439375
+    },
+    {
+      "command_end_ns": 20793023256,
+      "command": "service on",
+      "latency_ms": 21.3884
+    },
+    {
+      "command_end_ns": 20859410981,
+      "command": "service off",
+      "latency_ms": 15.81035
+    },
+    {
+      "command_end_ns": 20900924606,
+      "command": "service on",
+      "latency_ms": 14.0736
+    },
+    {
+      "command_end_ns": 20942712131,
+      "command": "service off",
+      "latency_ms": 14.637975
+    },
+    {
+      "command_end_ns": 21009726031,
+      "command": "service on",
+      "latency_ms": 108.364575
+    },
+    {
+      "command_end_ns": 21051013681,
+      "command": "service off",
+      "latency_ms": 125.68655
+    },
+    {
+      "command_end_ns": 21092627381,
+      "command": "service on",
+      "latency_ms": 122.51965
+    },
+    {
+      "command_end_ns": 21159314981,
+      "command": "service off",
+      "latency_ms": 110.377675
+    },
+    {
+      "command_end_ns": 21200328781,
+      "command": "service on",
+      "latency_ms": 124.96835
+    },
+    {
+      "command_end_ns": 21242716131,
+      "command": "service off",
+      "latency_ms": 123.4691
+    },
+    {
+      "command_end_ns": 21309329706,
+      "command": "service on",
+      "latency_ms": 97.312475
+    },
+    {
+      "command_end_ns": 21351017131,
+      "command": "service off",
+      "latency_ms": 122.192675
+    },
+    {
+      "command_end_ns": 21391830631,
+      "command": "service on",
+      "latency_ms": 136.602025
+    },
+    {
+      "command_end_ns": 21459017806,
+      "command": "service off",
+      "latency_ms": 113.65925
+    },
+    {
+      "command_end_ns": 21500931356,
+      "command": "service on",
+      "latency_ms": 124.681775
+    },
+    {
+      "command_end_ns": 21543118656,
+      "command": "service off",
+      "latency_ms": 123.028775
+    },
+    {
+      "command_end_ns": 21609632531,
+      "command": "service on",
+      "latency_ms": 108.43865
+    },
+    {
+      "command_end_ns": 21651020131,
+      "command": "service off",
+      "latency_ms": 124.0928
+    },
+    {
+      "command_end_ns": 21692534131,
+      "command": "service on",
+      "latency_ms": 122.4513
+    },
+    {
+      "command_end_ns": 21759421881,
+      "command": "service off",
+      "latency_ms": 109.136075
+    },
+    {
+      "command_end_ns": 21800935356,
+      "command": "service on",
+      "latency_ms": 214.12595
+    },
+    {
+      "command_end_ns": 21850501331,
+      "command": "service off",
+      "latency_ms": 206.915225
+    },
+    {
+      "command_end_ns": 21909336131,
+      "command": "service on",
+      "latency_ms": 205.7358
+    },
+    {
+      "command_end_ns": 21951023381,
+      "command": "service off",
+      "latency_ms": 217.515475
+    },
+    {
+      "command_end_ns": 22000937181,
+      "command": "service on",
+      "latency_ms": 207.5453
+    },
+    {
+      "command_end_ns": 22042424731,
+      "command": "service off",
+      "latency_ms": 223.77745
+    },
+    {
+      "command_end_ns": 22100938606,
+      "command": "service on",
+      "latency_ms": 217.122825
+    },
+    {
+      "command_end_ns": 22150626206,
+      "command": "service off",
+      "latency_ms": 326.025275
+    },
+    {
+      "command_end_ns": 22192939581,
+      "command": "service on",
+      "latency_ms": null
+    },
+    {
+      "command_end_ns": 22251127456,
+      "command": "service off",
+      "latency_ms": null
+    },
+    {
+      "command_end_ns": 22300941256,
+      "command": "service on",
+      "latency_ms": null
+    },
+    {
+      "command_end_ns": 22359428906,
+      "command": "service off",
+      "latency_ms": null
+    },
+    {
+      "command_end_ns": 22401042556,
+      "command": "service on",
+      "latency_ms": null
+    },
+    {
+      "command_end_ns": 22449930006,
+      "command": "service off",
+      "latency_ms": null
+    },
+    {
+      "command_end_ns": 22492643481,
+      "command": "service on",
+      "latency_ms": null
+    },
+    {
+      "command_end_ns": 22567731256,
+      "command": "service off",
+      "latency_ms": null
+    },
+    {
+      "command_end_ns": 22600844681,
+      "command": "service on",
+      "latency_ms": null
+    },
+    {
+      "command_end_ns": 22659432106,
+      "command": "service off",
+      "latency_ms": null
+    },
+    {
+      "command_end_ns": 22709345656,
+      "command": "service on",
+      "latency_ms": null
+    },
+    {
+      "command_end_ns": 22759333006,
+      "command": "service off",
+      "latency_ms": null
+    },
+    {
+      "command_end_ns": 22792646481,
+      "command": "service on",
+      "latency_ms": null
+    },
+    {
+      "command_end_ns": 22843034031,
+      "command": "service off",
+      "latency_ms": null
+    },
+    {
+      "command_end_ns": 22900847681,
+      "command": "service on",
+      "latency_ms": null
+    },
+    {
+      "command_end_ns": 22951035031,
+      "command": "service off",
+      "latency_ms": null
+    },
+    {
+      "command_end_ns": 23007648706,
+      "command": "service on",
+      "latency_ms": null
+    },
+    {
+      "command_end_ns": 23059636006,
+      "command": "service off",
+      "latency_ms": null
+    },
+    {
+      "command_end_ns": 23109249831,
+      "command": "service on",
+      "latency_ms": null
+    },
+    {
+      "command_end_ns": 23166437281,
+      "command": "service off",
+      "latency_ms": null
+    },
+    {
+      "command_end_ns": 23192650606,
+      "command": "service on",
+      "latency_ms": null
+    },
+    {
+      "command_end_ns": 23243037956,
+      "command": "service off",
+      "latency_ms": null
+    },
+    {
+      "command_end_ns": 23292651506,
+      "command": "service on",
+      "latency_ms": null
+    },
+    {
+      "command_end_ns": 23367839106,
+      "command": "service off",
+      "latency_ms": null
+    },
+    {
+      "command_end_ns": 23400552531,
+      "command": "service on",
+      "latency_ms": null
+    },
+    {
+      "command_end_ns": 23450139881,
+      "command": "service off",
+      "latency_ms": null
+    },
+    {
+      "command_end_ns": 23509153431,
+      "command": "service on",
+      "latency_ms": null
+    },
+    {
+      "command_end_ns": 23559440856,
+      "command": "service off",
+      "latency_ms": null
+    },
+    {
+      "command_end_ns": 23609354406,
+      "command": "service on",
+      "latency_ms": null
+    },
+    {
+      "command_end_ns": 23651041706,
+      "command": "service off",
+      "latency_ms": null
+    },
+    {
+      "command_end_ns": 23709255331,
+      "command": "service on",
+      "latency_ms": null
+    },
+    {
+      "command_end_ns": 23742742531,
+      "command": "service off",
+      "latency_ms": null
+    },
+    {
+      "command_end_ns": 23801056106,
+      "command": "service on",
+      "latency_ms": null
+    },
+    {
+      "command_end_ns": 23851143531,
+      "command": "service off",
+      "latency_ms": null
+    },
+    {
+      "command_end_ns": 23892657031,
+      "command": "service on",
+      "latency_ms": null
+    },
+    {
+      "command_end_ns": 23950544456,
+      "command": "service off",
+      "latency_ms": null
+    },
+    {
+      "command_end_ns": 24009358331,
+      "command": "service on",
+      "latency_ms": null
+    },
+    {
+      "command_end_ns": 24059445681,
+      "command": "service off",
+      "latency_ms": null
+    },
+    {
+      "command_end_ns": 24117659331,
+      "command": "service on",
+      "latency_ms": null
+    },
+    {
+      "command_end_ns": 24142746456,
+      "command": "service off",
+      "latency_ms": null
+    },
+    {
+      "command_end_ns": 24200091306,
+      "command": "service on",
+      "latency_ms": null
+    },
+    {
+      "command_end_ns": 24250486806,
+      "command": "service off",
+      "latency_ms": null
+    },
+    {
+      "command_end_ns": 24301260981,
+      "command": "service on",
+      "latency_ms": null
+    },
+    {
+      "command_end_ns": 24350548381,
+      "command": "service off",
+      "latency_ms": null
+    },
+    {
+      "command_end_ns": 24409261981,
+      "command": "service on",
+      "latency_ms": null
+    },
+    {
+      "command_end_ns": 24458349381,
+      "command": "service off",
+      "latency_ms": null
+    },
+    {
+      "command_end_ns": 24500062856,
+      "command": "service on",
+      "latency_ms": null
+    },
+    {
+      "command_end_ns": 24559650256,
+      "command": "service off",
+      "latency_ms": null
+    },
+    {
+      "command_end_ns": 24617763931,
+      "command": "service on",
+      "latency_ms": null
+    },
+    {
+      "command_end_ns": 24667851256,
+      "command": "service off",
+      "latency_ms": null
+    },
+    {
+      "command_end_ns": 24691764606,
+      "command": "service on",
+      "latency_ms": null
+    },
+    {
+      "command_end_ns": 24749552056,
+      "command": "service off",
+      "latency_ms": null
+    },
+    {
+      "command_end_ns": 24817965731,
+      "command": "service on",
+      "latency_ms": null
+    },
+    {
+      "command_end_ns": 24850152981,
+      "command": "service off",
+      "latency_ms": null
+    },
+    {
+      "command_end_ns": 24900966606,
+      "command": "service on",
+      "latency_ms": null
+    },
+    {
+      "command_end_ns": 24959454181,
+      "command": "service off",
+      "latency_ms": null
+    },
+    {
+      "command_end_ns": 25009367731,
+      "command": "service on",
+      "latency_ms": null
+    },
+    {
+      "command_end_ns": 25067755181,
+      "command": "service off",
+      "latency_ms": null
+    },
+    {
+      "command_end_ns": 25100968606,
+      "command": "service on",
+      "latency_ms": null
+    },
+    {
+      "command_end_ns": 25149855981,
+      "command": "service off",
+      "latency_ms": null
+    },
+    {
+      "command_end_ns": 25209369581,
+      "command": "service on",
+      "latency_ms": null
+    },
+    {
+      "command_end_ns": 25267657006,
+      "command": "service off",
+      "latency_ms": null
+    },
+    {
+      "command_end_ns": 25316270606,
+      "command": "service on",
+      "latency_ms": null
+    },
+    {
+      "command_end_ns": 25342757706,
+      "command": "service off",
+      "latency_ms": null
+    },
+    {
+      "command_end_ns": 25409371406,
+      "command": "service on",
+      "latency_ms": null
+    },
+    {
+      "command_end_ns": 25442758631,
+      "command": "service off",
+      "latency_ms": null
+    },
+    {
+      "command_end_ns": 25500072381,
+      "command": "service on",
+      "latency_ms": null
+    },
+    {
+      "command_end_ns": 25559359931,
+      "command": "service off",
+      "latency_ms": null
+    },
+    {
+      "command_end_ns": 25592673356,
+      "command": "service on",
+      "latency_ms": null
+    },
+    {
+      "command_end_ns": 25659360856,
+      "command": "service off",
+      "latency_ms": null
+    },
+    {
+      "command_end_ns": 25717674481,
+      "command": "service on",
+      "latency_ms": null
+    },
+    {
+      "command_end_ns": 25767327456,
+      "command": "service off",
+      "latency_ms": null
+    },
+    {
+      "command_end_ns": 25792675181,
+      "command": "service on",
+      "latency_ms": null
+    },
+    {
+      "command_end_ns": 25867763006,
+      "command": "service off",
+      "latency_ms": null
+    },
+    {
+      "command_end_ns": 25892876381,
+      "command": "service on",
+      "latency_ms": null
+    },
+    {
+      "command_end_ns": 25951164031,
+      "command": "service off",
+      "latency_ms": null
+    },
+    {
+      "command_end_ns": 26008477606,
+      "command": "service on",
+      "latency_ms": null
+    },
+    {
+      "command_end_ns": 26058964956,
+      "command": "service off",
+      "latency_ms": null
+    },
+    {
+      "command_end_ns": 26109278831,
+      "command": "service on",
+      "latency_ms": null
+    },
+    {
+      "command_end_ns": 26158466131,
+      "command": "service off",
+      "latency_ms": null
+    },
+    {
+      "command_end_ns": 26192679606,
+      "command": "service on",
+      "latency_ms": null
+    },
+    {
+      "command_end_ns": 26258567056,
+      "command": "service off",
+      "latency_ms": null
+    },
+    {
+      "command_end_ns": 26308780606,
+      "command": "service on",
+      "latency_ms": null
+    },
+    {
+      "command_end_ns": 26342767881,
+      "command": "service off",
+      "latency_ms": null
+    },
+    {
+      "command_end_ns": 26400981856,
+      "command": "service on",
+      "latency_ms": null
+    },
+    {
+      "command_end_ns": 26451169381,
+      "command": "service off",
+      "latency_ms": null
+    },
+    {
+      "command_end_ns": 26499982956,
+      "command": "service on",
+      "latency_ms": null
+    },
+    {
+      "command_end_ns": 26559370356,
+      "command": "service off",
+      "latency_ms": null
+    },
+    {
+      "command_end_ns": 26609383906,
+      "command": "service on",
+      "latency_ms": null
+    },
+    {
+      "command_end_ns": 26642771131,
+      "command": "service off",
+      "latency_ms": null
+    },
+    {
+      "command_end_ns": 26700376706,
+      "command": "service on",
+      "latency_ms": null
+    },
+    {
+      "command_end_ns": 26742772281,
+      "command": "service off",
+      "latency_ms": null
+    },
+    {
+      "command_end_ns": 26809285981,
+      "command": "service on",
+      "latency_ms": null
+    },
+    {
+      "command_end_ns": 26859373356,
+      "command": "service off",
+      "latency_ms": null
+    },
+    {
+      "command_end_ns": 26909286906,
+      "command": "service on",
+      "latency_ms": null
+    },
+    {
+      "command_end_ns": 26967874606,
+      "command": "service off",
+      "latency_ms": null
+    },
+    {
+      "command_end_ns": 27017988156,
+      "command": "service on",
+      "latency_ms": null
+    },
+    {
+      "command_end_ns": 27042075306,
+      "command": "service off",
+      "latency_ms": null
+    },
+    {
+      "command_end_ns": 27101088856,
+      "command": "service on",
+      "latency_ms": null
+    },
+    {
+      "command_end_ns": 27151076281,
+      "command": "service off",
+      "latency_ms": null
+    },
+    {
+      "command_end_ns": 27200989856,
+      "command": "service on",
+      "latency_ms": null
+    },
+    {
+      "command_end_ns": 27251077206,
+      "command": "service off",
+      "latency_ms": null
+    },
+    {
+      "command_end_ns": 27307690856,
+      "command": "service on",
+      "latency_ms": null
+    },
+    {
+      "command_end_ns": 27359678181,
+      "command": "service off",
+      "latency_ms": null
+    },
+    {
+      "command_end_ns": 27392691606,
+      "command": "service on",
+      "latency_ms": null
+    },
+    {
+      "command_end_ns": 27466879206,
+      "command": "service off",
+      "latency_ms": null
+    },
+    {
+      "command_end_ns": 27517792731,
+      "command": "service on",
+      "latency_ms": null
+    },
+    {
+      "command_end_ns": 27542179881,
+      "command": "service off",
+      "latency_ms": null
+    },
+    {
+      "command_end_ns": 27599993531,
+      "command": "service on",
+      "latency_ms": null
+    },
+    {
+      "command_end_ns": 27667781006,
+      "command": "service off",
+      "latency_ms": null
+    },
+    {
+      "command_end_ns": 27693094331,
+      "command": "service on",
+      "latency_ms": null
+    },
+    {
+      "command_end_ns": 27751294856,
+      "command": "service off",
+      "latency_ms": null
+    },
+    {
+      "command_end_ns": 27792795256,
+      "command": "service on",
+      "latency_ms": null
+    },
+    {
+      "command_end_ns": 27851082706,
+      "command": "service off",
+      "latency_ms": null
+    },
+    {
+      "command_end_ns": 27909296331,
+      "command": "service on",
+      "latency_ms": null
+    },
+    {
+      "command_end_ns": 27967523106,
+      "command": "service off",
+      "latency_ms": null
+    },
+    {
+      "command_end_ns": 27992697106,
+      "command": "service on",
+      "latency_ms": null
+    },
+    {
+      "command_end_ns": 28050484531,
+      "command": "service off",
+      "latency_ms": null
+    },
+    {
+      "command_end_ns": 28109598156,
+      "command": "service on",
+      "latency_ms": null
+    },
+    {
+      "command_end_ns": 28167551206,
+      "command": "service off",
+      "latency_ms": null
+    },
+    {
+      "command_end_ns": 28192698931,
+      "command": "service on",
+      "latency_ms": null
+    },
+    {
+      "command_end_ns": 28267786506,
+      "command": "service off",
+      "latency_ms": null
+    },
+    {
+      "command_end_ns": 28317400081,
+      "command": "service on",
+      "latency_ms": null
+    },
+    {
+      "command_end_ns": 28351087281,
+      "command": "service off",
+      "latency_ms": null
+    },
+    {
+      "command_end_ns": 28401300831,
+      "command": "service on",
+      "latency_ms": null
+    },
+    {
+      "command_end_ns": 28459488256,
+      "command": "service off",
+      "latency_ms": null
+    },
+    {
+      "command_end_ns": 28509402081,
+      "command": "service on",
+      "latency_ms": null
+    },
+    {
+      "command_end_ns": 28558489381,
+      "command": "service off",
+      "latency_ms": null
+    },
+    {
+      "command_end_ns": 28592702856,
+      "command": "service on",
+      "latency_ms": null
+    },
+    {
+      "command_end_ns": 28651390256,
+      "command": "service off",
+      "latency_ms": null
+    },
+    {
+      "command_end_ns": 28701203831,
+      "command": "service on",
+      "latency_ms": null
+    },
+    {
+      "command_end_ns": 28759391256,
+      "command": "service off",
+      "latency_ms": null
+    },
+    {
+      "command_end_ns": 28818004906,
+      "command": "service on",
+      "latency_ms": null
+    },
+    {
+      "command_end_ns": 28842792031,
+      "command": "service off",
+      "latency_ms": null
+    },
+    {
+      "command_end_ns": 28901005606,
+      "command": "service on",
+      "latency_ms": null
+    },
+    {
+      "command_end_ns": 28959393106,
+      "command": "service off",
+      "latency_ms": null
+    },
+    {
+      "command_end_ns": 29009406656,
+      "command": "service on",
+      "latency_ms": null
+    },
+    {
+      "command_end_ns": 29067094131,
+      "command": "service off",
+      "latency_ms": null
+    },
+    {
+      "command_end_ns": 29092707431,
+      "command": "service on",
+      "latency_ms": null
+    },
+    {
+      "command_end_ns": 29151095131,
+      "command": "service off",
+      "latency_ms": null
+    },
+    {
+      "command_end_ns": 29209608731,
+      "command": "service on",
+      "latency_ms": null
+    },
+    {
+      "command_end_ns": 29259796106,
+      "command": "service off",
+      "latency_ms": null
+    },
+    {
+      "command_end_ns": 29308309606,
+      "command": "service on",
+      "latency_ms": null
+    },
+    {
+      "command_end_ns": 29342696881,
+      "command": "service off",
+      "latency_ms": null
+    },
+    {
+      "command_end_ns": 29400110506,
+      "command": "service on",
+      "latency_ms": null
+    },
+    {
+      "command_end_ns": 29451297856,
+      "command": "service off",
+      "latency_ms": null
+    },
+    {
+      "command_end_ns": 29492711356,
+      "command": "service on",
+      "latency_ms": null
+    },
+    {
+      "command_end_ns": 29550598781,
+      "command": "service off",
+      "latency_ms": null
+    },
+    {
+      "command_end_ns": 29591812281,
+      "command": "service on",
+      "latency_ms": null
+    },
+    {
+      "command_end_ns": 29649799731,
+      "command": "service off",
+      "latency_ms": null
+    },
+    {
+      "command_end_ns": 29701113231,
+      "command": "service on",
+      "latency_ms": null
+    },
+    {
+      "command_end_ns": 29759400781,
+      "command": "service off",
+      "latency_ms": null
+    },
+    {
+      "command_end_ns": 29817914581,
+      "command": "service on",
+      "latency_ms": null
+    },
+    {
+      "command_end_ns": 29842801706,
+      "command": "service off",
+      "latency_ms": null
+    },
+    {
+      "command_end_ns": 29892615256,
+      "command": "service on",
+      "latency_ms": null
+    },
+    {
+      "command_end_ns": 29951102706,
+      "command": "service off",
+      "latency_ms": null
+    },
+    {
+      "command_end_ns": 30008516281,
+      "command": "service on",
+      "latency_ms": null
+    },
+    {
+      "command_end_ns": 30067803756,
+      "command": "service off",
+      "latency_ms": null
+    },
+    {
+      "command_end_ns": 30117217331,
+      "command": "service on",
+      "latency_ms": null
+    },
+    {
+      "command_end_ns": 30159604606,
+      "command": "service off",
+      "latency_ms": null
+    },
+    {
+      "command_end_ns": 30217718231,
+      "command": "service on",
+      "latency_ms": null
+    },
+    {
+      "command_end_ns": 30241805381,
+      "command": "service off",
+      "latency_ms": null
+    },
+    {
+      "command_end_ns": 30292718931,
+      "command": "service on",
+      "latency_ms": null
+    },
+    {
+      "command_end_ns": 30351106381,
+      "command": "service off",
+      "latency_ms": null
+    },
+    {
+      "command_end_ns": 30409219981,
+      "command": "service on",
+      "latency_ms": null
+    },
+    {
+      "command_end_ns": 30467807431,
+      "command": "service off",
+      "latency_ms": null
+    },
+    {
+      "command_end_ns": 30517920981,
+      "command": "service on",
+      "latency_ms": null
+    },
+    {
+      "command_end_ns": 30551108206,
+      "command": "service off",
+      "latency_ms": null
+    },
+    {
+      "command_end_ns": 30601021856,
+      "command": "service on",
+      "latency_ms": null
+    },
+    {
+      "command_end_ns": 30659709431,
+      "command": "service off",
+      "latency_ms": null
+    },
+    {
+      "command_end_ns": 30708522931,
+      "command": "service on",
+      "latency_ms": null
+    },
+    {
+      "command_end_ns": 30741910231,
+      "command": "service off",
+      "latency_ms": null
+    },
+    {
+      "command_end_ns": 30817723981,
+      "command": "service on",
+      "latency_ms": null
+    },
+    {
+      "command_end_ns": 30842811131,
+      "command": "service off",
+      "latency_ms": null
+    },
+    {
+      "command_end_ns": 30901124731,
+      "command": "service on",
+      "latency_ms": null
+    },
+    {
+      "command_end_ns": 30943112006,
+      "command": "service off",
+      "latency_ms": null
+    },
+    {
+      "command_end_ns": 31000125681,
+      "command": "service on",
+      "latency_ms": null
+    },
+    {
+      "command_end_ns": 31059413106,
+      "command": "service off",
+      "latency_ms": null
+    },
+    {
+      "command_end_ns": 31108631631,
+      "command": "service on",
+      "latency_ms": null
+    },
+    {
+      "command_end_ns": 31159514006,
+      "command": "service off",
+      "latency_ms": null
+    },
+    {
+      "command_end_ns": 31217627656,
+      "command": "service on",
+      "latency_ms": null
+    },
+    {
+      "command_end_ns": 31259514931,
+      "command": "service off",
+      "latency_ms": null
+    },
+    {
+      "command_end_ns": 31309428481,
+      "command": "service on",
+      "latency_ms": null
+    },
+    {
+      "command_end_ns": 31367715931,
+      "command": "service off",
+      "latency_ms": null
+    },
+    {
+      "command_end_ns": 31417729481,
+      "command": "service on",
+      "latency_ms": null
+    },
+    {
+      "command_end_ns": 31466216881,
+      "command": "service off",
+      "latency_ms": null
+    },
+    {
+      "command_end_ns": 31491830206,
+      "command": "service on",
+      "latency_ms": null
+    },
+    {
+      "command_end_ns": 31551217606,
+      "command": "service off",
+      "latency_ms": null
+    },
+    {
+      "command_end_ns": 31601131156,
+      "command": "service on",
+      "latency_ms": null
+    },
+    {
+      "command_end_ns": 31659418606,
+      "command": "service off",
+      "latency_ms": null
+    },
+    {
+      "command_end_ns": 31709432156,
+      "command": "service on",
+      "latency_ms": null
+    },
+    {
+      "command_end_ns": 31767619606,
+      "command": "service off",
+      "latency_ms": null
+    },
+    {
+      "command_end_ns": 31791432956,
+      "command": "service on",
+      "latency_ms": null
+    },
+    {
+      "command_end_ns": 31858638506,
+      "command": "service off",
+      "latency_ms": null
+    },
+    {
+      "command_end_ns": 31909433981,
+      "command": "service on",
+      "latency_ms": null
+    },
+    {
+      "command_end_ns": 31967821431,
+      "command": "service off",
+      "latency_ms": null
+    },
+    {
+      "command_end_ns": 32018034981,
+      "command": "service on",
+      "latency_ms": null
+    },
+    {
+      "command_end_ns": 32043022131,
+      "command": "service off",
+      "latency_ms": null
+    },
+    {
+      "command_end_ns": 32092635681,
+      "command": "service on",
+      "latency_ms": null
+    },
+    {
+      "command_end_ns": 32151123106,
+      "command": "service off",
+      "latency_ms": null
+    },
+    {
+      "command_end_ns": 32209436731,
+      "command": "service on",
+      "latency_ms": null
+    },
+    {
+      "command_end_ns": 32259424106,
+      "command": "service off",
+      "latency_ms": null
+    },
+    {
+      "command_end_ns": 32317737731,
+      "command": "service on",
+      "latency_ms": null
+    },
+    {
+      "command_end_ns": 32350777406,
+      "command": "service off",
+      "latency_ms": null
+    },
+    {
+      "command_end_ns": 32400938506,
+      "command": "service on",
+      "latency_ms": null
+    },
+    {
+      "command_end_ns": 32450125881,
+      "command": "service off",
+      "latency_ms": null
+    },
+    {
+      "command_end_ns": 32509339481,
+      "command": "service on",
+      "latency_ms": null
+    },
+    {
+      "command_end_ns": 32559526856,
+      "command": "service off",
+      "latency_ms": null
+    },
+    {
+      "command_end_ns": 32609440406,
+      "command": "service on",
+      "latency_ms": null
+    },
+    {
+      "command_end_ns": 32667827856,
+      "command": "service off",
+      "latency_ms": null
+    },
+    {
+      "command_end_ns": 32691541206,
+      "command": "service on",
+      "latency_ms": null
+    },
+    {
+      "command_end_ns": 32751128606,
+      "command": "service off",
+      "latency_ms": null
+    },
+    {
+      "command_end_ns": 32801042156,
+      "command": "service on",
+      "latency_ms": null
+    },
+    {
+      "command_end_ns": 32851229506,
+      "command": "service off",
+      "latency_ms": null
+    },
+    {
+      "command_end_ns": 32892743006,
+      "command": "service on",
+      "latency_ms": null
+    },
+    {
+      "command_end_ns": 32942830381,
+      "command": "service off",
+      "latency_ms": null
+    },
+    {
+      "command_end_ns": 33017644156,
+      "command": "service on",
+      "latency_ms": null
+    },
+    {
+      "command_end_ns": 33041631306,
+      "command": "service off",
+      "latency_ms": null
+    },
+    {
+      "command_end_ns": 33108444931,
+      "command": "service on",
+      "latency_ms": null
+    },
+    {
+      "command_end_ns": 33158732306,
+      "command": "service off",
+      "latency_ms": null
+    },
+    {
+      "command_end_ns": 33216146006,
+      "command": "service on",
+      "latency_ms": null
+    },
+    {
+      "command_end_ns": 33266533381,
+      "command": "service off",
+      "latency_ms": null
+    },
+    {
+      "command_end_ns": 33300446756,
+      "command": "service on",
+      "latency_ms": null
+    },
+    {
+      "command_end_ns": 33350934131,
+      "command": "service off",
+      "latency_ms": null
+    },
+    {
+      "command_end_ns": 33409347731,
+      "command": "service on",
+      "latency_ms": null
+    },
+    {
+      "command_end_ns": 33467774531,
+      "command": "service off",
+      "latency_ms": null
+    },
+    {
+      "command_end_ns": 33492748506,
+      "command": "service on",
+      "latency_ms": null
+    },
+    {
+      "command_end_ns": 33551135931,
+      "command": "service off",
+      "latency_ms": null
+    },
+    {
+      "command_end_ns": 33609349581,
+      "command": "service on",
+      "latency_ms": null
+    },
+    {
+      "command_end_ns": 33667837006,
+      "command": "service off",
+      "latency_ms": null
+    },
+    {
+      "command_end_ns": 33709350481,
+      "command": "service on",
+      "latency_ms": null
+    },
+    {
+      "command_end_ns": 33767937931,
+      "command": "service off",
+      "latency_ms": null
+    },
+    {
+      "command_end_ns": 33791651281,
+      "command": "service on",
+      "latency_ms": null
+    },
+    {
+      "command_end_ns": 33851138681,
+      "command": "service off",
+      "latency_ms": null
+    },
+    {
+      "command_end_ns": 33909352331,
+      "command": "service on",
+      "latency_ms": null
+    },
+    {
+      "command_end_ns": 33958539631,
+      "command": "service off",
+      "latency_ms": null
+    },
+    {
+      "command_end_ns": 34009253231,
+      "command": "service on",
+      "latency_ms": null
+    },
+    {
+      "command_end_ns": 34067840681,
+      "command": "service off",
+      "latency_ms": null
+    },
+    {
+      "command_end_ns": 34117654231,
+      "command": "service on",
+      "latency_ms": null
+    },
+    {
+      "command_end_ns": 34142741381,
+      "command": "service off",
+      "latency_ms": null
+    },
+    {
+      "command_end_ns": 34208760556,
+      "command": "service on",
+      "latency_ms": null
+    },
+    {
+      "command_end_ns": 34258342881,
+      "command": "service off",
+      "latency_ms": null
+    },
+    {
+      "command_end_ns": 34309456481,
+      "command": "service on",
+      "latency_ms": null
+    },
+    {
+      "command_end_ns": 34359243856,
+      "command": "service off",
+      "latency_ms": null
+    },
+    {
+      "command_end_ns": 34409357406,
+      "command": "service on",
+      "latency_ms": null
+    },
+    {
+      "command_end_ns": 34459444756,
+      "command": "service off",
+      "latency_ms": null
+    },
+    {
+      "command_end_ns": 34509458581,
+      "command": "service on",
+      "latency_ms": null
+    },
+    {
+      "command_end_ns": 34559445931,
+      "command": "service off",
+      "latency_ms": null
+    },
+    {
+      "command_end_ns": 34617659581,
+      "command": "service on",
+      "latency_ms": null
+    },
+    {
+      "command_end_ns": 34667846931,
+      "command": "service off",
+      "latency_ms": null
+    },
+    {
+      "command_end_ns": 34692660256,
+      "command": "service on",
+      "latency_ms": null
+    },
+    {
+      "command_end_ns": 34751147681,
+      "command": "service off",
+      "latency_ms": null
+    },
+    {
+      "command_end_ns": 34800861256,
+      "command": "service on",
+      "latency_ms": null
+    },
+    {
+      "command_end_ns": 34859548681,
+      "command": "service off",
+      "latency_ms": null
+    },
+    {
+      "command_end_ns": 34918062306,
+      "command": "service on",
+      "latency_ms": null
+    },
+    {
+      "command_end_ns": 34951149506,
+      "command": "service off",
+      "latency_ms": null
+    },
+    {
+      "command_end_ns": 35001063106,
+      "command": "service on",
+      "latency_ms": null
+    },
+    {
+      "command_end_ns": 35051150431,
+      "command": "service off",
+      "latency_ms": null
+    },
+    {
+      "command_end_ns": 35109364356,
+      "command": "service on",
+      "latency_ms": null
+    },
+    {
+      "command_end_ns": 35151151606,
+      "command": "service off",
+      "latency_ms": null
+    },
+    {
+      "command_end_ns": 35209165231,
+      "command": "service on",
+      "latency_ms": null
+    },
+    {
+      "command_end_ns": 35258152631,
+      "command": "service off",
+      "latency_ms": null
+    },
+    {
+      "command_end_ns": 35316797431,
+      "command": "service on",
+      "latency_ms": null
+    },
+    {
+      "command_end_ns": 35367653606,
+      "command": "service off",
+      "latency_ms": null
+    },
+    {
+      "command_end_ns": 35392666931,
+      "command": "service on",
+      "latency_ms": null
+    },
+    {
+      "command_end_ns": 35458907156,
+      "command": "service off",
+      "latency_ms": null
+    },
+    {
+      "command_end_ns": 35509368231,
+      "command": "service on",
+      "latency_ms": null
+    }
+  ],
+  "service_pairing_limit": "Ordered matching is only a valid response-latency claim when RX/queue counters and unmatched commands show no loss. Under overload it is descriptive, not proof of correct response identity.",
+  "event_fields_complete": true,
+  "event_seq_strict": true,
+  "event_counts": {
+    "BASELINE_READY": 1,
+    "COMMAND_REJECTED": 1,
+    "DIAGNOSTIC": 1,
+    "SERVICE_OFF": 19,
+    "SERVICE_ON": 17,
+    "USER_NEAR": 1
+  },
+  "rejects": [
+    {
+      "seq": "40",
+      "t": "22488",
+      "type": "COMMAND_REJECTED",
+      "mode": "CONTROL",
+      "severity": "INFO",
+      "ax": "0",
+      "ay": "0",
+      "az": "1000",
+      "adc": "1001",
+      "metric": "1"
+    }
+  ],
+  "sensor_transitions": [],
+  "baseline_transitions": [
+    {
+      "seq": "1",
+      "t": "2045",
+      "type": "BASELINE_READY",
+      "mode": "CONTROL",
+      "severity": "INFO",
+      "ax": "0",
+      "ay": "0",
+      "az": "1000",
+      "adc": "1001",
+      "metric": "1001"
+    }
+  ],
+  "exports": [
+    {
+      "start_ns": 20561281775,
+      "end_ns": 22465238006,
+      "slots": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62
+      ],
+      "ok": true,
+      "complete": false,
+      "duration_ms": 1903.956231,
+      "pir_stimuli_during": [
+        20747837950
+      ],
+      "event_lines_during": 35
+    }
+  ],
+  "export_duration_ms": {
+    "n": 0
+  },
+  "commit_latency_ms": {
+    "n": 22,
+    "min_ms": 21,
+    "avg_ms": 56.63636363636363,
+    "max_ms": 307,
+    "p99_ms": 307
+  },
+  "audit_failure_observations": [],
+  "RXDIAG": [
+    {
+      "bytes": "13",
+      "errors": "0",
+      "drop": "0",
+      "armfail": "0",
+      "retry": "0",
+      "pending": "0",
+      "recorded": "0",
+      "first": "0",
+      "state": "0",
+      "err": "0",
+      "dispatch": "1",
+      "line": "stats",
+      "ore": "0"
+    }
+  ],
+  "HEALTH": [],
+  "limitations": "1ms timestamps; native full UART line is output response. Synthetic FR schedule limits are in FR.result.json. Flash readback failure remains a failed persistent-journal requirement."
+}

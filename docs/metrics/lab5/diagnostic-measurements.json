@@ -1,0 +1,476 @@
+{
+  "nov27-boot-interface-probe": {
+    "version": "boot-interface",
+    "scenario": "probe",
+    "elf": "f64e106dd85fba1a6de62643e1899a216777629289e030119f98d5426013bb2a",
+    "completed": false,
+    "fatal": [
+      "FATAL assert qep_hsm:310"
+    ],
+    "task_stats": [],
+    "OS": [],
+    "QSTAT": [],
+    "max_lock_wait_when_contended_ms": {
+      "n": 0
+    },
+    "all_probe_wait_ms": {
+      "n": 0
+    },
+    "probe_statuses": {},
+    "commit_latency_ms": {
+      "n": 0
+    },
+    "imu": null,
+    "rx": [],
+    "gpio_event": {
+      "n": 0
+    },
+    "uart_missing": 0,
+    "raw": "runs/nov27-boot-interface-probe/uart.raw",
+    "vcd": "0eedc35b7aeddef3c7550a61354568e9d579307bc8da4dfc7a1481f2ae670a89",
+    "result": "runs/nov27-boot-interface-probe/result.json"
+  },
+  "nov27-frame-id-isolation": {
+    "version": "frame-id",
+    "scenario": "probe",
+    "elf": "169db51481a8e9226145bc9718d3d064ebe662c6b035f9d96dd1719109383f53",
+    "completed": true,
+    "fatal": [],
+    "task_stats": [
+      {
+        "name": "Wire",
+        "priority": "2",
+        "runtime_ms": "3",
+        "stack_free_words": "136",
+        "state": "0"
+      },
+      {
+        "name": "Journal",
+        "priority": "1",
+        "runtime_ms": "5",
+        "stack_free_words": "78",
+        "state": "1"
+      },
+      {
+        "name": "IDLE",
+        "priority": "0",
+        "runtime_ms": "1511",
+        "stack_free_words": "59",
+        "state": "1"
+      },
+      {
+        "name": "Case",
+        "priority": "3",
+        "runtime_ms": "20",
+        "stack_free_words": "128",
+        "state": "1"
+      }
+    ],
+    "OS": [
+      {
+        "t": "1587",
+        "total_ms": "1541",
+        "tick_hz": "1000",
+        "ticks": "1572",
+        "switches": "4851",
+        "heap_total": "0",
+        "free": "0",
+        "min_free": "0",
+        "msp_used": "448",
+        "lock_timeout": "0",
+        "range_errors": "0"
+      }
+    ],
+    "QSTAT": [
+      {
+        "sampled_peak_journal": "2",
+        "sampled_peak_wire": "7",
+        "sampled_peak_case": "2",
+        "pool1_min": "26",
+        "pool2_min": "9",
+        "pool3_min": "4",
+        "tx_drop": "0",
+        "i2c_drop": "0"
+      }
+    ],
+    "max_lock_wait_when_contended_ms": {
+      "n": 0
+    },
+    "all_probe_wait_ms": {
+      "n": 1,
+      "min": 7,
+      "mean": 7,
+      "max": 7
+    },
+    "probe_statuses": {
+      "OK": 1
+    },
+    "commit_latency_ms": {
+      "n": 4,
+      "min": 19,
+      "mean": 1020.25,
+      "max": 4023
+    },
+    "imu": {
+      "name": "imu",
+      "n": "679",
+      "min_us": "19",
+      "avg_us": "91",
+      "max_us": "549",
+      "jitter_min_ms": "-12",
+      "jitter_max_ms": "1002",
+      "skipped": "99",
+      "late": "0"
+    },
+    "rx": [
+      {
+        "bytes": "117",
+        "errors": "0",
+        "drop": "3",
+        "armfail": "0",
+        "retry": "0",
+        "pending": "0",
+        "recorded": "0",
+        "first": "0",
+        "state": "0",
+        "err": "0",
+        "dispatch": "2",
+        "line": "audit",
+        "ore": "0"
+      }
+    ],
+    "gpio_event": {
+      "n": 0
+    },
+    "uart_missing": 0,
+    "raw": "runs/nov27-frame-id-isolation/uart.raw",
+    "vcd": "6abb7a23f560b6e145a1875e795334b21606251e728299b3c166777851407fdf",
+    "result": "runs/nov27-frame-id-isolation/result.json"
+  },
+  "nov27-lab3-S3": {
+    "version": "lab3",
+    "scenario": "S3",
+    "elf": "f590fce01599ede617ef5132aa32283ace665a380d6b937c8135ce19d3eff636",
+    "completed": true,
+    "fatal": [],
+    "task_stats": [],
+    "OS": [],
+    "QSTAT": [],
+    "max_lock_wait_when_contended_ms": {
+      "n": 0
+    },
+    "all_probe_wait_ms": {
+      "n": 0
+    },
+    "probe_statuses": {},
+    "commit_latency_ms": {
+      "n": 64,
+      "min": 8,
+      "mean": 11.953125,
+      "max": 27
+    },
+    "imu": {
+      "name": "imu",
+      "n": "21949",
+      "min_us": "145",
+      "avg_us": "1759",
+      "max_us": "5092",
+      "jitter_min_ms": "-3",
+      "jitter_max_ms": "3",
+      "skipped": "0",
+      "late": "0"
+    },
+    "rx": [
+      {
+        "bytes": "13",
+        "errors": "0",
+        "drop": "0",
+        "armfail": "0",
+        "retry": "0",
+        "pending": "0",
+        "recorded": "0",
+        "first": "0",
+        "state": "0",
+        "err": "0",
+        "dispatch": "1",
+        "line": "stats",
+        "ore": "0"
+      },
+      {
+        "bytes": "2577",
+        "errors": "0",
+        "drop": "0",
+        "armfail": "0",
+        "retry": "0",
+        "pending": "0",
+        "recorded": "0",
+        "first": "0",
+        "state": "0",
+        "err": "0",
+        "dispatch": "2",
+        "line": "audit",
+        "ore": "0"
+      },
+      {
+        "bytes": "2616",
+        "errors": "0",
+        "drop": "0",
+        "armfail": "0",
+        "retry": "0",
+        "pending": "0",
+        "recorded": "0",
+        "first": "0",
+        "state": "0",
+        "err": "0",
+        "dispatch": "2",
+        "line": "audit",
+        "ore": "0"
+      }
+    ],
+    "gpio_event": {
+      "n": 45,
+      "min_us": 15368.731,
+      "avg_us": 32340.661,
+      "max_us": 51756.381,
+      "p99_us": 51756.381
+    },
+    "uart_missing": 0,
+    "raw": "runs/nov27-lab3-S3/uart.raw",
+    "vcd": "06078ac444b7e07737ac5b63fb44cdb031fbc2e00582099ef9b12ced65244803",
+    "result": "runs/nov27-lab3-S3/result.json"
+  },
+  "nov27-qp-S3": {
+    "version": "qp",
+    "scenario": "S3",
+    "elf": "692ebe46a4e1d847c052897521ee378286dc6bb5cb463da199ebe8c03c8f4194",
+    "completed": false,
+    "fatal": [
+      "FATAL assert port.c:803"
+    ],
+    "task_stats": [],
+    "OS": [],
+    "QSTAT": [],
+    "max_lock_wait_when_contended_ms": {
+      "n": 0
+    },
+    "all_probe_wait_ms": {
+      "n": 0
+    },
+    "probe_statuses": {},
+    "commit_latency_ms": {
+      "n": 8,
+      "min": 29,
+      "mean": 1820.625,
+      "max": 5515
+    },
+    "imu": {
+      "name": "imu",
+      "n": "52",
+      "min_us": "91",
+      "avg_us": "100",
+      "max_us": "550",
+      "jitter_min_ms": "0",
+      "jitter_max_ms": "0",
+      "skipped": "0",
+      "late": "0"
+    },
+    "rx": [
+      {
+        "bytes": "13",
+        "errors": "0",
+        "drop": "0",
+        "armfail": "0",
+        "retry": "0",
+        "pending": "0",
+        "recorded": "0",
+        "first": "0",
+        "state": "0",
+        "err": "0",
+        "dispatch": "1",
+        "line": "stats",
+        "ore": "0"
+      }
+    ],
+    "gpio_event": {
+      "n": 2,
+      "min_us": 33921.656,
+      "avg_us": 34031.256,
+      "max_us": 34140.856,
+      "p99_us": 34140.856
+    },
+    "uart_missing": 0,
+    "raw": "runs/nov27-qp-S3/uart.raw",
+    "vcd": "c826a255998fc3cb0206ba655c1a2ea5ede2485f2ca020e698bc738ee8637667",
+    "result": "runs/nov27-qp-S3/result.json"
+  },
+  "nov27-qp-S3-postmortem": {
+    "version": "qp",
+    "scenario": "S3",
+    "elf": "692ebe46a4e1d847c052897521ee378286dc6bb5cb463da199ebe8c03c8f4194",
+    "completed": false,
+    "fatal": [],
+    "task_stats": [],
+    "OS": [],
+    "QSTAT": [],
+    "max_lock_wait_when_contended_ms": {
+      "n": 0
+    },
+    "all_probe_wait_ms": {
+      "n": 0
+    },
+    "probe_statuses": {},
+    "commit_latency_ms": {
+      "n": 2,
+      "min": 30,
+      "mean": 30,
+      "max": 30
+    },
+    "imu": {
+      "name": "imu",
+      "n": "52",
+      "min_us": "91",
+      "avg_us": "100",
+      "max_us": "550",
+      "jitter_min_ms": "0",
+      "jitter_max_ms": "0",
+      "skipped": "0",
+      "late": "0"
+    },
+    "rx": [
+      {
+        "bytes": "13",
+        "errors": "0",
+        "drop": "0",
+        "armfail": "0",
+        "retry": "0",
+        "pending": "0",
+        "recorded": "0",
+        "first": "0",
+        "state": "0",
+        "err": "0",
+        "dispatch": "1",
+        "line": "stats",
+        "ore": "0"
+      }
+    ],
+    "gpio_event": {
+      "n": 1,
+      "min_us": 33881.906,
+      "avg_us": 33881.906,
+      "max_us": 33881.906,
+      "p99_us": 33881.906
+    },
+    "uart_missing": 0,
+    "raw": "runs/nov27-qp-S3-postmortem/uart.raw",
+    "vcd": "a5a3d7ba60c1fbf55bf15e3ea37d34a3c09f33e19d899bc25691988266b90a8a",
+    "result": "runs/nov27-qp-S3-postmortem/result.json"
+  },
+  "nov27-rtos-S3": {
+    "version": "rtos",
+    "scenario": "S3",
+    "elf": "8dadadbfd5404180b5669ceb791800b136b16ed417cb67d7bd764c81d5a5d50a",
+    "completed": false,
+    "fatal": [],
+    "task_stats": [],
+    "OS": [],
+    "QSTAT": [],
+    "max_lock_wait_when_contended_ms": {
+      "n": 0
+    },
+    "all_probe_wait_ms": {
+      "n": 0
+    },
+    "probe_statuses": {},
+    "commit_latency_ms": {
+      "n": 64,
+      "min": 14,
+      "mean": 20.515625,
+      "max": 41
+    },
+    "imu": {
+      "name": "imu",
+      "n": "21546",
+      "min_us": "145",
+      "avg_us": "1762",
+      "max_us": "5095",
+      "jitter_min_ms": "-4",
+      "jitter_max_ms": "3",
+      "skipped": "0",
+      "late": "0"
+    },
+    "rx": [
+      {
+        "bytes": "13",
+        "errors": "0",
+        "drop": "0",
+        "armfail": "0",
+        "retry": "0",
+        "pending": "0",
+        "recorded": "0",
+        "first": "0",
+        "state": "0",
+        "err": "0",
+        "dispatch": "1",
+        "line": "stats",
+        "ore": "0"
+      },
+      {
+        "bytes": "2577",
+        "errors": "0",
+        "drop": "0",
+        "armfail": "0",
+        "retry": "0",
+        "pending": "0",
+        "recorded": "0",
+        "first": "0",
+        "state": "0",
+        "err": "0",
+        "dispatch": "2",
+        "line": "audit",
+        "ore": "0"
+      }
+    ],
+    "gpio_event": {
+      "n": 45,
+      "min_us": 15797.806,
+      "avg_us": 31694.467666666667,
+      "max_us": 46126.606,
+      "p99_us": 46126.606
+    },
+    "uart_missing": 0,
+    "raw": "runs/nov27-rtos-S3/uart.raw",
+    "vcd": "ea311229cb5ccb98c6694be03b16717c8b3c783cbc1423da1213d0b5373ad741",
+    "result": "runs/nov27-rtos-S3/result.json"
+  },
+  "nov27-startup-postmortem": {
+    "version": "boot-interface",
+    "scenario": "probe",
+    "elf": "f64e106dd85fba1a6de62643e1899a216777629289e030119f98d5426013bb2a",
+    "completed": false,
+    "fatal": [
+      "FATAL assert qep_hsm:310"
+    ],
+    "task_stats": [],
+    "OS": [],
+    "QSTAT": [],
+    "max_lock_wait_when_contended_ms": {
+      "n": 0
+    },
+    "all_probe_wait_ms": {
+      "n": 0
+    },
+    "probe_statuses": {},
+    "commit_latency_ms": {
+      "n": 0
+    },
+    "imu": null,
+    "rx": [],
+    "gpio_event": {
+      "n": 0
+    },
+    "uart_missing": 0,
+    "raw": "runs/nov27-startup-postmortem/uart.raw",
+    "vcd": "7d047a94e4e9464c1f88a5b5e57986583693467d972a911335b308a3ed21ef25",
+    "result": "runs/nov27-startup-postmortem/result.json"
+  }
+}

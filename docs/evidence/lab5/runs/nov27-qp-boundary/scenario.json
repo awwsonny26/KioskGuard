@@ -1,0 +1,123 @@
+{
+  "name": "boundary",
+  "duration_ms": 240000,
+  "absolute_mcu": false,
+  "actions": [
+    {
+      "at_mcu_ms": 1000,
+      "command": "stats"
+    },
+    {
+      "at_mcu_ms": 2000,
+      "command": "rxdiag"
+    },
+    {
+      "at_mcu_ms": 10000,
+      "command": "rate 20"
+    },
+    {
+      "at_mcu_ms": 20000,
+      "command": "export"
+    },
+    {
+      "at_mcu_ms": 20000,
+      "flood_hz": 20,
+      "flood_ms": 15000
+    },
+    {
+      "at_mcu_ms": 60000,
+      "command": "health"
+    },
+    {
+      "at_mcu_ms": 61500,
+      "command": "rxdiag"
+    },
+    {
+      "at_mcu_ms": 63000,
+      "command": "stats"
+    },
+    {
+      "at_mcu_ms": 70000,
+      "command": "rate 10"
+    },
+    {
+      "at_mcu_ms": 80000,
+      "command": "export"
+    },
+    {
+      "at_mcu_ms": 80000,
+      "flood_hz": 100,
+      "flood_ms": 15000
+    },
+    {
+      "at_mcu_ms": 120000,
+      "command": "health"
+    },
+    {
+      "at_mcu_ms": 121500,
+      "command": "rxdiag"
+    },
+    {
+      "at_mcu_ms": 123000,
+      "command": "stats"
+    },
+    {
+      "at_mcu_ms": 130000,
+      "command": "rate 5"
+    },
+    {
+      "at_mcu_ms": 140000,
+      "command": "export"
+    },
+    {
+      "at_mcu_ms": 140000,
+      "flood_hz": 500,
+      "flood_ms": 15000
+    },
+    {
+      "at_mcu_ms": 180000,
+      "command": "health"
+    },
+    {
+      "at_mcu_ms": 181500,
+      "command": "rxdiag"
+    },
+    {
+      "at_mcu_ms": 183000,
+      "command": "stats"
+    },
+    {
+      "at_mcu_ms": 190000,
+      "command": "rate 20"
+    },
+    {
+      "at_mcu_ms": 200000,
+      "command": "export"
+    },
+    {
+      "at_mcu_ms": 200000,
+      "flood_hz": 1000,
+      "flood_ms": 15000
+    },
+    {
+      "at_mcu_ms": 233000,
+      "command": "stats"
+    },
+    {
+      "at_mcu_ms": 234000,
+      "command": "health"
+    },
+    {
+      "at_mcu_ms": 235000,
+      "command": "audit status"
+    },
+    {
+      "at_mcu_ms": 236000,
+      "command": "rxdiag"
+    },
+    {
+      "at_mcu_ms": 237000,
+      "command": "tasks"
+    }
+  ]
+}

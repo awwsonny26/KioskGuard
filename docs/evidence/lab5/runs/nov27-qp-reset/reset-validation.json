@@ -1,0 +1,50 @@
+{
+  "verified": false,
+  "checks": {
+    "raw_hash": true,
+    "native_all_raw": false,
+    "two_native_boots": false,
+    "no_fatal": true
+  },
+  "segments": [
+    {
+      "samples": 32,
+      "first_mcu_ms": 16,
+      "last_mcu_ms": 15516,
+      "monotonic": true,
+      "max_gap_ms": 500,
+      "first_events": [
+        {
+          "seq": "1",
+          "t": "2045",
+          "type": "BASELINE_READY",
+          "mode": "CONTROL",
+          "severity": "INFO",
+          "ax": "0",
+          "ay": "0",
+          "az": "1000",
+          "adc": "1001",
+          "metric": "1001"
+        },
+        {
+          "seq": "2",
+          "t": "6557",
+          "type": "SERVICE_ON",
+          "mode": "SERVICE",
+          "severity": "INFO",
+          "ax": "0",
+          "ay": "0",
+          "az": "1000",
+          "adc": "1001",
+          "metric": "0"
+        }
+      ],
+      "audit_boot": []
+    }
+  ],
+  "raw_observed_boots": 0,
+  "native_observed_boots": 1,
+  "reason": "No UART progress for30hostseconds",
+  "elf_sha256": "692ebe46a4e1d847c052897521ee378286dc6bb5cb463da199ebe8c03c8f4194",
+  "scope": "One own NVIC SYSRESETREQ run; primary full native UART and unchanged hash-checked RFC subset. Not a continuous S2. Model-specific recovery only."
+}

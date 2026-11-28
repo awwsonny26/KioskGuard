@@ -1,0 +1,67 @@
+{"kind": "connected", "utc": "2026-11-27T09:15:52.751417+00:00", "monotonic_ns": 2454946666}
+{"kind": "rx", "utc": "2026-11-27T09:15:53.016529+00:00", "monotonic_ns": 2720057000, "offset": 0, "size": 86}
+{"kind": "start", "utc": "2026-11-27T09:15:53.016674+00:00", "monotonic_ns": 2720193083, "first_mcu_ms": 516}
+{"kind": "rx", "utc": "2026-11-27T09:15:53.504831+00:00", "monotonic_ns": 3208350291, "offset": 86, "size": 40}
+{"kind": "rx", "utc": "2026-11-27T09:15:53.530663+00:00", "monotonic_ns": 3234181833, "offset": 126, "size": 62}
+{"kind": "rx", "utc": "2026-11-27T09:15:54.019389+00:00", "monotonic_ns": 3722900000, "offset": 188, "size": 87}
+{"kind": "tx", "utc": "2026-11-27T09:15:54.019580+00:00", "monotonic_ns": 3723082541, "command": "stats", "planned": 1000, "latest_mcu_ms": 1516}
+{"kind": "rx", "utc": "2026-11-27T09:15:54.040571+00:00", "monotonic_ns": 3744077958, "offset": 275, "size": 102}
+{"kind": "rx", "utc": "2026-11-27T09:15:54.062934+00:00", "monotonic_ns": 3766441375, "offset": 377, "size": 170}
+{"kind": "rx", "utc": "2026-11-27T09:15:54.084555+00:00", "monotonic_ns": 3788064625, "offset": 547, "size": 230}
+{"kind": "rx", "utc": "2026-11-27T09:15:54.105555+00:00", "monotonic_ns": 3809063625, "offset": 777, "size": 165}
+{"kind": "rx", "utc": "2026-11-27T09:15:54.127300+00:00", "monotonic_ns": 3830809458, "offset": 942, "size": 229}
+{"kind": "rx", "utc": "2026-11-27T09:15:54.518945+00:00", "monotonic_ns": 4222453125, "offset": 1171, "size": 102}
+{"kind": "rx", "utc": "2026-11-27T09:15:54.539449+00:00", "monotonic_ns": 4242951833, "offset": 1273, "size": 106}
+{"kind": "rx", "utc": "2026-11-27T09:15:55.012980+00:00", "monotonic_ns": 4716474875, "offset": 1379, "size": 90}
+{"kind": "tx", "utc": "2026-11-27T09:15:55.013088+00:00", "monotonic_ns": 4716575750, "command": "rxdiag", "planned": 2000, "latest_mcu_ms": 2516}
+{"kind": "rx", "utc": "2026-11-27T09:15:55.034040+00:00", "monotonic_ns": 4737536833, "offset": 1469, "size": 122}
+{"kind": "rx", "utc": "2026-11-27T09:15:55.498037+00:00", "monotonic_ns": 5201525750, "offset": 1591, "size": 1}
+{"kind": "rx", "utc": "2026-11-27T09:15:55.519722+00:00", "monotonic_ns": 5223262291, "offset": 1592, "size": 104}
+{"kind": "rx", "utc": "2026-11-27T09:15:55.998511+00:00", "monotonic_ns": 5701994000, "offset": 1696, "size": 26}
+{"kind": "rx", "utc": "2026-11-27T09:15:56.023013+00:00", "monotonic_ns": 5726496208, "offset": 1722, "size": 64}
+{"kind": "rx", "utc": "2026-11-27T09:15:56.496999+00:00", "monotonic_ns": 6200471291, "offset": 1786, "size": 1}
+{"kind": "rx", "utc": "2026-11-27T09:15:56.520201+00:00", "monotonic_ns": 6223674375, "offset": 1787, "size": 104}
+{"kind": "rx", "utc": "2026-11-27T09:15:56.995422+00:00", "monotonic_ns": 6698888791, "offset": 1891, "size": 1}
+{"kind": "rx", "utc": "2026-11-27T09:15:57.017782+00:00", "monotonic_ns": 6721246875, "offset": 1892, "size": 89}
+{"kind": "rx", "utc": "2026-11-27T09:15:57.516521+00:00", "monotonic_ns": 7219979500, "offset": 1981, "size": 105}
+{"kind": "rx", "utc": "2026-11-27T09:15:58.015396+00:00", "monotonic_ns": 7718851625, "offset": 2086, "size": 90}
+{"kind": "rx", "utc": "2026-11-27T09:15:58.498249+00:00", "monotonic_ns": 8201698416, "offset": 2176, "size": 1}
+{"kind": "rx", "utc": "2026-11-27T09:15:58.519695+00:00", "monotonic_ns": 8223172958, "offset": 2177, "size": 104}
+{"kind": "rx", "utc": "2026-11-27T09:15:59.005302+00:00", "monotonic_ns": 8708746208, "offset": 2281, "size": 27}
+{"kind": "rx", "utc": "2026-11-27T09:15:59.034892+00:00", "monotonic_ns": 8738333750, "offset": 2308, "size": 63}
+{"kind": "tx", "utc": "2026-11-27T09:15:59.035019+00:00", "monotonic_ns": 8738451083, "command": "service on", "planned": 6000, "latest_mcu_ms": 6516}
+{"kind": "rx", "utc": "2026-11-27T09:15:59.058528+00:00", "monotonic_ns": 8761969041, "offset": 2371, "size": 99}
+{"kind": "rx", "utc": "2026-11-27T09:15:59.085308+00:00", "monotonic_ns": 8788748166, "offset": 2470, "size": 48}
+{"kind": "rx", "utc": "2026-11-27T09:15:59.519709+00:00", "monotonic_ns": 9223147000, "offset": 2518, "size": 105}
+{"kind": "rx", "utc": "2026-11-27T09:16:00.019592+00:00", "monotonic_ns": 9723025250, "offset": 2623, "size": 90}
+{"kind": "rx", "utc": "2026-11-27T09:16:00.513894+00:00", "monotonic_ns": 10217318833, "offset": 2713, "size": 105}
+{"kind": "rx", "utc": "2026-11-27T09:16:01.015969+00:00", "monotonic_ns": 10719386083, "offset": 2818, "size": 90}
+{"kind": "rx", "utc": "2026-11-27T09:16:01.518841+00:00", "monotonic_ns": 11222253541, "offset": 2908, "size": 105}
+{"kind": "rx", "utc": "2026-11-27T09:16:01.996062+00:00", "monotonic_ns": 11699467875, "offset": 3013, "size": 20}
+{"kind": "rx", "utc": "2026-11-27T09:16:02.018674+00:00", "monotonic_ns": 11722079250, "offset": 3033, "size": 70}
+{"kind": "tx", "utc": "2026-11-27T09:16:02.018756+00:00", "monotonic_ns": 11722154458, "command": "audit save", "planned": 9000, "latest_mcu_ms": 9516}
+{"kind": "rx", "utc": "2026-11-27T09:16:02.039815+00:00", "monotonic_ns": 11743219916, "offset": 3103, "size": 46}
+{"kind": "rx", "utc": "2026-11-27T09:16:02.069430+00:00", "monotonic_ns": 11772835333, "offset": 3149, "size": 83}
+{"kind": "rx", "utc": "2026-11-27T09:16:02.496134+00:00", "monotonic_ns": 12199537958, "offset": 3232, "size": 1}
+{"kind": "rx", "utc": "2026-11-27T09:16:02.518480+00:00", "monotonic_ns": 12221885458, "offset": 3233, "size": 107}
+{"kind": "rx", "utc": "2026-11-27T09:16:02.998190+00:00", "monotonic_ns": 12701589500, "offset": 3340, "size": 30}
+{"kind": "rx", "utc": "2026-11-27T09:16:03.019771+00:00", "monotonic_ns": 12723171458, "offset": 3370, "size": 61}
+{"kind": "rx", "utc": "2026-11-27T09:16:03.516933+00:00", "monotonic_ns": 13220328416, "offset": 3431, "size": 108}
+{"kind": "rx", "utc": "2026-11-27T09:16:04.006415+00:00", "monotonic_ns": 13709808958, "offset": 3539, "size": 91}
+{"kind": "rx", "utc": "2026-11-27T09:16:04.499900+00:00", "monotonic_ns": 14203281125, "offset": 3630, "size": 45}
+{"kind": "rx", "utc": "2026-11-27T09:16:04.527215+00:00", "monotonic_ns": 14230597291, "offset": 3675, "size": 63}
+{"kind": "rx", "utc": "2026-11-27T09:16:05.011801+00:00", "monotonic_ns": 14715180250, "offset": 3738, "size": 91}
+{"kind": "tx", "utc": "2026-11-27T09:16:05.011892+00:00", "monotonic_ns": 14715263083, "command": "audit status", "planned": 12000, "latest_mcu_ms": 12516}
+{"kind": "rx", "utc": "2026-11-27T09:16:05.032848+00:00", "monotonic_ns": 14736224875, "offset": 3829, "size": 84}
+{"kind": "rx", "utc": "2026-11-27T09:16:05.060244+00:00", "monotonic_ns": 14763621166, "offset": 3913, "size": 45}
+{"kind": "rx", "utc": "2026-11-27T09:16:05.514173+00:00", "monotonic_ns": 15217549000, "offset": 3958, "size": 108}
+{"kind": "rx", "utc": "2026-11-27T09:16:06.006476+00:00", "monotonic_ns": 15709847583, "offset": 4066, "size": 91}
+{"kind": "rx", "utc": "2026-11-27T09:16:06.499187+00:00", "monotonic_ns": 16202555166, "offset": 4157, "size": 1}
+{"kind": "rx", "utc": "2026-11-27T09:16:06.520831+00:00", "monotonic_ns": 16224210583, "offset": 4158, "size": 107}
+{"kind": "rx", "utc": "2026-11-27T09:16:06.998902+00:00", "monotonic_ns": 16702263875, "offset": 4265, "size": 31}
+{"kind": "rx", "utc": "2026-11-27T09:16:07.020704+00:00", "monotonic_ns": 16724079583, "offset": 4296, "size": 60}
+{"kind": "rx", "utc": "2026-11-27T09:16:07.498616+00:00", "monotonic_ns": 17201975041, "offset": 4356, "size": 48}
+{"kind": "rx", "utc": "2026-11-27T09:16:07.524102+00:00", "monotonic_ns": 17227461583, "offset": 4404, "size": 60}
+{"kind": "rx", "utc": "2026-11-27T09:16:08.011510+00:00", "monotonic_ns": 17714894625, "offset": 4464, "size": 91}
+{"kind": "tx", "utc": "2026-11-27T09:16:08.012012+00:00", "monotonic_ns": 17715364333, "command": "restart", "planned": 15000, "latest_mcu_ms": 15516}
+{"kind": "rx", "utc": "2026-11-27T09:16:08.035311+00:00", "monotonic_ns": 17738666125, "offset": 4555, "size": 2}

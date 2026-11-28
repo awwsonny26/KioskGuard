@@ -1,0 +1,63 @@
+{
+  "board": "Nucleo-C031C6 48 MHz",
+  "kernel": "FreeRTOS V11.1.0 GCC/ARM_CM0",
+  "tick_hz": 1000,
+  "gcc": "13.2.1",
+  "qp": {
+    "tag": "v8.1.6",
+    "revision": "1a078e8ff21e36ab7c3a2b98a09e43712f18ec9e",
+    "license": "GPL-3.0-or-later OR LicenseRef-QL-commercial",
+    "port": "ports/freertos"
+  },
+  "command": "make build",
+  "variants": {
+    "lab3": {
+      "sha256": {
+        "firmware.elf": "f590fce01599ede617ef5132aa32283ace665a380d6b937c8135ce19d3eff636",
+        "firmware.hex": "0c45bf005fc8f811985a7f636f8c56714e3967bf6c77703b068cbe98e61421ea",
+        "firmware.bin": "a2811edc7ab858ade9d1054fb191c9b0e0fe0e1fb3e5cd5dcec22547d5cfe57d",
+        "firmware-wokwi.hex": "c1baf73c85e6c7d3720fb77d90125a5f478987a5cb59fee7263ad936d8c963b8"
+      },
+      "sections": {
+        ".isr_vector": 192,
+        ".text": 19232,
+        ".rodata": 2240,
+        ".data": 12,
+        ".bss": 3668,
+        "._user_heap_stack": 4612
+      }
+    },
+    "lab4": {
+      "sha256": {
+        "firmware.elf": "8dadadbfd5404180b5669ceb791800b136b16ed417cb67d7bd764c81d5a5d50a",
+        "firmware.hex": "6e483caa7babb8e1e0b7148efff87af1b0e24eb5f6c1da66b35a7b438bd01e27",
+        "firmware.bin": "072d2b927401d5411949614b366b417e328a7d97926125e5e96c893736292e01",
+        "firmware-wokwi.hex": "7e7ecc440c8e121b581fb29af1c7c2ae104e9ee780471a485fbc60add6391e71"
+      },
+      "sections": {
+        ".isr_vector": 192,
+        ".text": 25468,
+        ".rodata": 2812,
+        ".data": 16,
+        ".bss": 8952,
+        "._user_heap_stack": 2048
+      }
+    },
+    "lab5": {
+      "sha256": {
+        "firmware.elf": "692ebe46a4e1d847c052897521ee378286dc6bb5cb463da199ebe8c03c8f4194",
+        "firmware.hex": "7cf59dd2f6e3014ac595ec4ee0cfc6796369ec96fd7c66619c0bd5131770a60b",
+        "firmware.bin": "237ffe3c590bc088383058da178ba92b046902a27f3e7af0de5b29098f421bec",
+        "firmware-wokwi.hex": "6ea6ef5870cec657aab56861b00ed7b72724e21215beb4febf20b00f6f0a5a89"
+      },
+      "sections": {
+        ".isr_vector": 192,
+        ".text": 24060,
+        ".rodata": 2640,
+        ".data": 12,
+        ".bss": 10424,
+        "._user_heap_stack": 1536
+      }
+    }
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "name": "S1",
+  "duration_ms": 240000,
+  "absolute_mcu": false,
+  "actions": [
+    {
+      "at_mcu_ms": 233000,
+      "command": "stats"
+    },
+    {
+      "at_mcu_ms": 234000,
+      "command": "health"
+    },
+    {
+      "at_mcu_ms": 235000,
+      "command": "audit status"
+    },
+    {
+      "at_mcu_ms": 236000,
+      "command": "rxdiag"
+    },
+    {
+      "at_mcu_ms": 237000,
+      "command": "tasks"
+    }
+  ]
+}

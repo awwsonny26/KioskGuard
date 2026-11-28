@@ -1,0 +1,771 @@
+{
+  "ELF_SHA256": "692ebe46a4e1d847c052897521ee378286dc6bb5cb463da199ebe8c03c8f4194",
+  "VCD_SHA256": "c826a255998fc3cb0206ba655c1a2ea5ede2485f2ca020e698bc738ee8637667",
+  "raw_SHA256": "05cb7eb83e4529e73f6ea13960b5c8102462d5cd8b5f14328e0283490e97f101",
+  "window_ns": [
+    26539375,
+    21528880425
+  ],
+  "rows": [
+    {
+      "rise_ns": 3247713050,
+      "fall_ns": 8247713050,
+      "markers": 0,
+      "events": 1,
+      "policy_us": null,
+      "uart_complete_us": 33921.656,
+      "export_start_ns": 3061156875,
+      "export_end_ns": 5497802231,
+      "in_export": true,
+      "deadline_met": true
+    },
+    {
+      "rise_ns": 11691499525,
+      "fall_ns": 16691499525,
+      "markers": 0,
+      "events": 1,
+      "policy_us": null,
+      "uart_complete_us": 34140.856,
+      "export_start_ns": 11595215350,
+      "export_end_ns": 14446552106,
+      "in_export": true,
+      "deadline_met": true
+    }
+  ],
+  "event_count": 2,
+  "events_during_export": 2,
+  "deadline_met": 2,
+  "full_wire_latency_us": {
+    "n": 2,
+    "min_us": 33921.656,
+    "avg_us": 34031.256,
+    "max_us": 34140.856,
+    "p99_us": 34140.856
+  },
+  "exports_complete": 2,
+  "stats": {
+    "command": {
+      "name": "command",
+      "n": "1",
+      "min_us": "96",
+      "avg_us": "96",
+      "max_us": "96",
+      "jitter_min_ms": "0",
+      "jitter_max_ms": "0",
+      "skipped": "0",
+      "late": "0"
+    },
+    "pir": {
+      "name": "pir",
+      "n": "53",
+      "min_us": "4",
+      "avg_us": "4",
+      "max_us": "5",
+      "jitter_min_ms": "-16",
+      "jitter_max_ms": "0",
+      "skipped": "0",
+      "late": "0"
+    },
+    "adc": {
+      "name": "adc",
+      "n": "22",
+      "min_us": "7",
+      "avg_us": "7",
+      "max_us": "8",
+      "jitter_min_ms": "-16",
+      "jitter_max_ms": "0",
+      "skipped": "0",
+      "late": "0"
+    },
+    "imu": {
+      "name": "imu",
+      "n": "52",
+      "min_us": "91",
+      "avg_us": "100",
+      "max_us": "550",
+      "jitter_min_ms": "0",
+      "jitter_max_ms": "0",
+      "skipped": "0",
+      "late": "0"
+    },
+    "policy": {
+      "name": "policy",
+      "n": "215",
+      "min_us": "9",
+      "avg_us": "90",
+      "max_us": "140",
+      "jitter_min_ms": "-1",
+      "jitter_max_ms": "0",
+      "skipped": "0",
+      "late": "0"
+    },
+    "audit": {
+      "name": "audit",
+      "n": "0",
+      "min_us": "0",
+      "avg_us": "0",
+      "max_us": "0",
+      "jitter_min_ms": "0",
+      "jitter_max_ms": "0",
+      "skipped": "0",
+      "late": "0"
+    },
+    "heartbeat": {
+      "name": "heartbeat",
+      "n": "1",
+      "min_us": "280",
+      "avg_us": "280",
+      "max_us": "280",
+      "jitter_min_ms": "0",
+      "jitter_max_ms": "0",
+      "skipped": "0",
+      "late": "0"
+    },
+    "output": {
+      "name": "output",
+      "n": "14",
+      "min_us": "58",
+      "avg_us": "218",
+      "max_us": "687",
+      "jitter_min_ms": "0",
+      "jitter_max_ms": "0",
+      "skipped": "0",
+      "late": "0"
+    }
+  },
+  "independent_raw_coverage": true,
+  "method": "PIR physical GPIO rise to end of complete USER_NEAR UART line; full native UART; export boundaries from slot0..63. Policy-entry latency omitted when its marker is absent.",
+  "scope": "Wokwi MCU/VCD time; task tags include ISR and scheduler, shares overlap with tick widths; no pure useful CPU or isolated PendSV-cycle claim.",
+  "task_tag_share_pct": {
+    "0": 62.5994444916499,
+    "1": 10.604404979428972,
+    "2": 1.9423396691031463,
+    "3": 24.853810859817983
+  },
+  "service_to_sensors_during_export_count": 107,
+  "service_to_sensors_first30": [
+    {
+      "time_ns": 3084839250,
+      "service_start_ns": 3084140650,
+      "sensors_end_ns": 3085134375,
+      "last_tick_rise_ns": 3084653450,
+      "after_tick_us": 185.8
+    },
+    {
+      "time_ns": 3108861875,
+      "service_start_ns": 3108387950,
+      "sensors_end_ns": 3109161375,
+      "last_tick_rise_ns": 3108653125,
+      "after_tick_us": 208.75
+    },
+    {
+      "time_ns": 3133779850,
+      "service_start_ns": 3133410125,
+      "sensors_end_ns": 3133971350,
+      "last_tick_rise_ns": 3133652600,
+      "after_tick_us": 127.25
+    },
+    {
+      "time_ns": 3158777850,
+      "service_start_ns": 3158298100,
+      "sensors_end_ns": 3158969350,
+      "last_tick_rise_ns": 3158652100,
+      "after_tick_us": 125.75
+    },
+    {
+      "time_ns": 3181777350,
+      "service_start_ns": 3181612875,
+      "sensors_end_ns": 3181968850,
+      "last_tick_rise_ns": 3181651600,
+      "after_tick_us": 125.75
+    },
+    {
+      "time_ns": 3205777525,
+      "service_start_ns": 3205259650,
+      "sensors_end_ns": 3205991025,
+      "last_tick_rise_ns": 3205650625,
+      "after_tick_us": 126.9
+    },
+    {
+      "time_ns": 3229776350,
+      "service_start_ns": 3229481125,
+      "sensors_end_ns": 3230560600,
+      "last_tick_rise_ns": 3229650600,
+      "after_tick_us": 125.75
+    },
+    {
+      "time_ns": 3230776350,
+      "service_start_ns": 3230560600,
+      "sensors_end_ns": 3230967850,
+      "last_tick_rise_ns": 3230650600,
+      "after_tick_us": 125.75
+    },
+    {
+      "time_ns": 3255775825,
+      "service_start_ns": 3255404525,
+      "sensors_end_ns": 3255976325,
+      "last_tick_rise_ns": 3255650075,
+      "after_tick_us": 125.75
+    },
+    {
+      "time_ns": 3271775475,
+      "service_start_ns": 3271044000,
+      "sensors_end_ns": 3271969475,
+      "last_tick_rise_ns": 3271649725,
+      "after_tick_us": 125.75
+    },
+    {
+      "time_ns": 3272888200,
+      "service_start_ns": 3271969475,
+      "sensors_end_ns": 3273085525,
+      "last_tick_rise_ns": 3272649525,
+      "after_tick_us": 238.675
+    },
+    {
+      "time_ns": 3282817625,
+      "service_start_ns": 3282059525,
+      "sensors_end_ns": 3283015200,
+      "last_tick_rise_ns": 3282649200,
+      "after_tick_us": 168.425
+    },
+    {
+      "time_ns": 3307787025,
+      "service_start_ns": 3307388525,
+      "sensors_end_ns": 3307998275,
+      "last_tick_rise_ns": 3307648775,
+      "after_tick_us": 138.25
+    },
+    {
+      "time_ns": 3332808975,
+      "service_start_ns": 3332287475,
+      "sensors_end_ns": 3333000475,
+      "last_tick_rise_ns": 3332648475,
+      "after_tick_us": 160.5
+    },
+    {
+      "time_ns": 3357773700,
+      "service_start_ns": 3357367475,
+      "sensors_end_ns": 3357965200,
+      "last_tick_rise_ns": 3357647950,
+      "after_tick_us": 125.75
+    },
+    {
+      "time_ns": 3405776250,
+      "service_start_ns": 3405272250,
+      "sensors_end_ns": 3405989375,
+      "last_tick_rise_ns": 3405649350,
+      "after_tick_us": 126.9
+    },
+    {
+      "time_ns": 3429772200,
+      "service_start_ns": 3429490725,
+      "sensors_end_ns": 3430557700,
+      "last_tick_rise_ns": 3429646450,
+      "after_tick_us": 125.75
+    },
+    {
+      "time_ns": 3430772175,
+      "service_start_ns": 3430557700,
+      "sensors_end_ns": 3430963675,
+      "last_tick_rise_ns": 3430646425,
+      "after_tick_us": 125.75
+    },
+    {
+      "time_ns": 3455771650,
+      "service_start_ns": 3455418100,
+      "sensors_end_ns": 3455972150,
+      "last_tick_rise_ns": 3455645900,
+      "after_tick_us": 125.75
+    },
+    {
+      "time_ns": 3479816025,
+      "service_start_ns": 3479114675,
+      "sensors_end_ns": 3480080675,
+      "last_tick_rise_ns": 3479645000,
+      "after_tick_us": 171.025
+    },
+    {
+      "time_ns": 3502805425,
+      "service_start_ns": 3502619450,
+      "sensors_end_ns": 3502996925,
+      "last_tick_rise_ns": 3502644925,
+      "after_tick_us": 160.5
+    },
+    {
+      "time_ns": 3542766100,
+      "service_start_ns": 3542075850,
+      "sensors_end_ns": 3542975050,
+      "last_tick_rise_ns": 3542644050,
+      "after_tick_us": 122.05
+    },
+    {
+      "time_ns": 3587828700,
+      "service_start_ns": 3587086450,
+      "sensors_end_ns": 3588059175,
+      "last_tick_rise_ns": 3587642625,
+      "after_tick_us": 186.075
+    },
+    {
+      "time_ns": 3620763225,
+      "service_start_ns": 3620590725,
+      "sensors_end_ns": 3620954725,
+      "last_tick_rise_ns": 3620642475,
+      "after_tick_us": 120.75
+    },
+    {
+      "time_ns": 3664861050,
+      "service_start_ns": 3664534075,
+      "sensors_end_ns": 3665149325,
+      "last_tick_rise_ns": 3664641550,
+      "after_tick_us": 219.5
+    },
+    {
+      "time_ns": 3807824125,
+      "service_start_ns": 3807081875,
+      "sensors_end_ns": 3808054125,
+      "last_tick_rise_ns": 3807638050,
+      "after_tick_us": 186.075
+    },
+    {
+      "time_ns": 3840758625,
+      "service_start_ns": 3840584900,
+      "sensors_end_ns": 3840950125,
+      "last_tick_rise_ns": 3840637875,
+      "after_tick_us": 120.75
+    },
+    {
+      "time_ns": 3884850975,
+      "service_start_ns": 3884523975,
+      "sensors_end_ns": 3885139250,
+      "last_tick_rise_ns": 3884636975,
+      "after_tick_us": 214.0
+    },
+    {
+      "time_ns": 3926762100,
+      "service_start_ns": 3926626350,
+      "sensors_end_ns": 3926965625,
+      "last_tick_rise_ns": 3926641350,
+      "after_tick_us": 120.75
+    },
+    {
+      "time_ns": 4019759900,
+      "service_start_ns": 4019324925,
+      "sensors_end_ns": 4020013900,
+      "last_tick_rise_ns": 4019634150,
+      "after_tick_us": 125.75
+    }
+  ],
+  "chronology_anchor_ns": 3084839250,
+  "chronology": [
+    {
+      "start_ns": 3082832925,
+      "end_ns": 3083026425,
+      "task_code": 3
+    },
+    {
+      "start_ns": 3083026425,
+      "end_ns": 3083224175,
+      "task_code": 2
+    },
+    {
+      "start_ns": 3083224175,
+      "end_ns": 3083780900,
+      "task_code": 1
+    },
+    {
+      "start_ns": 3083780900,
+      "end_ns": 3083977150,
+      "task_code": 3
+    },
+    {
+      "start_ns": 3083977150,
+      "end_ns": 3084140650,
+      "task_code": 1
+    },
+    {
+      "start_ns": 3084140650,
+      "end_ns": 3084839250,
+      "task_code": 2
+    },
+    {
+      "start_ns": 3084839250,
+      "end_ns": 3085134375,
+      "task_code": 3
+    },
+    {
+      "start_ns": 3085134375,
+      "end_ns": 3085372125,
+      "task_code": 1
+    },
+    {
+      "start_ns": 3085372125,
+      "end_ns": 3085844825,
+      "task_code": 0
+    },
+    {
+      "start_ns": 3085844825,
+      "end_ns": 3086050975,
+      "task_code": 3
+    },
+    {
+      "start_ns": 3086050975,
+      "end_ns": 3086252575,
+      "task_code": 1
+    },
+    {
+      "start_ns": 3086252575,
+      "end_ns": 3086844900,
+      "task_code": 0
+    },
+    {
+      "start_ns": 3086844900,
+      "end_ns": 3087053925,
+      "task_code": 3
+    },
+    {
+      "start_ns": 3087053925,
+      "end_ns": 3087264250,
+      "task_code": 1
+    },
+    {
+      "start_ns": 3087264250,
+      "end_ns": 3087863175,
+      "task_code": 0
+    },
+    {
+      "start_ns": 3087863175,
+      "end_ns": 3088078175,
+      "task_code": 3
+    },
+    {
+      "start_ns": 3088078175,
+      "end_ns": 3088296275,
+      "task_code": 1
+    },
+    {
+      "start_ns": 3088296275,
+      "end_ns": 3088931450,
+      "task_code": 0
+    },
+    {
+      "start_ns": 3088931450,
+      "end_ns": 3089249675,
+      "task_code": 3
+    },
+    {
+      "start_ns": 3089249675,
+      "end_ns": 3089451350,
+      "task_code": 1
+    },
+    {
+      "start_ns": 3089451350,
+      "end_ns": 3089844675,
+      "task_code": 0
+    },
+    {
+      "start_ns": 3089844675,
+      "end_ns": 3090662550,
+      "task_code": 3
+    },
+    {
+      "start_ns": 3090662550,
+      "end_ns": 3090803750,
+      "task_code": 1
+    },
+    {
+      "start_ns": 3090803750,
+      "end_ns": 3091012175,
+      "task_code": 3
+    },
+    {
+      "start_ns": 3091012175,
+      "end_ns": 3091213375,
+      "task_code": 1
+    },
+    {
+      "start_ns": 3091213375,
+      "end_ns": 3091853375,
+      "task_code": 0
+    },
+    {
+      "start_ns": 3091853375,
+      "end_ns": 3092052550,
+      "task_code": 3
+    },
+    {
+      "start_ns": 3092052550,
+      "end_ns": 3092253900,
+      "task_code": 1
+    },
+    {
+      "start_ns": 3092253900,
+      "end_ns": 3092902950,
+      "task_code": 0
+    },
+    {
+      "start_ns": 3092902950,
+      "end_ns": 3093100175,
+      "task_code": 3
+    },
+    {
+      "start_ns": 3093100175,
+      "end_ns": 3093307200,
+      "task_code": 2
+    },
+    {
+      "start_ns": 3093307200,
+      "end_ns": 3093511125,
+      "task_code": 1
+    },
+    {
+      "start_ns": 3093511125,
+      "end_ns": 3093844475,
+      "task_code": 0
+    },
+    {
+      "start_ns": 3093844475,
+      "end_ns": 3094046300,
+      "task_code": 3
+    },
+    {
+      "start_ns": 3094046300,
+      "end_ns": 3094250000,
+      "task_code": 1
+    },
+    {
+      "start_ns": 3094250000,
+      "end_ns": 3094844650,
+      "task_code": 0
+    },
+    {
+      "start_ns": 3094844650,
+      "end_ns": 3095110075,
+      "task_code": 3
+    },
+    {
+      "start_ns": 3095110075,
+      "end_ns": 3095314000,
+      "task_code": 1
+    },
+    {
+      "start_ns": 3095314000,
+      "end_ns": 3095853025,
+      "task_code": 0
+    },
+    {
+      "start_ns": 3095853025,
+      "end_ns": 3096054850,
+      "task_code": 3
+    },
+    {
+      "start_ns": 3096054850,
+      "end_ns": 3096258775,
+      "task_code": 1
+    },
+    {
+      "start_ns": 3096258775,
+      "end_ns": 3096844325,
+      "task_code": 0
+    },
+    {
+      "start_ns": 3096844325,
+      "end_ns": 3097054775,
+      "task_code": 3
+    },
+    {
+      "start_ns": 3097054775,
+      "end_ns": 3097258700,
+      "task_code": 1
+    },
+    {
+      "start_ns": 3097258700,
+      "end_ns": 3097844525,
+      "task_code": 0
+    },
+    {
+      "start_ns": 3097844525,
+      "end_ns": 3098045950,
+      "task_code": 3
+    },
+    {
+      "start_ns": 3098045950,
+      "end_ns": 3098258875,
+      "task_code": 1
+    },
+    {
+      "start_ns": 3098258875,
+      "end_ns": 3098848025,
+      "task_code": 0
+    },
+    {
+      "start_ns": 3098848025,
+      "end_ns": 3099043775,
+      "task_code": 3
+    },
+    {
+      "start_ns": 3099043775,
+      "end_ns": 3099242025,
+      "task_code": 1
+    },
+    {
+      "start_ns": 3099242025,
+      "end_ns": 3099887825,
+      "task_code": 0
+    },
+    {
+      "start_ns": 3099887825,
+      "end_ns": 3100140000,
+      "task_code": 3
+    },
+    {
+      "start_ns": 3100140000,
+      "end_ns": 3100401750,
+      "task_code": 2
+    },
+    {
+      "start_ns": 3100401750,
+      "end_ns": 3100820300,
+      "task_code": 1
+    },
+    {
+      "start_ns": 3100820300,
+      "end_ns": 3101016550,
+      "task_code": 3
+    },
+    {
+      "start_ns": 3101016550,
+      "end_ns": 3101779025,
+      "task_code": 1
+    },
+    {
+      "start_ns": 3101779025,
+      "end_ns": 3101975275,
+      "task_code": 3
+    },
+    {
+      "start_ns": 3101975275,
+      "end_ns": 3102831750,
+      "task_code": 1
+    },
+    {
+      "start_ns": 3102831750,
+      "end_ns": 3103025250,
+      "task_code": 3
+    },
+    {
+      "start_ns": 3103025250,
+      "end_ns": 3103223000,
+      "task_code": 2
+    },
+    {
+      "start_ns": 3103223000,
+      "end_ns": 3103780475,
+      "task_code": 1
+    },
+    {
+      "start_ns": 3103780475,
+      "end_ns": 3103976725,
+      "task_code": 3
+    },
+    {
+      "start_ns": 3103976725,
+      "end_ns": 3104778975,
+      "task_code": 1
+    },
+    {
+      "start_ns": 3104778975,
+      "end_ns": 3105097750,
+      "task_code": 3
+    },
+    {
+      "start_ns": 3105097750,
+      "end_ns": 3105778950,
+      "task_code": 1
+    },
+    {
+      "start_ns": 3105778950,
+      "end_ns": 3105992950,
+      "task_code": 3
+    },
+    {
+      "start_ns": 3105992950,
+      "end_ns": 3106778925,
+      "task_code": 1
+    },
+    {
+      "start_ns": 3106778925,
+      "end_ns": 3106987200,
+      "task_code": 3
+    },
+    {
+      "start_ns": 3106987200,
+      "end_ns": 3107791200,
+      "task_code": 1
+    },
+    {
+      "start_ns": 3107791200,
+      "end_ns": 3108007200,
+      "task_code": 3
+    },
+    {
+      "start_ns": 3108007200,
+      "end_ns": 3108387950,
+      "task_code": 1
+    },
+    {
+      "start_ns": 3108387950,
+      "end_ns": 3108861875,
+      "task_code": 2
+    },
+    {
+      "start_ns": 3108861875,
+      "end_ns": 3109161375,
+      "task_code": 3
+    },
+    {
+      "start_ns": 3109161375,
+      "end_ns": 3109478475,
+      "task_code": 2
+    },
+    {
+      "start_ns": 3109478475,
+      "end_ns": 3109917950,
+      "task_code": 1
+    }
+  ],
+  "kernel_tick": {
+    "width_us": {
+      "n": 21502,
+      "min_us": 70.0,
+      "avg_us": 122.25257650451121,
+      "max_us": 1004.425,
+      "p99_us": 242.5
+    },
+    "period_us": {
+      "n": 21501,
+      "min_us": 960.75,
+      "avg_us": 1000.0238628435886,
+      "max_us": 2000.35,
+      "p99_us": 1008.6
+    },
+    "share_pct": 12.2250637448614
+  },
+  "systick_wrapper": {
+    "width_us": {
+      "n": 21502,
+      "min_us": 75.15,
+      "avg_us": 128.03744535392056,
+      "max_us": 1010.025,
+      "p99_us": 248.25
+    },
+    "period_us": {
+      "n": 21501,
+      "min_us": 960.75,
+      "avg_us": 1000.0238535416958,
+      "max_us": 2000.4,
+      "p99_us": 1006.475
+    },
+    "share_pct": 12.803541454385034
+  },
+  "verified": false
+}

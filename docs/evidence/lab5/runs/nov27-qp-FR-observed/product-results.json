@@ -1,0 +1,316 @@
+{
+  "source_raw_sha256": "c4415176ea22be9c688fef65ecd7ede5b4213708c3e06f5ac7c0974214ea8161",
+  "source_vcd_sha256": "e0cd9fa31c9a4d24506b643632c0a64b99626da66ffe7570943247869509e9fb",
+  "run_complete": false,
+  "elapsed_mcu_ms": 112500,
+  "native_full_raw_coverage": true,
+  "native_missing_raw_lines": 0,
+  "service_commands": 12,
+  "service_unpaired": 0,
+  "service_full_ack_ms": {
+    "n": 12,
+    "min_ms": 14.1113,
+    "avg_ms": 16.5034875,
+    "max_ms": 23.25055
+  },
+  "service_pairs": [
+    {
+      "command_end_ns": 3051038106,
+      "command": "service off",
+      "latency_ms": 14.391375
+    },
+    {
+      "command_end_ns": 12050737956,
+      "command": "service on",
+      "latency_ms": 14.437
+    },
+    {
+      "command_end_ns": 23059230206,
+      "command": "service off",
+      "latency_ms": 15.351875
+    },
+    {
+      "command_end_ns": 32059128106,
+      "command": "service on",
+      "latency_ms": 14.28435
+    },
+    {
+      "command_end_ns": 43051019006,
+      "command": "service off",
+      "latency_ms": 23.25055
+    },
+    {
+      "command_end_ns": 52041019606,
+      "command": "service on",
+      "latency_ms": 14.369825
+    },
+    {
+      "command_end_ns": 63034313956,
+      "command": "service off",
+      "latency_ms": 15.0222
+    },
+    {
+      "command_end_ns": 72033919306,
+      "command": "service on",
+      "latency_ms": 14.1113
+    },
+    {
+      "command_end_ns": 83051116256,
+      "command": "service off",
+      "latency_ms": 21.227225
+    },
+    {
+      "command_end_ns": 92051122106,
+      "command": "service on",
+      "latency_ms": 14.431175
+    },
+    {
+      "command_end_ns": 103050123256,
+      "command": "service off",
+      "latency_ms": 23.003175
+    },
+    {
+      "command_end_ns": 112051129106,
+      "command": "service on",
+      "latency_ms": 14.1618
+    }
+  ],
+  "service_pairing_limit": "Ordered matching is only a valid response-latency claim when RX/queue counters and unmatched commands show no loss. Under overload it is descriptive, not proof of correct response identity.",
+  "event_fields_complete": true,
+  "event_seq_strict": true,
+  "event_counts": {
+    "BASELINE_PENDING": 10,
+    "BASELINE_READY": 6,
+    "BODY_MOVED": 11,
+    "BODY_SHOCK": 11,
+    "LIGHT_CHANGED": 11,
+    "SERVICE_OFF": 6,
+    "SERVICE_ON": 6,
+    "USER_NEAR": 12
+  },
+  "rejects": [],
+  "sensor_transitions": [],
+  "baseline_transitions": [
+    {
+      "seq": "1",
+      "t": "2045",
+      "type": "BASELINE_READY",
+      "mode": "CONTROL",
+      "severity": "INFO",
+      "ax": "0",
+      "ay": "0",
+      "az": "1000",
+      "adc": "1000",
+      "metric": "1000"
+    },
+    {
+      "seq": "12",
+      "t": "19548",
+      "type": "BASELINE_PENDING",
+      "mode": "SERVICE",
+      "severity": "INFO",
+      "ax": "0",
+      "ay": "0",
+      "az": "1000",
+      "adc": "1000",
+      "metric": "0"
+    },
+    {
+      "seq": "13",
+      "t": "21035",
+      "type": "BASELINE_PENDING",
+      "mode": "SERVICE",
+      "severity": "INFO",
+      "ax": "0",
+      "ay": "0",
+      "az": "1000",
+      "adc": "1000",
+      "metric": "0"
+    },
+    {
+      "seq": "14",
+      "t": "23045",
+      "type": "BASELINE_READY",
+      "mode": "SERVICE",
+      "severity": "INFO",
+      "ax": "0",
+      "ay": "0",
+      "az": "1000",
+      "adc": "1000",
+      "metric": "1000"
+    },
+    {
+      "seq": "25",
+      "t": "39539",
+      "type": "BASELINE_PENDING",
+      "mode": "SERVICE",
+      "severity": "INFO",
+      "ax": "0",
+      "ay": "0",
+      "az": "1000",
+      "adc": "1000",
+      "metric": "0"
+    },
+    {
+      "seq": "26",
+      "t": "41035",
+      "type": "BASELINE_PENDING",
+      "mode": "SERVICE",
+      "severity": "INFO",
+      "ax": "0",
+      "ay": "0",
+      "az": "1000",
+      "adc": "1000",
+      "metric": "0"
+    },
+    {
+      "seq": "27",
+      "t": "43045",
+      "type": "BASELINE_READY",
+      "mode": "SERVICE",
+      "severity": "INFO",
+      "ax": "0",
+      "ay": "0",
+      "az": "1000",
+      "adc": "1000",
+      "metric": "1000"
+    },
+    {
+      "seq": "38",
+      "t": "59549",
+      "type": "BASELINE_PENDING",
+      "mode": "SERVICE",
+      "severity": "INFO",
+      "ax": "0",
+      "ay": "0",
+      "az": "1000",
+      "adc": "1000",
+      "metric": "0"
+    },
+    {
+      "seq": "39",
+      "t": "61035",
+      "type": "BASELINE_PENDING",
+      "mode": "SERVICE",
+      "severity": "INFO",
+      "ax": "0",
+      "ay": "0",
+      "az": "1000",
+      "adc": "1000",
+      "metric": "0"
+    },
+    {
+      "seq": "41",
+      "t": "63045",
+      "type": "BASELINE_READY",
+      "mode": "CONTROL",
+      "severity": "INFO",
+      "ax": "0",
+      "ay": "0",
+      "az": "1000",
+      "adc": "1000",
+      "metric": "1000"
+    },
+    {
+      "seq": "51",
+      "t": "79568",
+      "type": "BASELINE_PENDING",
+      "mode": "SERVICE",
+      "severity": "INFO",
+      "ax": "0",
+      "ay": "0",
+      "az": "1000",
+      "adc": "1000",
+      "metric": "0"
+    },
+    {
+      "seq": "52",
+      "t": "81035",
+      "type": "BASELINE_PENDING",
+      "mode": "SERVICE",
+      "severity": "INFO",
+      "ax": "0",
+      "ay": "0",
+      "az": "1000",
+      "adc": "1000",
+      "metric": "0"
+    },
+    {
+      "seq": "53",
+      "t": "83045",
+      "type": "BASELINE_READY",
+      "mode": "SERVICE",
+      "severity": "INFO",
+      "ax": "0",
+      "ay": "0",
+      "az": "1000",
+      "adc": "1000",
+      "metric": "1000"
+    },
+    {
+      "seq": "64",
+      "t": "99543",
+      "type": "BASELINE_PENDING",
+      "mode": "SERVICE",
+      "severity": "INFO",
+      "ax": "0",
+      "ay": "0",
+      "az": "1000",
+      "adc": "1000",
+      "metric": "0"
+    },
+    {
+      "seq": "65",
+      "t": "101035",
+      "type": "BASELINE_PENDING",
+      "mode": "SERVICE",
+      "severity": "INFO",
+      "ax": "0",
+      "ay": "0",
+      "az": "1000",
+      "adc": "1000",
+      "metric": "0"
+    },
+    {
+      "seq": "66",
+      "t": "103045",
+      "type": "BASELINE_READY",
+      "mode": "SERVICE",
+      "severity": "INFO",
+      "ax": "0",
+      "ay": "0",
+      "az": "1000",
+      "adc": "1000",
+      "metric": "1000"
+    }
+  ],
+  "exports": [],
+  "export_duration_ms": {
+    "n": 0
+  },
+  "commit_latency_ms": {
+    "n": 8,
+    "min_ms": 19,
+    "avg_ms": 13511.125,
+    "max_ms": 28053,
+    "p99_ms": 28053
+  },
+  "audit_failure_observations": [],
+  "RXDIAG": [],
+  "HEALTH": [
+    {
+      "t": "60048",
+      "slice_n": "12007",
+      "slice_min_us": "10",
+      "slice_avg_us": "136",
+      "slice_max_us": "739",
+      "cmd_n": "10",
+      "cmd_max_us": "3000",
+      "event_age_ms": "9",
+      "queue_drop": "0",
+      "bus_flags": "3",
+      "bus_pos": "0"
+    }
+  ],
+  "limitations": "1ms timestamps; native full UART line is output response. Synthetic FR schedule limits are in FR.result.json. Flash readback failure remains a failed persistent-journal requirement."
+}

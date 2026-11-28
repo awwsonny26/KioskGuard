@@ -1,0 +1,41 @@
+{
+  "state": "incomplete",
+  "valid": false,
+  "scenario": "boundary",
+  "identity": {
+    "name": "nov27-qp-boundary",
+    "version": "qp",
+    "scenario": "boundary",
+    "rtos": true,
+    "fixture": "rtos-P825-boundary",
+    "date": "2026-11-27",
+    "sha256": {
+      "diagram.json": "580a438d19af26dbea35eae26b57ee19b8296da5ab24578e6b06557b6d616381",
+      "firmware.elf": "692ebe46a4e1d847c052897521ee378286dc6bb5cb463da199ebe8c03c8f4194",
+      "firmware.hex": "6ea6ef5870cec657aab56861b00ed7b72724e21215beb4febf20b00f6f0a5a89",
+      "wokwi.toml": "21d9708fa64a219b95136aa3d27c54a8d6e0312ca027e3753dae405e13df7ce4",
+      "chips/pirfixture.chip.wasm": "06f8ebc42bb962d42a0a7a789afde0fb3492742ab28727c8f7078cf2968d3058",
+      "chips/pirfixture.chip.c": "c83cad41e3dea79d7d6263a3a51bfcc175cde1b7c36d4929e260549fc881f63a",
+      "chips/pirfixture.chip.json": "618ca4e61bbbd32da6757cc6e34a47de2d48a9c921ee9a6a174fd45fdfbcf3a4",
+      ".vscode/settings.json": "e0ebb0fd046633b54d09769134525ef002f6fc18e544699b47059b560c14443a"
+    }
+  },
+  "started_utc": "2026-11-27T09:14:49.656218+00:00",
+  "collector_sha256": "8131f3a5d8f4f5cca62db3be8ab77e878bfe1f07f32a332e2395d7f04343656c",
+  "scenario_sha256": "470899f5abc76431a6ab7532b3c3409a9816a9279f318297b580656624372446",
+  "reason": "No UART progress for30hostseconds",
+  "prior_segments": [],
+  "large_sample_gap_failures": [],
+  "bounded_sample_continuity": true,
+  "first_mcu_ms": 516,
+  "last_mcu_ms": 22016,
+  "elapsed_mcu_ms": 21500,
+  "samples": 44,
+  "boots": 0,
+  "max_sample_gap_ms": 500,
+  "sent_actions": 5,
+  "finished_utc": "2026-11-27T09:15:44.740649+00:00",
+  "scope": "simulator UART; native VCD and FR analysis remain separate",
+  "uart.raw_sha256": "4cb61c754500d235de238f4be8e856b94f1d79662d6490474b272114a74d5330",
+  "events.jsonl_sha256": "362ea512ff1d4fad907cd9d6bebc6907b12285cf1b8e93d2317b83d776cedadd"
+}
