@@ -188,6 +188,9 @@ endif
 ifneq ($(STACK_CHECK),)
 C_DEFS += -DKG_STACK_CHECK=$(STACK_CHECK)
 endif
+ifeq ($(QPC),1)
+include Active/sources.mk
+endif
 OWN_WARNINGS = $(if $(filter Drivers/% Middlewares/%,$<),,-Wextra -Werror)
 all: $(BUILD_DIR)/$(TARGET).elf $(BUILD_DIR)/$(TARGET).hex $(BUILD_DIR)/$(TARGET).bin $(BUILD_DIR)/$(TARGET)-wokwi.hex
 

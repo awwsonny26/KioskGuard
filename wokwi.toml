@@ -1,6 +1,6 @@
 [wokwi]
 version = 1
-firmware = 'firmware/build-lab4/firmware-wokwi.hex'
-elf = 'firmware/build-lab4/firmware.elf'
-vcdFile = 'docs/captures/kioskguard-lab4-demo.vcd'
+firmware = 'firmware/build-lab5/firmware-wokwi.hex'
+elf = 'firmware/build-lab5/firmware.elf'
+vcdFile = 'docs/captures/kioskguard-lab5-demo.vcd'
 rfc2217ServerPort = 14379
