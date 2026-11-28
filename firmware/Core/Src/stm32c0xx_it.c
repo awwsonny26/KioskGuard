@@ -81,6 +81,20 @@ void NMI_Handler(void)
 /**
   * @brief This function handles Hard fault interrupt.
   */
+#ifdef KG_FREERTOS
+__attribute__((naked)) void HardFault_Handler(void)
+{
+  __asm volatile (
+    "mov r1, lr\n"
+    "movs r0, #4\n"
+    "tst r0, r1\n"
+    "beq 1f\n"
+    "mrs r0, psp\n"
+    "b kg_rtos_hardfault\n"
+    "1: mrs r0, msp\n"
+    "b kg_rtos_hardfault\n");
+}
+#else
 void HardFault_Handler(void)
 {
   /* USER CODE BEGIN HardFault_IRQn 0 */
@@ -92,10 +106,13 @@ void HardFault_Handler(void)
     /* USER CODE END W1_HardFault_IRQn 0 */
   }
 }
+#endif
 
 /**
   * @brief This function handles System service call via SWI instruction.
   */
+
+#ifndef KG_FREERTOS
 void SVC_Handler(void)
 {
   /* USER CODE BEGIN SVC_IRQn 0 */
@@ -122,12 +139,24 @@ void PendSV_Handler(void)
 /**
   * @brief This function handles System tick timer.
   */
+
+#endif
 void SysTick_Handler(void)
 {
   /* USER CODE BEGIN SysTick_IRQn 0 */
 
   /* USER CODE END SysTick_IRQn 0 */
+#ifdef KG_COMPARE_MEASURE
+  GPIOA->BSRR=GPIO_PIN_9;
+#endif
   HAL_IncTick();
+#ifdef KG_FREERTOS
+  extern void kg_rtos_tick(void);
+  kg_rtos_tick();
+#endif
+#ifdef KG_COMPARE_MEASURE
+  GPIOA->BSRR=(uint32_t)GPIO_PIN_9<<16;
+#endif
   /* USER CODE BEGIN SysTick_IRQn 1 */
 
   /* USER CODE END SysTick_IRQn 1 */
@@ -158,7 +187,13 @@ void EXTI4_15_IRQHandler(void)
 extern UART_HandleTypeDef huart2;
 void USART2_IRQHandler(void)
 {
+#ifdef KG_COMPARE_MEASURE
+  GPIOA->BSRR=GPIO_PIN_11;
+#endif
   HAL_UART_IRQHandler(&huart2);
+#ifdef KG_COMPARE_MEASURE
+  GPIOA->BSRR=(uint32_t)GPIO_PIN_11<<16;
+#endif
 }
 
 /* USER CODE END 1 */

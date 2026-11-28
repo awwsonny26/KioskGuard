@@ -11,3 +11,10 @@ tests/coverage/
 *.gcno
 *.gcov
 __pycache__/
+
+# Local authoring exports and preparation files
+**/report-source/
+/docs/vm-transfer.md
+
+firmware/build-lab*/
+firmware/build-os*/

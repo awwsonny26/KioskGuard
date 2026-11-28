@@ -6,9 +6,10 @@ COVER := coverage/$(PLATFORM)
 SOURCES := test_kiosk.c ../firmware/Devices/imu.c ../firmware/App/kiosk.c ../firmware/App/line.c
 FLAGS := -std=c11 -O0 -g -Wall -Wextra -Werror
 .PHONY: test coverage sanitize clean
-test: $(BUILD)/test_lab3 $(BUILD)/test_kiosk
+test: $(BUILD)/test_lab3 $(BUILD)/test_kiosk $(BUILD)/test_textfmt
 	./$(BUILD)/test_kiosk
 	./$(BUILD)/test_lab3
+	./$(BUILD)/test_textfmt
 $(BUILD)/test_kiosk: $(SOURCES) $(wildcard ../firmware/App/*.h ../firmware/Devices/*.h fixtures/*.h)
 	mkdir -p $(BUILD)
 	$(CC) $(FLAGS) $(SOURCES) -o $@
@@ -39,3 +40,7 @@ LAB3_SOURCES := test_lab3.c ../firmware/App/audit.c ../firmware/App/cadence.c
 $(BUILD)/test_lab3: $(LAB3_SOURCES) ../firmware/App/audit.h ../firmware/App/cadence.h
 	mkdir -p $(BUILD)
 	$(CC) $(FLAGS) $(LAB3_SOURCES) -o $@
+
+$(BUILD)/test_textfmt: test_textfmt.c ../firmware/Platform/textfmt.c ../firmware/Platform/textfmt.h
+	mkdir -p $(BUILD)
+	$(CC) $(FLAGS) test_textfmt.c ../firmware/Platform/textfmt.c -o $@

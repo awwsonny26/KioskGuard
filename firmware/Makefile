@@ -140,7 +140,7 @@ CFLAGS += -MMD -MP -MF"$(@:%.o=%.d)"
 # LDFLAGS
 #######################################
 # link script
-LDSCRIPT = STM32C031C6Tx_FLASH.ld
+LDSCRIPT ?= STM32C031C6Tx_FLASH.ld
 
 # libraries
 LIBS = -lc -lm -lnosys 
@@ -157,7 +157,38 @@ C_DEFS += -DKG_CAPABILITY_PILOT
 endif
 C_SOURCES += Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_adc.c Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_adc_ex.c Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_ll_adc.c
 C_INCLUDES += -IPlatform -IDevices -IApp
-OWN_WARNINGS = $(if $(filter Drivers/%,$<),,-Wextra -Werror)
+ifeq ($(RTOS),1)
+C_SOURCES := $(filter-out Platform/runtime.c,$(C_SOURCES))
+C_SOURCES += Platform/rtos_runtime.c Platform/rtos_support.c Platform/textfmt.c Platform/boottext.c
+C_SOURCES += Middlewares/FreeRTOS/tasks.c Middlewares/FreeRTOS/queue.c Middlewares/FreeRTOS/list.c
+C_SOURCES += Middlewares/FreeRTOS/portable/GCC/ARM_CM0/port.c Middlewares/FreeRTOS/portable/GCC/ARM_CM0/portasm.c
+C_SOURCES += Middlewares/FreeRTOS/portable/MemMang/heap_4.c
+C_INCLUDES += -IMiddlewares/FreeRTOS/include -IMiddlewares/FreeRTOS/portable/GCC/ARM_CM0
+C_DEFS += -DKG_FREERTOS -DKG_COMPARE_MEASURE -DKG_TICK_HZ=$(TICK_HZ)
+TICK_HZ ?= 1000
+LDSCRIPT = STM32C031C6Tx_RTOS.ld
+endif
+
+ifeq ($(MEASURED),1)
+C_DEFS += -DKG_COMPARE_MEASURE
+C_SOURCES := $(filter-out Platform/runtime.c,$(C_SOURCES))
+C_SOURCES += Platform/runtime_measured.c Platform/textfmt.c Platform/boottext.c
+endif
+ifneq ($(DIAG),)
+C_SOURCES := $(filter-out Platform/rtos_runtime.c,$(C_SOURCES))
+C_SOURCES += Platform/os_diagnostic.c
+C_DEFS += -DKG_DIAG_MODE=$(DIAG)
+endif
+ifneq ($(OS_HEAP),)
+C_DEFS += -DKG_OS_HEAP=$(OS_HEAP)
+endif
+ifneq ($(STACK_WORDS),)
+C_DEFS += -DKG_DIAG_STACK_WORDS=$(STACK_WORDS)
+endif
+ifneq ($(STACK_CHECK),)
+C_DEFS += -DKG_STACK_CHECK=$(STACK_CHECK)
+endif
+OWN_WARNINGS = $(if $(filter Drivers/% Middlewares/%,$<),,-Wextra -Werror)
 all: $(BUILD_DIR)/$(TARGET).elf $(BUILD_DIR)/$(TARGET).hex $(BUILD_DIR)/$(TARGET).bin $(BUILD_DIR)/$(TARGET)-wokwi.hex
 
 
@@ -172,7 +203,7 @@ OBJECTS += $(addprefix $(BUILD_DIR)/,$(notdir $(ASM_SOURCES:.s=.o)))
 vpath %.s $(sort $(dir $(ASM_SOURCES)))
 
 $(BUILD_DIR)/%.o: %.c Makefile | $(BUILD_DIR) 
-	$(CC) -c $(CFLAGS) $(if $(filter Core/Src/syscalls.c Core/Src/sysmem.c,$<),-fno-lto,) $(OWN_WARNINGS) -Wa,-a,-ad,-alms=$(BUILD_DIR)/$(notdir $(<:.c=.lst)) $< -o $@
+	$(CC) -c $(CFLAGS) $(if $(filter Core/Src/syscalls.c Core/Src/sysmem.c Middlewares/FreeRTOS/portable/GCC/ARM_CM0/port.c Middlewares/FreeRTOS/portable/GCC/ARM_CM0/portasm.c,$<),-fno-lto,) $(OWN_WARNINGS) $(if $(filter Platform/os_diagnostic.c,$<),-Wno-unused-function -Wno-unused-variable,) -Wa,-a,-ad,-alms=$(BUILD_DIR)/$(notdir $(<:.c=.lst)) $< -o $@
 
 $(BUILD_DIR)/%.o: %.s Makefile | $(BUILD_DIR)
 	$(AS) -c $(CFLAGS) $< -o $@
